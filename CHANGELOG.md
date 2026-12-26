@@ -1,6 +1,6 @@
 # Changelog
 
-## 2026-12-27
+## 2026-12-26 (mainnet open)
 
 - Open relay yard page: Backpack signs v1 and connects right away; Phantom and MetaMask show greyed out as "can't sign v1 yet", in all six languages.
 - New page, Open relay → Run your own relayer: what a relayer earns and pays, a new wallet and a mainnet RPC, the command to run it on mainnet (`WAIT=0` to execute orders as soon as they reach the yard), every setting, in all six languages.
