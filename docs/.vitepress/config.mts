@@ -89,7 +89,8 @@ export default defineConfig({
   base: '/brainblox-docs/',
   cleanUrls: true,
   lastUpdated: true,
-  appearance: true,
+  appearance: false,
+  markdown: { theme: 'github-light' },
   head: [
     ['link', { rel: 'icon', href: '/brainblox-docs/img/favicon.svg', type: 'image/svg+xml' }],
     ['meta', { property: 'og:image', content: 'https://anontzi.github.io/brainblox-docs/img/whats-next.webp' }],

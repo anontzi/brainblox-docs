@@ -14,7 +14,7 @@
   --vp-c-text-1: #1E1650; --vp-c-text-2: #4b4570; --vp-c-text-3: #7a7598;
   --vp-c-divider: #E4E0F5; --vp-c-gutter: #E4E0F5; --vp-c-border: #1E1650;
   --vp-code-bg: #F4F1FF; --vp-code-color: #3B2FC9;
-  --vp-code-block-bg: #1E1650; --vp-code-block-color: #ECE9FF;
+  --vp-code-block-bg: #FFFFFF; --vp-code-block-color: #1E1650; --vp-code-lang-color: #6a63a8; --vp-code-copy-code-bg: #F4F1FF; --vp-code-copy-code-hover-bg: #ECE9FF;
   --vp-sidebar-bg-color: #FBFAF4;
   --vp-nav-bg-color: rgba(251,250,244,.92);
   --vp-home-hero-name-color: #1E1650;
