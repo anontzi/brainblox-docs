@@ -19,7 +19,7 @@ Setiap glitch yang ditembak jatuh memberi +1 XP tambahan. Contoh Teach Q404 bern
 
 **Sync** menghantar ringkasan XP anda ke Solana Edgenet dalam satu transaksi bertandatangan ML-DSA. XP anda kekal bertandatangan dalam pelayar sehingga anda tekan Sync.
 
-**Claim test SOL** meminta gas daripada faucet Edgenet; jika anda tiada, Sync akan memintanya dahulu.
+Gas untuk Edgenet adalah percuma dan diminta untuk anda: jika anda tiada, Sync akan memintanya daripada faucet dahulu.
 
 ::: info Edgenet ditetapkan semula
 Jika Edgenet ditetapkan semula dan penyegerakan terakhir anda hilang, permainan menyedarinya apabila dalam talian dan mengira semula setiap rekod sebagai belum disegerakkan, jadi satu Sync memulihkan XP.

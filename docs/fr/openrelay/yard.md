@@ -14,7 +14,7 @@ Aujourd'hui, seul Edgenet accepte des transactions signées et payées par une c
 
 ## La page
 
-La page open relay liste les orders du yard et les exécute avec n'importe quel wallet Wallet Standard qui signe des transactions v1 (Phantom et Backpack le font).
+La page open relay liste les orders du yard et les exécute avec n'importe quel wallet Wallet Standard qui signe des transactions v1 Phantom et MetaMask ne signent pour l'instant que des transactions legacy et v0 (vérifié en décembre 2026), et un order de vault a besoin de v1 (environ 2,7 Ko, au-delà des 1 232 octets de v0). En attendant, les orders passent quand même : le relayer officiel exécute tout order que personne ne prend en 120 secondes, et chacun peut lancer son propre relayer depuis le repo.
 
 <Fig src="/img/openrelay-page.webp" caption="La page open relay : les plus gros orders d'abord, un avertissement sur tout vault contenant plus de 1 SOL." />
 

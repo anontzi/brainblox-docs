@@ -14,7 +14,7 @@
 
 ## 页面
 
-open relay 页面列出 yard 上的 order，并用任何支持 v1 交易签名的 Wallet Standard wallet 执行它们（Phantom 和 Backpack 都支持）。
+open relay 页面列出 yard 上的 order，并用任何支持 v1 交易签名的 Wallet Standard wallet 执行它们目前 Phantom 和 MetaMask 只签 legacy 和 v0 交易（2026 年 12 月核实），而 vault 的 order 需要 v1（约 2.7 KB，超过 v0 的 1,232 字节）。在钱包支持 v1 之前，order 照样会执行：官方 relayer 会在 120 秒内无人执行时接手，任何人也可以用仓库运行自己的 relayer。
 
 <Fig src="/img/openrelay-page.webp" caption="open relay 页面：金额最大的 order 排在前面，任何持有超过 1 SOL 的 vault 都会显示警告。" />
 

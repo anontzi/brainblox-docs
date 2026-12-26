@@ -33,6 +33,8 @@ npm run relayer
 
 `PORT` (lalai 8787) dan `MIN_FEE` (lamport yang mesti dibayar order, lalai 10,000) adalah pilihan.
 
+Untuk menjalankannya di mainnet dan memperoleh fee order, ikuti [Jalankan relayer sendiri](./run-relayer).
+
 ## API HTTP
 
 | Permintaan | Apa yang ia buat |

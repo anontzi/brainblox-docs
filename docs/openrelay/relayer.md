@@ -33,6 +33,8 @@ npm run relayer
 
 `PORT` (default 8787) and `MIN_FEE` (lamports an order must pay, default 10,000) are optional.
 
+To run one on mainnet and earn order fees, follow [Run your own relayer](./run-relayer).
+
 ## HTTP API
 
 | Request | What it does |

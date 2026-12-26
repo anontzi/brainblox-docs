@@ -33,6 +33,8 @@ npm run relayer
 
 `PORT` (8787 por defecto) y `MIN_FEE` (lamports que debe pagar un order, 10.000 por defecto) son opcionales.
 
+Para correr uno en mainnet y ganar los fees de los orders, sigue [Tu propio relayer](./run-relayer).
+
 ## API HTTP
 
 | Petición | Qué hace |

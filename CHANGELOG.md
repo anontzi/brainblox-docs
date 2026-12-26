@@ -2,6 +2,9 @@
 
 ## 2026-12-27
 
+- New page, Open relay → Run your own relayer: what a relayer earns and pays, a new wallet and a mainnet RPC, the command to run it on mainnet (`WAIT=0` to execute orders as soon as they reach the yard), every setting, in all six languages.
+- Open relay yard page: Phantom and MetaMask do not sign v1 transactions yet (the page said Phantom and Backpack did); orders still run through the official relayer after 120 seconds, in all six languages.
+- Missions and XP: no Claim test SOL button any more, Edgenet gas is claimed for you, in all six languages.
 - Official relayer page: a path without `/mainnet` or `/devnet` now means mainnet, in all six languages.
 - Open relay yard page: funds move on mainnet, devnet only if you pick it to try with test SOL (it still said devnet while we test), in all six languages.
 - Vault on mainnet: what happens when Edgenet is busy while posting to the yard (the bunker retries by itself; press Post to the yard again if needed), in all six languages.

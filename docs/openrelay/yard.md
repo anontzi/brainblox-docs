@@ -14,7 +14,7 @@ Today only Edgenet accepts transactions signed and paid by an ML-DSA key. Your o
 
 ## The page
 
-The open relay page lists the yard's orders and executes them with any Wallet Standard wallet that signs v1 transactions (Phantom and Backpack do).
+The open relay page lists the yard's orders and executes them with any Wallet Standard wallet that signs v1 transactions Phantom and MetaMask only sign legacy and v0 transactions so far (checked December 2026), and a vault order needs v1 (it is about 2.7 KB, over v0's 1,232 bytes). Until wallets add v1, orders still run: the official relayer executes any order nobody takes within 120 seconds, and anyone can run their own relayer from the repo.
 
 <Fig src="/img/openrelay-page.webp" caption="The open relay page: biggest orders first, a warning on any vault holding more than 1 SOL." />
 

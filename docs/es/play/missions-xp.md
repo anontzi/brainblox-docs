@@ -19,7 +19,7 @@ Cada glitch derribado suma +1 XP extra. Los ejemplos de Teach Q404 dan 5 XP cada
 
 **Sync** envía un resumen de tu XP a Solana Edgenet en una sola transacción firmada con ML-DSA. Tu XP queda firmada en el navegador hasta que pulsas Sync.
 
-**Claim test SOL** pide gas al faucet de Edgenet; si no tienes, Sync se lo pide primero.
+El gas de Edgenet es gratis y se pide por ti: si no tienes, Sync se lo pide primero al faucet.
 
 ::: info Reinicio de Edgenet
 Si Edgenet se reinició y tu última sincronización ya no está, el juego lo nota cuando está en línea y vuelve a contar cada registro como no sincronizado, así que un solo Sync recupera la XP.

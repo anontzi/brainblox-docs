@@ -19,7 +19,7 @@ Every glitch you shoot down is +1 XP on top. Teach Q404 examples are 5 XP each.
 
 **Sync** sends a summary of your XP to Solana Edgenet in one ML-DSA-signed transaction. Your XP stays signed in the browser until you press Sync.
 
-**Claim test SOL** asks the Edgenet faucet for gas; if you have none, Sync asks the faucet first.
+Gas for Edgenet is free and claimed for you: if you have none, Sync asks the faucet first.
 
 ::: info Edgenet reset
 If Edgenet was reset and your last sync is gone, the game notices when it is online and counts every record as not synced again, so one Sync puts the XP back.

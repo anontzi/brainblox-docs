@@ -19,7 +19,7 @@
 
 **Sync** 用一笔 ML-DSA 签名的交易把你的 XP 汇总发送到 Solana Edgenet。在你点击 Sync 之前，XP 一直以签名形式保存在浏览器里。
 
-**Claim test SOL** 向 Edgenet 水龙头申请 gas；如果你没有 gas，Sync 会先自动申请。
+Edgenet 的 gas 免费且会自动为你申请：如果你没有 gas，Sync 会先向水龙头申请。
 
 ::: info Edgenet 重置
 如果 Edgenet 被重置、你上一次同步不见了，游戏联网时会发现，并把每条记录重新算作未同步，所以点一次 Sync 就能找回 XP。
