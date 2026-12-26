@@ -1,0 +1,51 @@
+# Orders
+
+<p class="sub">An order is 158 bytes, signed offline with ML-DSA-44. The program reads the same bytes and checks every field before any SOL moves.</p>
+
+## The fields
+
+| Bytes | Field | What the program checks |
+|---|---|---|
+| 0–18 | `"brainblox-openrelay"` | must match |
+| 19 | version, `1` | must match |
+| 20 | network: `1` devnet, `2` mainnet | must match the network the program was built for |
+| 21–52 | program address | must be this program |
+| 53–84 | vault address | must be the vault in the instruction |
+| 85–92 | order number | must be the vault's next number; it goes up by one when the order runs |
+| 93–100 | expires (unix seconds) | refused after this time |
+| 101 | kind: `1` send SOL, `2` close the vault | unknown kinds are refused |
+| 102–133 | destination | must be the destination account in the instruction |
+| 134–141 | amount (lamports) | sent to the destination; `0` for a close |
+| 142–149 | fee (lamports) | paid to whoever sends the order |
+| 150–157 | minimum received | for swap orders later; signed, not used yet |
+
+The signature is 2,420 bytes. An `Execute` instruction is 2,579 bytes, so it is sent as a v1 transaction (up to 4,096 bytes, live on mainnet since September 2026). One order with its ML-DSA check uses about 275,000 compute units.
+
+## Why each field is there
+
+- **Program, network and vault** stop an order from being used anywhere else.
+- **Order number** stops replays: each order runs once, in order. A refused order does not use up its number.
+- **Expires** stops anyone from holding an order and sending it much later.
+- **Destination, amount and fee** are signed, so nobody can change where the SOL goes or raise their own fee.
+
+## Error codes
+
+| Code | Name | Meaning |
+|---|---|---|
+| 3 | WrongVaultAddress | the vault address does not match the key |
+| 4 | VaultExists | the vault is already made |
+| 5 | NotAVault | not an open vault |
+| 6 | WrongDomain | not a Brainblox order |
+| 7 | WrongNetwork | signed for another network |
+| 8 | WrongProgram | signed for another program |
+| 9 | WrongVault | signed for another vault |
+| 10 | UnknownKind | unknown order kind |
+| 11 | WrongDestination | another destination than the one signed |
+| 12 | WrongOrderNumber | already done, or not its turn yet |
+| 13 | Expired | the order has expired |
+| 14 | BadSignature | the signature does not match the vault's key |
+| 15 | NotEnoughFunds | more than the vault holds, or its rent |
+| 16 | BadOrder | a close order with an amount |
+| 17 | TooBig | more than 1 SOL in one order |
+
+Full spec: [ORDER.md](https://github.com/anontzi/brainblox-openrelay/blob/main/ORDER.md)
