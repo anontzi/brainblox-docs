@@ -103,11 +103,8 @@ export default defineConfig({
       { text: 'Developers', link: '/developers/lean', activeMatch: '^/(developers|about)/' },
       { text: 'Play', link: 'https://brainblox.world/play.html' },
     ],
-    sidebar: {
-      '/start/': guide, '/play/': guide, '/key/': guide, '/bunker/': guide,
-      '/openrelay/': openrelay,
-      '/developers/': developers, '/about/': developers,
-    },
+    // One sidebar with every section on every page, like GitBook; sections fold.
+    sidebar: [...guide, ...openrelay, ...developers].map(g => ({ ...g, collapsed: false })),
     socialLinks: [
       { icon: 'github', link: 'https://github.com/anontzi/brainblox' },
       { icon: 'x', link: 'https://x.com/brainbloxsol' },
