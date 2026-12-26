@@ -1,6 +1,6 @@
 # Cómo funciona open relay
 
-<p class="sub">Un vault que solo tu clave ML-DSA puede mover, y orders que cualquiera puede enviar. Ningún servidor en el que tengas que confiar.</p>
+<p class="sub">Un vault que solo tu clave ML-DSA puede mover, y orders que cualquiera puede enviar. Ningún servidor en el que tengas que confiar. Pruébalo ya con SOL de prueba: abre <a href="https://brainblox.world/bunker?net=devnet">brainblox.world/bunker</a> y elige Devnet en el menú Network. El vault de mainnet llega pronto.</p>
 
 <span class="pill devnet">En devnet</span> <span class="pill soon">UI próximamente</span>
 

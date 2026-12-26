@@ -1,6 +1,6 @@
 # Cara open relay berfungsi
 
-<p class="sub">Vault yang hanya boleh digerakkan oleh kunci ML-DSA anda, dan order yang boleh dihantar oleh sesiapa sahaja. Tiada pelayan yang perlu anda percayai.</p>
+<p class="sub">Vault yang hanya boleh digerakkan oleh kunci ML-DSA anda, dan order yang boleh dihantar oleh sesiapa sahaja. Tiada pelayan yang perlu anda percayai. Cuba sekarang dengan SOL ujian: buka <a href="https://brainblox.world/bunker?net=devnet">brainblox.world/bunker</a> dan pilih Devnet dalam menu Network. Vault mainnet akan datang tidak lama lagi.</p>
 
 <span class="pill devnet">Di devnet</span> <span class="pill soon">UI akan datang</span>
 

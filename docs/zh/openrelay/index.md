@@ -1,6 +1,6 @@
 # Open relay 工作原理
 
-<p class="sub">只有你的 ML-DSA 密钥能动用的 vault，以及任何人都能发送的 order。不需要信任任何服务器。</p>
+<p class="sub">只有你的 ML-DSA 密钥能动用的 vault，以及任何人都能发送的 order。不需要信任任何服务器。 现在就可以用测试 SOL 试用：打开 <a href="https://brainblox.world/bunker?net=devnet">brainblox.world/bunker</a>，在 Network 菜单中选择 Devnet。mainnet vault 即将推出。</p>
 
 <span class="pill devnet">在 devnet 上</span> <span class="pill soon">UI 即将推出</span>
 

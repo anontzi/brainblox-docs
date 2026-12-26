@@ -1,6 +1,6 @@
 # How open relay works
 
-<p class="sub">A vault only your ML-DSA key can move, and orders anyone can send. No server you have to trust.</p>
+<p class="sub">A vault only your ML-DSA key can move, and orders anyone can send. No server you have to trust. Try it now with test SOL: open <a href="https://brainblox.world/bunker?net=devnet">brainblox.world/bunker</a> and pick Devnet in the Network menu. The mainnet vault is coming soon.</p>
 
 <span class="pill devnet">On devnet</span> <span class="pill soon">UI coming</span>
 

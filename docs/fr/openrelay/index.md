@@ -1,6 +1,6 @@
 # Fonctionnement d'open relay
 
-<p class="sub">Un vault que seule votre clé ML-DSA peut déplacer, et des orders que tout le monde peut envoyer. Aucun serveur auquel vous devez faire confiance.</p>
+<p class="sub">Un vault que seule votre clé ML-DSA peut déplacer, et des orders que tout le monde peut envoyer. Aucun serveur auquel vous devez faire confiance. Essayez-le dès maintenant avec des SOL de test : ouvrez <a href="https://brainblox.world/bunker?net=devnet">brainblox.world/bunker</a> et choisissez Devnet dans le menu Network. Le vault mainnet arrive bientôt.</p>
 
 <span class="pill devnet">Sur devnet</span> <span class="pill soon">UI bientôt</span>
 
