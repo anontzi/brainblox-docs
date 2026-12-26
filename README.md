@@ -2,7 +2,7 @@
 
 The documentation for [Brainblox](https://brainblox.world): the game, your post-quantum ML-DSA key, the bunker, the open relay vault and the developer tools.
 
-**Read it:** https://anontzi.github.io/brainblox-docs/
+**Read it:** https://docs.brainblox.world
 
 ## Sections
 
@@ -24,7 +24,7 @@ English, Français, Русский, 中文, Español and Bahasa Melayu. Pick one
 
 ```sh
 npm install
-npm run docs:dev      # http://localhost:5173/brainblox-docs/
+npm run docs:dev      # http://localhost:5173/
 npm run docs:build    # writes docs/.vitepress/dist
 ```
 

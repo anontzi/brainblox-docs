@@ -44,14 +44,15 @@ function theme(lang: Lang): DefaultTheme.Config {
 
 export default defineConfig({
   title: 'Brainblox Docs',
-  base: '/brainblox-docs/',
+  sitemap: { hostname: 'https://docs.brainblox.world' },
+  base: '/',
   cleanUrls: true,
   lastUpdated: true,
   appearance: false,
   markdown: { theme: 'github-light' },
   head: [
-    ['link', { rel: 'icon', href: '/brainblox-docs/img/favicon.svg', type: 'image/svg+xml' }],
-    ['meta', { property: 'og:image', content: 'https://anontzi.github.io/brainblox-docs/img/whats-next.webp' }],
+    ['link', { rel: 'icon', href: '/img/favicon.svg', type: 'image/svg+xml' }],
+    ['meta', { property: 'og:image', content: 'https://docs.brainblox.world/img/whats-next.webp' }],
   ],
   locales: Object.fromEntries(LANGS.map(l => [
     l.code === 'en' ? 'root' : l.code,

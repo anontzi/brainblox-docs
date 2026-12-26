@@ -8,3 +8,4 @@
 - Six languages: English, Français, Русский, 中文, Español and Bahasa Melayu. A flag button shows the current language and lists the others; picking one opens the same page in that language. Technical terms, code and game text stay in English.
 - "Help improve this page" at the bottom of every page: Edit this page (pull request) and Report an issue, plus a Contribute page, CONTRIBUTING.md and issue templates.
 - US English spelling.
+- Set up for docs.brainblox.world: the site is served from the root of that domain (CNAME, sitemap, social image).

@@ -2,11 +2,12 @@
 // Language button: the current language's flag; the dropdown lists only the other languages
 // and opens the same page in the one you pick.
 import { ref, computed, watch, onMounted, onBeforeUnmount } from 'vue'
-import { useRoute, withBase } from 'vitepress'
+import { useRoute, useData, withBase } from 'vitepress'
 import { LANGS } from '../../i18n'
 import { useLang } from '../lang'
 
 const route = useRoute()
+const { site } = useData()
 const { lang } = useLang()
 const open = ref(false)
 const box = ref<HTMLElement>()
@@ -14,7 +15,8 @@ const others = computed(() => LANGS.filter(l => l.code !== lang.value.code))
 
 // path of this page without the base and language prefix, e.g. "openrelay/sdk"
 const rest = computed(() => {
-  let p = route.path.replace(/^\/brainblox-docs\//, '/')
+  const base = site.value.base
+  let p = route.path.startsWith(base) ? '/' + route.path.slice(base.length) : route.path
   const cur = lang.value.prefix
   if (cur !== '/' && p.startsWith(cur)) p = '/' + p.slice(cur.length)
   return p.replace(/^\//, '')
