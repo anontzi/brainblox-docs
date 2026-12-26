@@ -14,7 +14,7 @@ Hari ini hanya Edgenet menerima transaksi yang ditandatangani dan dibayar oleh k
 
 ## Halaman
 
-Halaman open relay menyenaraikan order di yard dan melaksanakannya dengan mana-mana wallet Wallet Standard yang menandatangani transaksi v1 Backpack menandatangani transaksi v1 (sejak Oktober 2026), jadi dengan Backpack dipasang halaman terus menunjukkan **Connect Backpack**. Phantom dan MetaMask setakat ini hanya menandatangani legacy dan v0, sedangkan order vault memerlukan v1 (kira-kira 2.7 KB, melebihi 1,232 bait v0), jadi halaman menunjukkannya berwarna kelabu sebagai "can't sign v1 yet". Tanpa wallet v1, order tetap berjalan: relayer rasmi melaksanakan mana-mana order yang tiada siapa ambil dalam 120 saat, dan sesiapa boleh menjalankan relayer sendiri daripada repo.
+Halaman open relay menyenaraikan order di yard dan melaksanakannya dengan mana-mana wallet Wallet Standard yang menandatangani transaksi v1 Backpack dan Jupiter Wallet menandatangani transaksi v1, jadi dengan salah satunya dipasang halaman terus menunjukkan **Connect Backpack** atau **Connect Jupiter Wallet**. Phantom dan MetaMask setakat ini hanya menandatangani legacy dan v0, sedangkan order vault memerlukan v1 (kira-kira 2.7 KB, melebihi 1,232 bait v0), jadi halaman menunjukkannya berwarna kelabu sebagai "can't sign v1 yet". Tanpa wallet v1, order tetap berjalan: relayer rasmi melaksanakan mana-mana order yang tiada siapa ambil dalam 120 saat, dan sesiapa boleh menjalankan relayer sendiri daripada repo.
 
 <Fig src="/img/openrelay-page.webp" caption="Halaman open relay: order terbesar dahulu, amaran pada mana-mana vault yang memegang lebih daripada 1 SOL." />
 

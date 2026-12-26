@@ -14,7 +14,7 @@
 
 ## 页面
 
-open relay 页面列出 yard 上的 order，并用任何支持 v1 交易签名的 Wallet Standard wallet 执行它们Backpack 支持签署 v1 交易（自 2026 年 10 月起），装了 Backpack，页面会立刻显示 **Connect Backpack**。Phantom 和 MetaMask 目前只签 legacy 和 v0，而 vault 的 order 需要 v1（约 2.7 KB，超过 v0 的 1,232 字节），所以页面会把它们显示为灰色的“can't sign v1 yet”。没有 v1 钱包时，order 照样会执行：官方 relayer 会在 120 秒内无人执行时接手，任何人也可以用仓库运行自己的 relayer。
+open relay 页面列出 yard 上的 order，并用任何支持 v1 交易签名的 Wallet Standard wallet 执行它们Backpack 和 Jupiter Wallet 都支持签署 v1 交易，装了其中任意一个，页面会立刻显示 **Connect Backpack** 或 **Connect Jupiter Wallet**。Phantom 和 MetaMask 目前只签 legacy 和 v0，而 vault 的 order 需要 v1（约 2.7 KB，超过 v0 的 1,232 字节），所以页面会把它们显示为灰色的“can't sign v1 yet”。没有 v1 钱包时，order 照样会执行：官方 relayer 会在 120 秒内无人执行时接手，任何人也可以用仓库运行自己的 relayer。
 
 <Fig src="/img/openrelay-page.webp" caption="open relay 页面：金额最大的 order 排在前面，任何持有超过 1 SOL 的 vault 都会显示警告。" />
 

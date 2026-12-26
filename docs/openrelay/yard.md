@@ -14,7 +14,7 @@ Today only Edgenet accepts transactions signed and paid by an ML-DSA key. Your o
 
 ## The page
 
-The open relay page lists the yard's orders and executes them with any Wallet Standard wallet that signs v1 transactions Backpack signs v1 transactions (since October 2026), so with Backpack installed the page shows **Connect Backpack** right away. Phantom and MetaMask only sign legacy and v0 so far, and a vault order needs v1 (about 2.7 KB, over v0's 1,232 bytes), so the page shows them greyed out as "can't sign v1 yet". Without a v1 wallet, orders still run: the official relayer executes any order nobody takes within 120 seconds, and anyone can run their own relayer from the repo.
+The open relay page lists the yard's orders and executes them with any Wallet Standard wallet that signs v1 transactions Backpack and Jupiter Wallet sign v1 transactions, so with either installed the page shows **Connect Backpack** or **Connect Jupiter Wallet** right away. Phantom and MetaMask only sign legacy and v0 so far, and a vault order needs v1 (about 2.7 KB, over v0's 1,232 bytes), so the page shows them greyed out as "can't sign v1 yet". Without a v1 wallet, orders still run: the official relayer executes any order nobody takes within 120 seconds, and anyone can run their own relayer from the repo.
 
 <Fig src="/img/openrelay-page.webp" caption="The open relay page: biggest orders first, a warning on any vault holding more than 1 SOL." />
 
