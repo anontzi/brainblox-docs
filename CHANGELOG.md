@@ -2,6 +2,7 @@
 
 ## 2026-12-26
 
+- Open relay status in every language: the BloxVault program is live on mainnet as a verified build (`3Uf6QVa2…`).
 - Vault fees and the $BBLX burn, in every language: on mainnet every order pays its executor 0.001 SOL plus 0.1% and burns 69 $BBLX from the vault (690 $BBLX to start, enough for 10 orders; a warning at 3 orders left); devnet stays at 0.00001 SOL with no burn. Order format pages show version 1 (devnet, 158 bytes) and version 2 (mainnet and its devnet test program, 238 bytes, with the burn and platform fee fields). A vault holding more than 1 SOL closes in one go.
 - Official relayer page: one relayer at relay.brainblox.world for devnet and mainnet (`/devnet`, `/mainnet` paths), the yard watcher, and the network name in yard memos, in every language.
 - The bunker app is brainblox.world/bunker installed from the browser, with the same key as the game; bunker.brainblox.world only moves a key the browser kept there, in every language.

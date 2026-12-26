@@ -32,7 +32,7 @@
 | SDK, relayer, yard, страница open relay | Готовы, проверены от начала до конца в devnet и Edgenet |
 | Тесты | 23, каждый обман отклонён |
 | UI на странице bunker и в игре | Скоро |
-| Mainnet | Разворачивается сейчас: каждый ордер сжигает 69 $BBLX и платит исполнителю 0,001 SOL плюс 0,1% |
+| Mainnet | Запущено, проверенная программа [`3Uf6QVa2…`](https://solscan.io/account/3Uf6QVa2hbpDzVLyTTcvVvw7HiXgga1PGhz1owVCa743): каждый ордер сжигает 69 $BBLX и платит исполнителю 0,001 SOL плюс 0,1% |
 | Аудит | Без аудита: один order — не больше 1 SOL |
 
 Исходники: [github.com/anontzi/brainblox-openrelay](https://github.com/anontzi/brainblox-openrelay)

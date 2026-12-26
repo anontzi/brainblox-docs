@@ -32,7 +32,7 @@ Tandatangan ML-DSA asli Solana (SIMD-0759) sudah aktif di Edgenet dan dijangka d
 | SDK, relayer, yard, halaman open relay | Siap, diuji hujung ke hujung di devnet dan Edgenet |
 | Ujian | 23, setiap penipuan ditolak |
 | UI di halaman bunker dan dalam permainan | Akan datang |
-| Mainnet | Sedang dideploy: setiap order membakar 69 $BBLX dan membayar pelaksananya 0.001 SOL tambah 0.1% |
+| Mainnet | Sudah live, program disahkan [`3Uf6QVa2…`](https://solscan.io/account/3Uf6QVa2hbpDzVLyTTcvVvw7HiXgga1PGhz1owVCa743): setiap order membakar 69 $BBLX dan membayar pelaksananya 0.001 SOL tambah 0.1% |
 | Audit | Belum diaudit: satu order mengambil paling banyak 1 SOL |
 
 Sumber: [github.com/anontzi/brainblox-openrelay](https://github.com/anontzi/brainblox-openrelay)
