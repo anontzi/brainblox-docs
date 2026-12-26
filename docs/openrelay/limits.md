@@ -25,6 +25,12 @@ The limit does not stop anyone from sending more SOL to a vault, and a bug could
 
 Not covered yet: fuzzing and formal checks of the order rules.
 
+## Transaction size
+
+A swap is the largest order: the order and its ML-DSA-44 signature take about 2.7 KB, and every account of the Jupiter route is written in full, because v1 transactions have no address lookup tables. Solana caps a v1 transaction at 4,096 bytes, so the executor asks Jupiter for routes with few accounts and asks again with fewer when the transaction is still too large. A swap can therefore take a slightly worse route than the best one; the signed minimum still holds.
+
+SIMD-0742 would raise the v1 limit to 8,192 bytes. We shared our mainnet numbers in [SIMD discussion #795](https://github.com/solana-foundation/solana-improvement-documents/discussions/795).
+
 ## Keys
 
 Your ML-DSA secret key never leaves the device that signs; the program only sees public keys and signatures. There is no recovery: keep your 24 words.

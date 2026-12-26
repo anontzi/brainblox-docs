@@ -25,6 +25,12 @@ Had ini tidak menghalang sesiapa menghantar lebih banyak SOL ke vault, dan pepij
 
 Belum diliputi: fuzzing dan semakan formal peraturan order.
 
+## Saiz transaksi
+
+Swap ialah order yang paling besar: order dan tandatangan ML-DSA-44-nya mengambil kira-kira 2.7 KB, dan setiap akaun dalam laluan Jupiter ditulis sepenuhnya, kerana transaksi v1 tiada address lookup tables. Solana mengehadkan transaksi v1 kepada 4,096 bait, jadi pelaksana meminta laluan Jupiter dengan sedikit akaun, dan meminta semula dengan lebih sedikit jika transaksi masih terlalu besar. Oleh itu swap kadangkala mengambil laluan yang sedikit kurang baik; jumlah minimum yang ditandatangani tetap terjamin.
+
+SIMD-0742 akan menaikkan had v1 kepada 8,192 bait. Kami berkongsi data mainnet kami dalam [perbincangan SIMD #795](https://github.com/solana-foundation/solana-improvement-documents/discussions/795).
+
 ## Kunci
 
 Kunci rahsia ML-DSA anda tidak pernah meninggalkan peranti yang menandatangani; program hanya melihat kunci awam dan tandatangan. Tiada pemulihan: simpan 24 perkataan anda.

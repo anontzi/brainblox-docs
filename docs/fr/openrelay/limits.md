@@ -25,6 +25,12 @@ La limite n'empêche personne d'envoyer plus de SOL à un vault, et un bug pourr
 
 Pas encore couvert : fuzzing et vérifications formelles des règles d'order.
 
+## Taille des transactions
+
+Un swap est l'order le plus lourd : l'order et sa signature ML-DSA-44 prennent environ 2,7 Ko, et chaque compte de la route Jupiter est écrit en entier, car les transactions v1 n'ont pas d'address lookup tables. Solana limite une transaction v1 à 4 096 octets, donc l'exécutant demande à Jupiter des routes avec peu de comptes, et en redemande avec moins si la transaction reste trop grande. Un swap peut donc prendre une route un peu moins bonne que la meilleure ; le minimum signé reste garanti.
+
+SIMD-0742 porterait la limite v1 à 8 192 octets. Nous avons partagé nos chiffres mainnet dans la [discussion SIMD n° 795](https://github.com/solana-foundation/solana-improvement-documents/discussions/795).
+
 ## Clés
 
 Votre clé secrète ML-DSA ne quitte jamais l'appareil qui signe ; le programme ne voit que des clés publiques et des signatures. Il n'y a aucune récupération : gardez vos 24 mots.

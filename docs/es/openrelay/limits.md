@@ -25,6 +25,12 @@ El límite no impide que alguien envíe más SOL a un vault, y un bug podría sa
 
 Aún no cubierto: fuzzing y verificación formal de las reglas de los orders.
 
+## Tamaño de la transacción
+
+Un swap es la order más grande: la order y su firma ML-DSA-44 ocupan unos 2,7 KB, y cada cuenta de la ruta de Jupiter se escribe completa, porque las transacciones v1 no tienen address lookup tables. Solana limita una transacción v1 a 4.096 bytes, así que el ejecutor pide a Jupiter rutas con pocas cuentas y vuelve a pedir con menos si la transacción sigue siendo demasiado grande. Por eso un swap puede tomar una ruta un poco peor que la mejor; el mínimo firmado se mantiene.
+
+SIMD-0742 subiría el límite de v1 a 8.192 bytes. Compartimos nuestros datos de mainnet en la [discusión SIMD #795](https://github.com/solana-foundation/solana-improvement-documents/discussions/795).
+
 ## Claves
 
 Tu clave secreta ML-DSA nunca sale del dispositivo que firma; el programa solo ve claves públicas y firmas. No hay recuperación: guarda tus 24 palabras.

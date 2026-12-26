@@ -25,6 +25,12 @@
 
 尚未覆盖：模糊测试（fuzzing）和 order 规则的形式化验证。
 
+## 交易大小
+
+swap 是最大的 order：order 及其 ML-DSA-44 签名约占 2.7 KB，而 Jupiter 路由中的每个账户都要完整写入，因为 v1 交易没有 address lookup tables。Solana 将 v1 交易限制为 4,096 字节，所以执行者会向 Jupiter 请求账户较少的路由，交易仍然过大时再用更少的账户重试。因此 swap 有时走的不是最优路由；签名中的最少到账数仍然有效。
+
+SIMD-0742 提议把 v1 上限提高到 8,192 字节。我们在 [SIMD 讨论 #795](https://github.com/solana-foundation/solana-improvement-documents/discussions/795) 中分享了 mainnet 上的数据。
+
 ## 密钥
 
 你的 ML-DSA 私钥永远不会离开签名的设备；程序只看得到公钥和签名。没有任何恢复手段：保管好你的 24 个单词。

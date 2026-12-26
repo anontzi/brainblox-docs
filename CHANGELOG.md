@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-27
+
+- Limits and safety: a new Transaction size section on why a swap can take a slightly worse route (the order and ML-DSA-44 signature take about 2.7 KB, v1 transactions are capped at 4,096 bytes with no lookup tables), SIMD-0742 and our numbers in SIMD discussion #795. In all six languages.
+
 ## 2026-12-26 (SDK on npm)
 
 - SDK page: install from npm (`npm install brainblox-openrelay`) and import `brainblox-openrelay/order`, `/route` and `/yard`; build your own app, issues and pull requests welcome. In all six languages.
