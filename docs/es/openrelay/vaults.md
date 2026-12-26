@@ -31,11 +31,24 @@ Un order de cierre envía todo lo que tiene el vault, rent incluido, a la direcc
 |---|---|---|
 | Comisión para el ejecutor | 0,00001 SOL | 0,001 SOL más el 0,1 % de lo que envía la orden |
 | Quemado por orden | nada | 69 $BBLX de tu vault |
-| Formato de orden | versión 1 | versión 2 |
+| Formato de orden | versión 1 | versión 3 |
 
-Toda la comisión es para quien ejecuta la orden; Brainblox no se queda nada. En mainnet tu vault también guarda $BBLX para las quemas: justo después de activarlo, envía al menos **690 $BBLX** a la dirección $BBLX de tu vault (suficiente para 10 órdenes). El bunker te avisa cuando quedan 3 órdenes o menos, y Send espera hasta que recargues. Un cierre quema 69 y devuelve el resto de tus $BBLX junto con los SOL.
+Toda la comisión es para quien ejecuta la orden; Brainblox no se queda nada. En mainnet tu vault también guarda $BBLX para las quemas: justo después de activarlo, envía al menos **690 $BBLX** a la dirección de tu vault, la misma que para los SOL (tu wallet los pone en la cuenta $BBLX del vault) (suficiente para 10 órdenes). El bunker te avisa cuando quedan 3 órdenes o menos, y Send espera hasta que recargues. Un cierre quema 69 y devuelve el resto de tus $BBLX junto con los SOL.
 
 Un vault con más de lo que puede llevar una orden (1 SOL) también se cierra de una vez: el bunker firma primero órdenes de envío por el resto y luego el cierre, todo con un solo PIN, y se ejecutan en orden.
+
+## USDC y swaps (mainnet)
+
+En mainnet un vault guarda **USDC** además de SOL, y cambia a través de **Jupiter** directamente desde el vault. Envía SOL, USDC y $BBLX a la misma dirección del vault desde una wallet (algunos exchanges no envían a direcciones de programa).
+
+| Cambias | Va |
+|---|---|
+| SOL ⇄ USDC | a tu vault, o a cualquier dirección |
+| SOL o USDC → cualquier otro token | directo a una dirección |
+
+El bunker primero le pide un precio a Jupiter, con un slippage dinámico de 3% como máximo, y luego firmas sin conexión. El order dice lo mínimo que recibes: si el precio baja de eso, el swap no corre y no sale nada de tu vault. Caduca en 10 minutos. Un order cambia como máximo 1 SOL o 100 USDC.
+
+Las comisiones van al ejecutor: 0,001 SOL más el 0,1% de lo que sale del vault (en USDC cuando son USDC; para USDC → SOL, el 0,1% de los SOL que recibes), más unos 0,002 SOL cuando la dirección necesita una cuenta de token nueva. Cada order quema 69 $BBLX. Un cierre también devuelve tus USDC.
 
 ::: danger Guarda tus 24 palabras
 No hay recuperación. Si se pierde la clave, se pierde lo que tiene el vault.

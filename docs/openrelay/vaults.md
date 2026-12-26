@@ -31,11 +31,24 @@ A close order sends everything the vault holds, its rent included, to an address
 |---|---|---|
 | Fee to the executor | 0.00001 SOL | 0.001 SOL plus 0.1% of what the order sends |
 | Burned per order | nothing | 69 $BBLX from your vault |
-| Order format | version 1 | version 2 |
+| Order format | version 1 | version 3 |
 
-The whole fee goes to whoever executes the order; Brainblox takes nothing. On mainnet your vault also holds $BBLX for the burns: right after you activate, send at least **690 $BBLX** to your vault's $BBLX address (enough for 10 orders). The bunker warns you when 3 orders or fewer are left, and Send waits until you top up. A close burns 69 and sends the rest of your $BBLX back with the SOL.
+The whole fee goes to whoever executes the order; Brainblox takes nothing. On mainnet your vault also holds $BBLX for the burns: right after you activate, send at least **690 $BBLX** to your vault address, the same one as for SOL (your wallet puts it in the vault's own $BBLX account) (enough for 10 orders). The bunker warns you when 3 orders or fewer are left, and Send waits until you top up. A close burns 69 and sends the rest of your $BBLX back with the SOL.
 
 A vault holding more than one order may take (1 SOL) closes in one go too: the bunker signs send orders for the rest first, then the close, all with one PIN, and they run in order.
+
+## USDC and swaps (mainnet)
+
+On mainnet a vault holds **USDC** as well as SOL, and swaps through **Jupiter** straight from the vault. Send SOL, USDC and $BBLX to the same vault address from a wallet (some exchanges do not send to program addresses).
+
+| You swap | It goes |
+|---|---|
+| SOL ⇄ USDC | into your vault, or to any address |
+| SOL or USDC → any other token | straight to an address |
+
+The bunker asks Jupiter for a price first, with a dynamic slippage of at most 3%, then you sign offline. The order says the least you get: if the price moves past it, the swap does not run and nothing leaves your vault. It expires in 10 minutes. One order swaps at most 1 SOL or 100 USDC.
+
+Fees go to the executor: 0.001 SOL plus 0.1% of what leaves the vault (in USDC when it is USDC; for USDC → SOL, 0.1% of the SOL you get), plus about 0.002 SOL when the address needs a new token account. Every order burns 69 $BBLX. A close sends your USDC back too.
 
 ::: danger Keep your 24 words
 There is no recovery. If the key is lost, so is what the vault holds.

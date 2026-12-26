@@ -1,6 +1,6 @@
 # Orders
 
-<p class="sub">Order ialah 158 bait (versi 1) atau 238 bait (versi 2), ditandatangani di luar talian dengan ML-DSA-44. Program membaca bait yang sama dan menyemak setiap medan sebelum mana-mana SOL bergerak.</p>
+<p class="sub">Order ialah 158 bait (versi 1), 238 bait (versi 2) atau 279 bait (versi 3, dengan USDC dan swap), ditandatangani di luar talian dengan ML-DSA-44. Program membaca bait yang sama dan menyemak setiap medan sebelum apa-apa bergerak.</p>
 
 ## Medan
 
@@ -17,13 +17,18 @@
 | 102–133 | destinasi | mesti akaun destinasi dalam arahan |
 | 134–141 | jumlah (lamport) | dihantar ke destinasi; `0` untuk penutupan |
 | 142–149 | fee (lamport) | dibayar kepada penghantar order |
-| 150–157 | minimum diterima | untuk order swap kemudian; ditandatangani, belum digunakan |
+| 150–157 | minimum diterima | swap: paling sedikit yang mesti diterima destinasi; `0` untuk order versi 3 yang lain |
 | 158–189 | mint token yang dibakar (versi 2) | dibakar daripada akaun token vault; semua sifar jika tiada |
 | 190–197 | jumlah dibakar (versi 2) | unit token mentah; di mainnet bunker menulis 69 $BBLX |
 | 198–229 | alamat platform (versi 2) | menerima yuran platform; semua sifar jika tiada |
 | 230–237 | yuran platform (versi 2) | lamport; bunker menulis 0 |
+| 238 | apa yang keluar dari vault (versi 3) | `0` SOL, `1` USDC |
+| 239–270 | token yang dibeli swap (versi 3) | mint-nya; semua sifar untuk SOL |
+| 271–278 | yuran dalam USDC (versi 3) | unit mentah, dibayar kepada penghantar order apabila USDC keluar dari vault |
 
 Order versi 1 berjalan pada program devnet yang digunakan semua orang (`eyr2uY8w…`). Order versi 2 berjalan pada program mainnet dan salinan ujiannya di devnet (`92cERu4E…`); pembakaran dan yuran platform ditandatangani seperti yang lain, jadi tiada siapa boleh melangkau atau mengubahnya.
+
+Order versi 3 berjalan pada program mainnet: kind `3` menghantar USDC, kind `4` menukar SOL atau USDC melalui Jupiter untuk sekurang-kurangnya minimum diterima. Pelaksana swap memilih laluannya; program menyemak bahawa tidak lebih daripada jumlah itu keluar dari vault dan sekurang-kurangnya minimum tiba.
 
 Tandatangan ialah 2,420 bait. Arahan `Execute` ialah 2,579 bait (2,659 untuk versi 2), jadi ia dihantar sebagai transaksi v1 (sehingga 4,096 bait, aktif di mainnet sejak September 2026). Satu order dengan semakan ML-DSAnya menggunakan kira-kira 275,000 compute unit.
 
@@ -52,6 +57,10 @@ Tandatangan ialah 2,420 bait. Arahan `Execute` ialah 2,579 bait (2,659 untuk ver
 | 14 | BadSignature | tandatangan tidak sepadan dengan kunci vault |
 | 15 | NotEnoughFunds | lebih daripada yang dipegang vault, atau rentnya |
 | 16 | BadOrder | order tutup dengan jumlah |
-| 17 | TooBig | lebih daripada 1 SOL dalam satu order |
+| 17 | TooBig | lebih daripada 1 SOL atau 100 USDC dalam satu order |
+| 18 | BadTokenAccounts | akaun token yang salah untuk order ini |
+| 19 | NotEnoughTokens | vault memegang kurang token daripada yang diperlukan order |
+| 20 | BadSwap | laluan swap melakukan sesuatu yang tidak dibenarkan |
+| 21 | TooLittleOut | swap memberi kurang daripada minimum yang ditandatangani |
 
 Spesifikasi penuh: [ORDER.md](https://github.com/anontzi/brainblox-openrelay/blob/main/ORDER.md)

@@ -31,11 +31,24 @@ Order tutup menghantar semua yang dipegang vault, termasuk rentnya, ke alamat pi
 |---|---|---|
 | Yuran kepada pelaksana | 0.00001 SOL | 0.001 SOL tambah 0.1% daripada jumlah yang dihantar oleh order |
 | Dibakar setiap order | tiada | 69 $BBLX daripada vault anda |
-| Format order | versi 1 | versi 2 |
+| Format order | versi 1 | versi 3 |
 
-Seluruh yuran pergi kepada sesiapa yang melaksanakan order; Brainblox tidak mengambil apa-apa. Di mainnet, vault anda juga menyimpan $BBLX untuk pembakaran: sejurus selepas mengaktifkan, hantar sekurang-kurangnya **690 $BBLX** ke alamat $BBLX vault anda (cukup untuk 10 order). Bunker memberi amaran apabila tinggal 3 order atau kurang, dan Send menunggu sehingga anda menambah baki. Penutupan membakar 69 dan memulangkan baki $BBLX anda bersama SOL.
+Seluruh yuran pergi kepada sesiapa yang melaksanakan order; Brainblox tidak mengambil apa-apa. Di mainnet, vault anda juga menyimpan $BBLX untuk pembakaran: sejurus selepas mengaktifkan, hantar sekurang-kurangnya **690 $BBLX** ke alamat vault anda, sama seperti untuk SOL (wallet anda meletakkannya dalam akaun $BBLX vault itu sendiri) (cukup untuk 10 order). Bunker memberi amaran apabila tinggal 3 order atau kurang, dan Send menunggu sehingga anda menambah baki. Penutupan membakar 69 dan memulangkan baki $BBLX anda bersama SOL.
 
 Vault yang memegang lebih daripada yang boleh diambil satu order (1 SOL) juga ditutup sekali gus: bunker menandatangani order hantar untuk bakinya dahulu, kemudian penutupan, semuanya dengan satu PIN, dan ia dijalankan mengikut urutan.
+
+## USDC dan swap (mainnet)
+
+Di mainnet, vault memegang **USDC** selain SOL, dan menukar melalui **Jupiter** terus dari vault. Hantar SOL, USDC dan $BBLX ke alamat vault yang sama dari wallet (sesetengah exchange tidak menghantar ke alamat program).
+
+| Anda tukar | Ke mana |
+|---|---|
+| SOL ⇄ USDC | ke dalam vault anda, atau ke mana-mana alamat |
+| SOL atau USDC → mana-mana token lain | terus ke satu alamat |
+
+Bunker meminta harga daripada Jupiter dahulu, dengan slippage dinamik paling banyak 3%, kemudian anda menandatangan di luar talian. Order menyatakan paling sedikit yang anda dapat: jika harga jatuh melepasinya, swap tidak berjalan dan tiada apa keluar dari vault anda. Ia tamat dalam 10 minit. Satu order menukar paling banyak 1 SOL atau 100 USDC.
+
+Yuran pergi kepada pelaksana: 0.001 SOL tambah 0.1% daripada apa yang keluar dari vault (dalam USDC apabila ia USDC; untuk USDC → SOL, 0.1% daripada SOL yang anda terima), tambah kira-kira 0.002 SOL apabila alamat itu perlukan akaun token baharu. Setiap order membakar 69 $BBLX. Penutupan juga memulangkan USDC anda.
 
 ::: danger Simpan 24 perkataan anda
 Tiada pemulihan. Jika kunci hilang, apa yang dipegang vault juga hilang.

@@ -31,11 +31,24 @@ vault 是程序的一个 PDA：`["vault", sha256(your ML-DSA-44 public key)]`。
 |---|---|---|
 | 给执行者的费用 | 0.00001 SOL | 0.001 SOL 加订单发送金额的 0.1% |
 | 每个订单销毁 | 无 | 从你的 vault 销毁 69 $BBLX |
-| 订单格式 | 版本 1 | 版本 2 |
+| 订单格式 | 版本 1 | 版本 3 |
 
-全部费用归执行订单的人，Brainblox 不收取任何费用。在 mainnet 上，你的 vault 还要存放用于销毁的 $BBLX：激活后立即向 vault 的 $BBLX 地址发送至少 **690 $BBLX**（够 10 个订单）。剩下 3 个订单或更少时 bunker 会提醒你，充值之前 Send 会等待。关闭会销毁 69，并把剩余的 $BBLX 连同 SOL 一起退回。
+全部费用归执行订单的人，Brainblox 不收取任何费用。在 mainnet 上，你的 vault 还要存放用于销毁的 $BBLX：激活后立即向你的 vault 地址发送（和 SOL 用同一个地址，钱包会自动放进 vault 的 $BBLX 账户）至少 **690 $BBLX**（够 10 个订单）。剩下 3 个订单或更少时 bunker 会提醒你，充值之前 Send 会等待。关闭会销毁 69，并把剩余的 $BBLX 连同 SOL 一起退回。
 
 vault 里超过一个订单能取的数额（1 SOL）时也能一次关闭：bunker 先为剩余部分签好发送订单，再签关闭订单，全部只需一次 PIN，并按顺序执行。
+
+## USDC 和兑换（mainnet）
+
+在 mainnet 上，vault 除了 SOL 还可以存放 **USDC**，并直接从 vault 通过 **Jupiter** 兑换。用钱包把 SOL、USDC 和 $BBLX 都发到同一个 vault 地址（有些交易所不支持转到程序地址）。
+
+| 兑换 | 去向 |
+|---|---|
+| SOL ⇄ USDC | 存回你的 vault，或发到任意地址 |
+| SOL 或 USDC → 其他任意代币 | 直接发到一个地址 |
+
+bunker 会先向 Jupiter 询价，动态滑点最多 3%，然后你离线签名。order 写明你至少能拿到多少：如果价格跌破这个数，兑换不会执行，vault 里什么都不会转出。order 10 分钟后过期。一个 order 最多兑换 1 SOL 或 100 USDC。
+
+手续费归执行者：0.001 SOL 加上从 vault 转出部分的 0.1%（转出 USDC 时用 USDC 支付；USDC → SOL 时按收到的 SOL 的 0.1%），如果目标地址需要新的代币账户，再加约 0.002 SOL。每个 order 销毁 69 $BBLX。关闭 vault 时 USDC 也会一起退回。
 
 ::: danger 保管好你的 24 个单词
 没有任何恢复手段。密钥丢失，vault 里的资金也就丢失。

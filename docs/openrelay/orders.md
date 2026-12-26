@@ -1,6 +1,6 @@
 # Orders
 
-<p class="sub">An order is 158 bytes (version 1) or 238 bytes (version 2), signed offline with ML-DSA-44. The program reads the same bytes and checks every field before any SOL moves.</p>
+<p class="sub">An order is 158 bytes (version 1), 238 bytes (version 2) or 279 bytes (version 3, with USDC and swaps), signed offline with ML-DSA-44. The program reads the same bytes and checks every field before anything moves.</p>
 
 ## The fields
 
@@ -17,13 +17,18 @@
 | 102–133 | destination | must be the destination account in the instruction |
 | 134–141 | amount (lamports) | sent to the destination; `0` for a close |
 | 142–149 | fee (lamports) | paid to whoever sends the order |
-| 150–157 | minimum received | for swap orders later; signed, not used yet |
+| 150–157 | minimum received | swaps: the least the destination must receive; `0` for other version 3 orders |
 | 158–189 | burn token mint (version 2) | burned from the vault's token account; all zeros for none |
 | 190–197 | burn amount (version 2) | raw token units; on mainnet the bunker writes 69 $BBLX |
 | 198–229 | platform address (version 2) | paid the platform fee; all zeros for none |
 | 230–237 | platform fee (version 2) | lamports; the bunker writes 0 |
+| 238 | what leaves the vault (version 3) | `0` SOL, `1` USDC |
+| 239–270 | token a swap buys (version 3) | its mint; all zeros for SOL |
+| 271–278 | fee in USDC (version 3) | raw units, paid to whoever sends the order when USDC leaves the vault |
 
 Version 1 orders run on the devnet program everyone uses (`eyr2uY8w…`). Version 2 orders run on the mainnet program and its devnet test copy (`92cERu4E…`); the burn and the platform fee are signed like the rest, so nobody can skip or change them.
+
+Version 3 orders run on the mainnet program: kind `3` sends USDC, kind `4` swaps SOL or USDC through Jupiter for at least the minimum received. Whoever executes a swap picks the route; the program checks that no more than the amount left the vault and at least the minimum arrived.
 
 The signature is 2,420 bytes. An `Execute` instruction is 2,579 bytes (2,659 for version 2), so it is sent as a v1 transaction (up to 4,096 bytes, live on mainnet since September 2026). One order with its ML-DSA check uses about 275,000 compute units.
 
@@ -52,6 +57,10 @@ The signature is 2,420 bytes. An `Execute` instruction is 2,579 bytes (2,659 for
 | 14 | BadSignature | the signature does not match the vault's key |
 | 15 | NotEnoughFunds | more than the vault holds, or its rent |
 | 16 | BadOrder | a close order with an amount |
-| 17 | TooBig | more than 1 SOL in one order |
+| 17 | TooBig | more than 1 SOL or 100 USDC in one order |
+| 18 | BadTokenAccounts | wrong token accounts for this order |
+| 19 | NotEnoughTokens | the vault holds fewer tokens than the order needs |
+| 20 | BadSwap | the swap route did something it may not |
+| 21 | TooLittleOut | the swap gives less than the signed minimum |
 
 Full spec: [ORDER.md](https://github.com/anontzi/brainblox-openrelay/blob/main/ORDER.md)

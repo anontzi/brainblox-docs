@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-26 (swaps)
+
+- Vaults: USDC and swaps on mainnet: a vault holds USDC as well as SOL and swaps through Jupiter (SOL ⇄ USDC into the vault, SOL or USDC to any token at an address), with fees, limits and the dynamic slippage of at most 3%. SOL, USDC and $BBLX all go to the same vault address. In all six languages.
+- Orders: version 3 (279 bytes: what leaves the vault, the token a swap buys, a USDC fee) and error codes 18 to 21. In all six languages.
+
 ## 2026-12-26
 
 - Open relay status in every language: the BloxVault program is live on mainnet as a verified build (`3Uf6QVa2…`).
