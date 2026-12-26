@@ -2,18 +2,17 @@
 
 <p class="sub">两个小型 JavaScript 模块：创建、签名和读取 order，并把它们发布到 open relay yard。可在浏览器和 Node 中运行。</p>
 
-SDK 在 [brainblox-openrelay](https://github.com/anontzi/brainblox-openrelay) 仓库（`sdk/`）中。目前还没有发布到 npm；克隆仓库后从中导入。
+SDK 已发布到 npm，包名 [`brainblox-openrelay`](https://www.npmjs.com/package/brainblox-openrelay)；源码在 [brainblox-openrelay](https://github.com/anontzi/brainblox-openrelay) 仓库（`sdk/`）。欢迎基于它构建你自己的应用，也欢迎 issue 和 pull request。
 
 ```sh
-git clone https://github.com/anontzi/brainblox-openrelay
-cd brainblox-openrelay && npm install
+npm install brainblox-openrelay
 ```
 
 ## 签名一个 order
 
 ```js
-import { edgenetKey } from './sdk/yard.mjs'
-import { vaultFor, encodeOrder, signOrder, NETWORK, KIND } from './sdk/order.mjs'
+import { edgenetKey } from 'brainblox-openrelay/yard'
+import { vaultFor, encodeOrder, signOrder, NETWORK, KIND } from 'brainblox-openrelay/order'
 
 const program = 'eyr2uY8wPpvnEhGXC8knQF67HUWJgN1jJwNhM1s7kdm'   // devnet
 const key = edgenetKey(seed)            // seed: 32 bytes, the same seed the game's 24 words make
@@ -47,7 +46,7 @@ await fetch('http://127.0.0.1:8787/order', {
 <Tab>
 
 ```js
-import { postToYard, readYard } from './sdk/yard.mjs'
+import { postToYard, readYard } from 'brainblox-openrelay/yard'
 
 await postToYard(key, order, signature)   // a native ML-DSA tx on Edgenet, no Ed25519 wallet
 const orders = await readYard()           // [{ tx, time, order, signature }], newest first

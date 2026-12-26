@@ -2,18 +2,17 @@
 
 <p class="sub">Two small JavaScript modules: build, sign and read orders, and post them to the open relay yard. They run in the browser and in Node.</p>
 
-The SDK lives in the [brainblox-openrelay](https://github.com/anontzi/brainblox-openrelay) repo (`sdk/`). It is not on npm yet; clone the repo and import from it.
+The SDK is on npm as [`brainblox-openrelay`](https://www.npmjs.com/package/brainblox-openrelay); the source is in the [brainblox-openrelay](https://github.com/anontzi/brainblox-openrelay) repo (`sdk/`). Build your own app on it; issues and pull requests are welcome.
 
 ```sh
-git clone https://github.com/anontzi/brainblox-openrelay
-cd brainblox-openrelay && npm install
+npm install brainblox-openrelay
 ```
 
 ## Sign an order
 
 ```js
-import { edgenetKey } from './sdk/yard.mjs'
-import { vaultFor, encodeOrder, signOrder, NETWORK, KIND } from './sdk/order.mjs'
+import { edgenetKey } from 'brainblox-openrelay/yard'
+import { vaultFor, encodeOrder, signOrder, NETWORK, KIND } from 'brainblox-openrelay/order'
 
 const program = 'eyr2uY8wPpvnEhGXC8knQF67HUWJgN1jJwNhM1s7kdm'   // devnet
 const key = edgenetKey(seed)            // seed: 32 bytes, the same seed the game's 24 words make
@@ -47,7 +46,7 @@ await fetch('http://127.0.0.1:8787/order', {
 <Tab>
 
 ```js
-import { postToYard, readYard } from './sdk/yard.mjs'
+import { postToYard, readYard } from 'brainblox-openrelay/yard'
 
 await postToYard(key, order, signature)   // a native ML-DSA tx on Edgenet, no Ed25519 wallet
 const orders = await readYard()           // [{ tx, time, order, signature }], newest first

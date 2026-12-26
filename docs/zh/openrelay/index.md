@@ -1,8 +1,8 @@
 # Open relay 工作原理
 
-<p class="sub">只有你的 ML-DSA 密钥能动用的 vault，以及任何人都能发送的 order。不需要信任任何服务器。 现在就可以用测试 SOL 试用：打开 <a href="https://brainblox.world/bunker?net=devnet">brainblox.world/bunker</a>，在 Network 菜单中选择 Devnet。mainnet vault 即将推出。</p>
+<p class="sub">只有你的 ML-DSA 密钥能动用的 vault，以及任何人都能发送的 order。不需要信任任何服务器。 已在 Solana mainnet 上线：打开 <a href="https://brainblox.world/bunker">brainblox.world/bunker</a> 并点击 Vault（<a href="/zh/bunker/vault">分步指南</a>）。在 Network 菜单中选择 Devnet，可用测试 SOL 试用。</p>
 
-<span class="pill devnet">在 devnet 上</span> <span class="pill soon">UI 即将推出</span>
+<span class="pill live">已在 mainnet 上线</span> <span class="pill devnet">Devnet 可测试</span>
 
 <Fig src="/img/openrelay-flow.webp" caption="完整流程：创建一次 vault，每个 order 都离线签名，用任何方式发送，程序检查一切。" />
 
@@ -31,8 +31,8 @@ Solana 原生 ML-DSA 签名（SIMD-0759）已在 Edgenet 上线，预计 2027 �
 | devnet 上的程序 | [`eyr2uY8wPpvnEhGXC8knQF67HUWJgN1jJwNhM1s7kdm`](https://explorer.solana.com/address/eyr2uY8wPpvnEhGXC8knQF67HUWJgN1jJwNhM1s7kdm?cluster=devnet)，已发布 IDL 和 security.txt |
 | SDK、relayer、yard、open relay 页面 | 已完成，在 devnet 和 Edgenet 上端到端测试通过 |
 | 测试 | 23 个，每种作弊都被拒绝 |
-| bunker 页面和游戏内的 UI | 即将推出 |
+| bunker 页面的 UI | 已在 mainnet 和 devnet 上线（[指南](/zh/bunker/vault)）；接下来是游戏内 |
 | Mainnet | 已上线，已验证程序 [`3Uf6QVa2…`](https://solscan.io/account/3Uf6QVa2hbpDzVLyTTcvVvw7HiXgga1PGhz1owVCa743)：每个订单销毁 69 $BBLX，并付给执行者 0.001 SOL 加 0.1% |
-| 审计 | 未审计：单个 order 最多 1 SOL |
+| 审计 | 未审计：单个 order 最多 1 SOL 或 100 USDC |
 
 源码：[github.com/anontzi/brainblox-openrelay](https://github.com/anontzi/brainblox-openrelay)
