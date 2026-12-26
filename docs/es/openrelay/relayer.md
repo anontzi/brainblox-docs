@@ -41,6 +41,8 @@ npm run relayer
 | `GET /vault/<public key>` | dirección del vault, estado, siguiente número de order, saldo y el rent que necesita (clave pública en base64) |
 | `POST /vault {publicKey}` | crea el vault cuando su dirección tiene SOL suficiente para el rent |
 | `POST /order {order, signature}` | verifica, simula y envía un order firmado |
+| `POST /rpc {method, params}` | para páginas: pasa lecturas, simulación y una transacción firmada por la propia página al RPC del relayer (el RPC público de mainnet rechaza navegadores); los demás métodos se rechazan |
+| `GET /mainnet/quote?…` | para páginas: la respuesta build de Jupiter para un swap, pedida por el relayer |
 
 Pon `/devnet` o `/mainnet` antes de cada ruta para elegir la red (por ejemplo `GET /devnet/health`); sin prefijo es devnet. Un solo relayer puede servir las dos redes, cada una con su RPC, programa y clave (ajustes `DEVNET_*` y `MAINNET_*`).
 

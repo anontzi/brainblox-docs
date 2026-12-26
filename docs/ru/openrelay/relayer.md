@@ -41,6 +41,8 @@ npm run relayer
 | `GET /vault/<public key>` | адрес vault, состояние, следующий номер order, баланс и нужный rent (публичный ключ в base64) |
 | `POST /vault {publicKey}` | создаёт vault, когда на его адресе достаточно SOL для rent |
 | `POST /order {order, signature}` | проверяет, симулирует и отправляет подписанный order |
+| `POST /rpc {method, params}` | для страниц: передаёт в RPC relayer чтение, симуляцию и транзакцию, подписанную самой страницей (публичный RPC mainnet не отвечает браузерам); другие методы отклоняются |
+| `GET /mainnet/quote?…` | для страниц: ответ build от Jupiter для swap, запрошенный relayer |
 
 Добавьте `/devnet` или `/mainnet` перед каждым путём, чтобы выбрать сеть (например, `GET /devnet/health`); без префикса это devnet. Один relayer может обслуживать обе сети, у каждой свой RPC, программа и ключ (настройки `DEVNET_*` и `MAINNET_*`).
 

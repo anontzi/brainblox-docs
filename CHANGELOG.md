@@ -2,6 +2,7 @@
 
 ## 2026-12-27
 
+- Official relayer page: two helpers for pages, `POST /rpc` (reads, simulation and your own signed transaction, since the public mainnet RPC refuses browsers) and `GET /mainnet/quote` (Jupiter), in all six languages.
 - Limits and safety: a new Transaction size section on why a swap can take a slightly worse route (the order and ML-DSA-44 signature take about 2.7 KB, v1 transactions are capped at 4,096 bytes with no lookup tables), SIMD-0742 and our numbers in SIMD discussion #795. In all six languages.
 - New page, Bunker → Vault on mainnet: every step in order with screenshots (make, activate, $BBLX for the burns, swap, send, close), all the fees per order kind, why a vault holds a rent deposit (about 0.053 SOL, given back on close) and the limits. In all six languages.
 - Open relay is marked live on mainnet in every language, with a link to the guide; devnet stays for testing. One order takes at most 1 SOL or 100 USDC.

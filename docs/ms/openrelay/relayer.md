@@ -41,6 +41,8 @@ npm run relayer
 | `GET /vault/<public key>` | alamat vault, keadaan, nombor order seterusnya, baki dan rent yang diperlukan (kunci awam dalam base64) |
 | `POST /vault {publicKey}` | membuat vault sebaik alamatnya memegang SOL yang cukup untuk rent |
 | `POST /order {order, signature}` | menyemak, mensimulasi dan menghantar order bertandatangan |
+| `POST /rpc {method, params}` | untuk halaman: menghantar bacaan, simulasi dan transaksi yang ditandatangani oleh halaman itu sendiri ke RPC relayer (RPC awam mainnet menolak pelayar); kaedah lain ditolak |
+| `GET /mainnet/quote?…` | untuk halaman: jawapan build Jupiter untuk swap, diminta oleh relayer |
 
 Letakkan `/devnet` atau `/mainnet` sebelum setiap laluan untuk memilih rangkaian (contohnya `GET /devnet/health`); tanpa awalan bermaksud devnet. Satu relayer boleh melayan kedua-dua rangkaian, masing-masing dengan RPC, program dan kuncinya sendiri (tetapan `DEVNET_*` dan `MAINNET_*`).
 

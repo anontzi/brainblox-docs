@@ -41,6 +41,8 @@ npm run relayer
 | `GET /vault/<public key>` | vault address, state, next order number, balance and the rent it needs (public key as base64) |
 | `POST /vault {publicKey}` | makes the vault once its address holds enough SOL for its rent |
 | `POST /order {order, signature}` | checks, simulates and sends a signed order |
+| `POST /rpc {method, params}` | for pages: passes reads, simulation and a transaction the page signed itself on to the relayer's RPC (the public mainnet RPC refuses browsers); other methods are refused |
+| `GET /mainnet/quote?…` | for pages: Jupiter's build answer for a swap, asked by the relayer |
 
 Put `/devnet` or `/mainnet` before each path to pick the network (for example `GET /devnet/health`); a path without it means devnet. One relayer can serve both networks, each with its own RPC, program and key (`DEVNET_*` and `MAINNET_*` settings).
 

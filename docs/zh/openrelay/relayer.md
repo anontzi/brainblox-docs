@@ -41,6 +41,8 @@ npm run relayer
 | `GET /vault/<public key>` | vault 地址、状态、下一个 order 编号、余额和所需 rent（公钥为 base64） |
 | `POST /vault {publicKey}` | 当地址里的 SOL 足够支付 rent 时创建 vault |
 | `POST /order {order, signature}` | 检查、模拟并发送签好的 order |
+| `POST /rpc {method, params}` | 供页面使用：把读取、模拟和页面自己签名的交易转发到 relayer 的 RPC（公共 mainnet RPC 拒绝浏览器）；其他方法会被拒绝 |
+| `GET /mainnet/quote?…` | 供页面使用：由 relayer 向 Jupiter 请求的 swap build 结果 |
 
 在每个路径前加上 `/devnet` 或 `/mainnet` 来选择网络（例如 `GET /devnet/health`）；不加前缀则为 devnet。一个 relayer 可以同时服务两个网络，各自有自己的 RPC、程序和密钥（`DEVNET_*` 与 `MAINNET_*` 设置）。
 
