@@ -14,7 +14,7 @@ Hoy solo Edgenet acepta transacciones firmadas y pagadas por una clave ML-DSA. T
 
 ## La página
 
-La página de open relay lista los orders del yard y los ejecuta con cualquier wallet Wallet Standard que firme transacciones v1 Phantom y MetaMask por ahora solo firman transacciones legacy y v0 (comprobado en diciembre de 2026), y un order de vault necesita v1 (unos 2,7 KB, más que los 1.232 bytes de v0). Mientras tanto los orders se ejecutan igual: el relayer oficial ejecuta cualquier order que nadie tome en 120 segundos, y cualquiera puede correr su propio relayer desde el repo.
+La página de open relay lista los orders del yard y los ejecuta con cualquier wallet Wallet Standard que firme transacciones v1 Backpack firma transacciones v1 (desde octubre de 2026), así que con Backpack instalado la página muestra enseguida **Connect Backpack**. Phantom y MetaMask por ahora solo firman legacy y v0, y un order de vault necesita v1 (unos 2,7 KB, más que los 1.232 bytes de v0), así que la página los muestra en gris como «can't sign v1 yet». Sin un wallet v1, los orders se ejecutan igual: el relayer oficial ejecuta cualquier order que nadie tome en 120 segundos, y cualquiera puede correr su propio relayer desde el repo.
 
 <Fig src="/img/openrelay-page.webp" caption="La página de open relay: los orders más grandes primero, un aviso en cualquier vault con más de 1 SOL." />
 
