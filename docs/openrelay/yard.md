@@ -4,7 +4,7 @@
 
 ## The yard
 
-A signed order is posted as a memo on Solana Edgenet: `brainblox openrelay | ` followed by base64 of the order and its signature. It is a native ML-DSA transaction (SIMD-0759) signed and paid with **your own ML-DSA key**: no Ed25519 wallet, no server of ours. Every post lists the yard account `sha256("brainblox open relay yard v1")`, so one query finds every order.
+A signed order is posted as a memo on Solana Edgenet: `brainblox openrelay devnet | ` (or `mainnet`) followed by base64 of the order and its signature. It is a native ML-DSA transaction (SIMD-0759) signed and paid with **your own ML-DSA key**: no Ed25519 wallet, no server of ours. Every post lists the yard account `sha256("brainblox open relay yard v1")`, so one query finds every order.
 
 A post is about 7.4 KB, under Edgenet's 8,192-byte limit, and uses about 1.2 million compute units, because the memo program checks every byte.
 

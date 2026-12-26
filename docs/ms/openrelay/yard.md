@@ -4,7 +4,7 @@
 
 ## Yard
 
-Order bertandatangan disiarkan sebagai memo di Solana Edgenet: `brainblox openrelay | ` diikuti base64 order dan tandatangannya. Ia ialah transaksi ML-DSA asli (SIMD-0759) yang ditandatangani dan dibayar dengan **kunci ML-DSA anda sendiri**: tiada wallet Ed25519, tiada pelayan kami. Setiap siaran menyenaraikan akaun yard `sha256("brainblox open relay yard v1")`, jadi satu pertanyaan menemui setiap order.
+Order bertandatangan disiarkan sebagai memo di Solana Edgenet: `brainblox openrelay devnet | ` (atau `mainnet`) diikuti base64 order dan tandatangannya. Ia ialah transaksi ML-DSA asli (SIMD-0759) yang ditandatangani dan dibayar dengan **kunci ML-DSA anda sendiri**: tiada wallet Ed25519, tiada pelayan kami. Setiap siaran menyenaraikan akaun yard `sha256("brainblox open relay yard v1")`, jadi satu pertanyaan menemui setiap order.
 
 Satu siaran kira-kira 7.4 KB, di bawah had 8,192 bait Edgenet, dan menggunakan kira-kira 1.2 juta compute unit, kerana program memo menyemak setiap bait.
 

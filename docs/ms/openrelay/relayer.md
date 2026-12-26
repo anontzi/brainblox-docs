@@ -42,8 +42,10 @@ npm run relayer
 | `POST /vault {publicKey}` | membuat vault sebaik alamatnya memegang SOL yang cukup untuk rent |
 | `POST /order {order, signature}` | menyemak, mensimulasi dan menghantar order bertandatangan |
 
+Letakkan `/devnet` atau `/mainnet` sebelum setiap laluan untuk memilih rangkaian (contohnya `GET /devnet/health`); tanpa awalan bermaksud devnet. Satu relayer boleh melayan kedua-dua rangkaian, masing-masing dengan RPC, program dan kuncinya sendiri (tetapan `DEVNET_*` dan `MAINNET_*`).
+
 Ralat kembali sebagai `{ "error": "…" }` dengan status 400, dalam perkataan mudah (contohnya "the vault expects order number 3, this is 2").
 
-::: info Akan datang
-Relayer yang berjalan sepanjang masa, untuk UI di halaman bunker dan dalam permainan.
+::: tip
+Relayer rasmi berjalan di `https://relay.brainblox.world` untuk kedua-dua rangkaian. Ia juga memerhati yard dan melaksanakan mana-mana order yang tiada siapa laksanakan dalam 120 saat, pada rangkaian yang ditandatangani di dalamnya.
 :::

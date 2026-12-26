@@ -4,7 +4,7 @@
 
 ## Le yard
 
-Un order signé est publié en memo sur Solana Edgenet : `brainblox openrelay | ` suivi du base64 de l'order et de sa signature. C'est une transaction ML-DSA native (SIMD-0759) signée et payée avec **votre propre clé ML-DSA** : pas de wallet Ed25519, pas de serveur à nous. Chaque publication liste le compte du yard `sha256("brainblox open relay yard v1")`, donc une seule requête trouve tous les orders.
+Un order signé est publié en memo sur Solana Edgenet : `brainblox openrelay devnet | ` (ou `mainnet`) suivi du base64 de l'order et de sa signature. C'est une transaction ML-DSA native (SIMD-0759) signée et payée avec **votre propre clé ML-DSA** : pas de wallet Ed25519, pas de serveur à nous. Chaque publication liste le compte du yard `sha256("brainblox open relay yard v1")`, donc une seule requête trouve tous les orders.
 
 Une publication fait environ 7,4 Ko, sous la limite de 8 192 octets d'Edgenet, et utilise environ 1,2 million de compute units, car le programme memo vérifie chaque octet.
 

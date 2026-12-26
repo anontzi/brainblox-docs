@@ -42,8 +42,10 @@ npm run relayer
 | `POST /vault {publicKey}` | 当地址里的 SOL 足够支付 rent 时创建 vault |
 | `POST /order {order, signature}` | 检查、模拟并发送签好的 order |
 
+在每个路径前加上 `/devnet` 或 `/mainnet` 来选择网络（例如 `GET /devnet/health`）；不加前缀则为 devnet。一个 relayer 可以同时服务两个网络，各自有自己的 RPC、程序和密钥（`DEVNET_*` 与 `MAINNET_*` 设置）。
+
 错误以 `{ "error": "…" }` 形式返回，状态码 400，用通俗的话说明（例如 "the vault expects order number 3, this is 2"）。
 
-::: info 即将推出
-一个一直运行的 relayer，供 bunker 页面和游戏内的 UI 使用。
+::: tip
+官方 relayer 运行在 `https://relay.brainblox.world`，同时服务两个网络。它还会监视 yard，任何 120 秒内无人执行的 order 都会由它在 order 签名的网络上执行。
 :::

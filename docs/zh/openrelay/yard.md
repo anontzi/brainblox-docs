@@ -4,7 +4,7 @@
 
 ## Yard
 
-签好的 order 以 memo 形式发布到 Solana Edgenet：`brainblox openrelay | ` 后面跟着 order 和签名的 base64。这是一笔原生 ML-DSA 交易（SIMD-0759），由 **你自己的 ML-DSA 密钥** 签名并付费：不需要 Ed25519 wallet，也不经过我们的服务器。每条发布都会列出 yard 账户 `sha256("brainblox open relay yard v1")`，所以一次查询就能找到所有 order。
+签好的 order 以 memo 形式发布到 Solana Edgenet：`brainblox openrelay devnet | `（或 `mainnet`） 后面跟着 order 和签名的 base64。这是一笔原生 ML-DSA 交易（SIMD-0759），由 **你自己的 ML-DSA 密钥** 签名并付费：不需要 Ed25519 wallet，也不经过我们的服务器。每条发布都会列出 yard 账户 `sha256("brainblox open relay yard v1")`，所以一次查询就能找到所有 order。
 
 一条发布约 7.4 KB，低于 Edgenet 的 8,192 字节上限，大约消耗 120 万 compute units，因为 memo 程序会检查每个字节。
 

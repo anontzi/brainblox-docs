@@ -2,6 +2,7 @@
 
 ## 2026-12-26
 
+- Official relayer page: one relayer at relay.brainblox.world for devnet and mainnet (`/devnet`, `/mainnet` paths), the yard watcher, and the network name in yard memos, in every language.
 - The bunker app is brainblox.world/bunker installed from the browser, with the same key as the game; bunker.brainblox.world only moves a key the browser kept there, in every language.
 - Open relay pages show how to try the vault with test SOL: brainblox.world/bunker, Network menu, Devnet, in every language; the mainnet vault is coming soon.
 - First version of the Brainblox docs: Start, Play, Your key, Bunker, Open relay, Developers and About, with screenshots, graphics and the Teach Q404 clip. Built with VitePress in the Brainblox look, with search and a phone layout.

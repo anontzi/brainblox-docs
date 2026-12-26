@@ -42,8 +42,10 @@ npm run relayer
 | `POST /vault {publicKey}` | makes the vault once its address holds enough SOL for its rent |
 | `POST /order {order, signature}` | checks, simulates and sends a signed order |
 
+Put `/devnet` or `/mainnet` before each path to pick the network (for example `GET /devnet/health`); a path without it means devnet. One relayer can serve both networks, each with its own RPC, program and key (`DEVNET_*` and `MAINNET_*` settings).
+
 Errors come back as `{ "error": "…" }` with status 400, in plain words (for example "the vault expects order number 3, this is 2").
 
-::: info Coming
-A relayer that runs all the time, for the UI in the bunker page and in-game.
+::: tip
+The official relayer runs at `https://relay.brainblox.world` for both networks. It also watches the yard and executes any order nobody executes within 120 seconds, on the network signed into it.
 :::
