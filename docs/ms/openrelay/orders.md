@@ -1,6 +1,6 @@
 # Orders
 
-<p class="sub">Order ialah 158 bait, ditandatangani di luar talian dengan ML-DSA-44. Program membaca bait yang sama dan menyemak setiap medan sebelum mana-mana SOL bergerak.</p>
+<p class="sub">Order ialah 158 bait (versi 1) atau 238 bait (versi 2), ditandatangani di luar talian dengan ML-DSA-44. Program membaca bait yang sama dan menyemak setiap medan sebelum mana-mana SOL bergerak.</p>
 
 ## Medan
 
@@ -18,8 +18,14 @@
 | 134–141 | jumlah (lamport) | dihantar ke destinasi; `0` untuk penutupan |
 | 142–149 | fee (lamport) | dibayar kepada penghantar order |
 | 150–157 | minimum diterima | untuk order swap kemudian; ditandatangani, belum digunakan |
+| 158–189 | mint token yang dibakar (versi 2) | dibakar daripada akaun token vault; semua sifar jika tiada |
+| 190–197 | jumlah dibakar (versi 2) | unit token mentah; di mainnet bunker menulis 69 $BBLX |
+| 198–229 | alamat platform (versi 2) | menerima yuran platform; semua sifar jika tiada |
+| 230–237 | yuran platform (versi 2) | lamport; bunker menulis 0 |
 
-Tandatangan ialah 2,420 bait. Arahan `Execute` ialah 2,579 bait, jadi ia dihantar sebagai transaksi v1 (sehingga 4,096 bait, aktif di mainnet sejak September 2026). Satu order dengan semakan ML-DSAnya menggunakan kira-kira 275,000 compute unit.
+Order versi 1 berjalan pada program devnet yang digunakan semua orang (`eyr2uY8w…`). Order versi 2 berjalan pada program mainnet dan salinan ujiannya di devnet (`92cERu4E…`); pembakaran dan yuran platform ditandatangani seperti yang lain, jadi tiada siapa boleh melangkau atau mengubahnya.
+
+Tandatangan ialah 2,420 bait. Arahan `Execute` ialah 2,579 bait (2,659 untuk versi 2), jadi ia dihantar sebagai transaksi v1 (sehingga 4,096 bait, aktif di mainnet sejak September 2026). Satu order dengan semakan ML-DSAnya menggunakan kira-kira 275,000 compute unit.
 
 ## Kenapa setiap medan ada
 

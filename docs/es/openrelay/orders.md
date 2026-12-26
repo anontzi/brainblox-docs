@@ -1,6 +1,6 @@
 # Orders
 
-<p class="sub">Un order son 158 bytes, firmados sin conexión con ML-DSA-44. El programa lee los mismos bytes y verifica cada campo antes de mover un solo SOL.</p>
+<p class="sub">Un order son 158 bytes (versión 1) o 238 bytes (versión 2), firmados sin conexión con ML-DSA-44. El programa lee los mismos bytes y verifica cada campo antes de mover un solo SOL.</p>
 
 ## Los campos
 
@@ -18,8 +18,14 @@
 | 134–141 | monto (lamports) | enviado al destino; `0` para un cierre |
 | 142–149 | fee (lamports) | pagado a quien envía el order |
 | 150–157 | mínimo recibido | para orders de swap más adelante; firmado, aún no se usa |
+| 158–189 | mint del token quemado (versión 2) | se quema de la cuenta de token del vault; todo ceros si no hay |
+| 190–197 | cantidad quemada (versión 2) | unidades del token; en mainnet el bunker escribe 69 $BBLX |
+| 198–229 | dirección de la plataforma (versión 2) | recibe la comisión de plataforma; todo ceros si no hay |
+| 230–237 | comisión de plataforma (versión 2) | lamports; el bunker escribe 0 |
 
-La firma ocupa 2.420 bytes. Una instrucción `Execute` ocupa 2.579 bytes, así que se envía como transacción v1 (hasta 4.096 bytes, activa en mainnet desde septiembre de 2026). Un order con su verificación ML-DSA usa unas 275.000 compute units.
+Las orders versión 1 corren en el programa de devnet que usa todo el mundo (`eyr2uY8w…`). Las orders versión 2 corren en el programa de mainnet y su copia de prueba en devnet (`92cERu4E…`); la quema y la comisión de plataforma van firmadas como el resto, así que nadie puede saltárselas ni cambiarlas.
+
+La firma ocupa 2.420 bytes. Una instrucción `Execute` ocupa 2.579 bytes (2.659 en la versión 2), así que se envía como transacción v1 (hasta 4.096 bytes, activa en mainnet desde septiembre de 2026). Un order con su verificación ML-DSA usa unas 275.000 compute units.
 
 ## Por qué está cada campo
 

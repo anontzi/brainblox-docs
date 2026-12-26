@@ -1,6 +1,6 @@
 # Orders
 
-<p class="sub">An order is 158 bytes, signed offline with ML-DSA-44. The program reads the same bytes and checks every field before any SOL moves.</p>
+<p class="sub">An order is 158 bytes (version 1) or 238 bytes (version 2), signed offline with ML-DSA-44. The program reads the same bytes and checks every field before any SOL moves.</p>
 
 ## The fields
 
@@ -18,8 +18,14 @@
 | 134–141 | amount (lamports) | sent to the destination; `0` for a close |
 | 142–149 | fee (lamports) | paid to whoever sends the order |
 | 150–157 | minimum received | for swap orders later; signed, not used yet |
+| 158–189 | burn token mint (version 2) | burned from the vault's token account; all zeros for none |
+| 190–197 | burn amount (version 2) | raw token units; on mainnet the bunker writes 69 $BBLX |
+| 198–229 | platform address (version 2) | paid the platform fee; all zeros for none |
+| 230–237 | platform fee (version 2) | lamports; the bunker writes 0 |
 
-The signature is 2,420 bytes. An `Execute` instruction is 2,579 bytes, so it is sent as a v1 transaction (up to 4,096 bytes, live on mainnet since September 2026). One order with its ML-DSA check uses about 275,000 compute units.
+Version 1 orders run on the devnet program everyone uses (`eyr2uY8w…`). Version 2 orders run on the mainnet program and its devnet test copy (`92cERu4E…`); the burn and the platform fee are signed like the rest, so nobody can skip or change them.
+
+The signature is 2,420 bytes. An `Execute` instruction is 2,579 bytes (2,659 for version 2), so it is sent as a v1 transaction (up to 4,096 bytes, live on mainnet since September 2026). One order with its ML-DSA check uses about 275,000 compute units.
 
 ## Why each field is there
 

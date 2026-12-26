@@ -32,7 +32,7 @@ Las firmas ML-DSA nativas de Solana (SIMD-0759) están activas en Edgenet y se e
 | SDK, relayer, yard, página de open relay | Hechos, probados de principio a fin en devnet y Edgenet |
 | Tests | 23, cada trampa rechazada |
 | UI en la página del bunker y en el juego | Próximamente |
-| Mainnet | Después de devnet |
+| Mainnet | Desplegándose ahora: cada orden quema 69 $BBLX y paga a su ejecutor 0,001 SOL más el 0,1 % |
 | Auditoría | Sin auditar: un order toma como máximo 1 SOL |
 
 Código: [github.com/anontzi/brainblox-openrelay](https://github.com/anontzi/brainblox-openrelay)

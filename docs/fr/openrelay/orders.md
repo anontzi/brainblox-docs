@@ -1,6 +1,6 @@
 # Orders
 
-<p class="sub">Un order fait 158 octets, signé hors ligne avec ML-DSA-44. Le programme lit les mêmes octets et vérifie chaque champ avant que le moindre SOL ne bouge.</p>
+<p class="sub">Un order fait 158 octets (version 1) ou 238 octets (version 2), signé hors ligne avec ML-DSA-44. Le programme lit les mêmes octets et vérifie chaque champ avant que le moindre SOL ne bouge.</p>
 
 ## Les champs
 
@@ -18,8 +18,14 @@
 | 134–141 | montant (lamports) | envoyé à la destination ; `0` pour une fermeture |
 | 142–149 | fee (lamports) | payé à celui qui envoie l'order |
 | 150–157 | minimum reçu | pour les orders de swap plus tard ; signé, pas encore utilisé |
+| 158–189 | mint du token brûlé (version 2) | brûlé depuis le compte token du vault ; que des zéros si aucun |
+| 190–197 | quantité brûlée (version 2) | unités brutes du token ; sur mainnet le bunker écrit 69 $BBLX |
+| 198–229 | adresse de la plateforme (version 2) | reçoit les frais de plateforme ; que des zéros si aucune |
+| 230–237 | frais de plateforme (version 2) | lamports ; le bunker écrit 0 |
 
-La signature fait 2 420 octets. Une instruction `Execute` fait 2 579 octets, elle est donc envoyée en transaction v1 (jusqu'à 4 096 octets, en ligne sur mainnet depuis septembre 2026). Un order avec sa vérification ML-DSA utilise environ 275 000 compute units.
+Les orders version 1 tournent sur le programme devnet que tout le monde utilise (`eyr2uY8w…`). Les orders version 2 tournent sur le programme mainnet et sa copie de test sur devnet (`92cERu4E…`) ; le burn et les frais de plateforme sont signés comme le reste, personne ne peut les sauter ni les changer.
+
+La signature fait 2 420 octets. Une instruction `Execute` fait 2 579 octets (2 659 en version 2), elle est donc envoyée en transaction v1 (jusqu'à 4 096 octets, en ligne sur mainnet depuis septembre 2026). Un order avec sa vérification ML-DSA utilise environ 275 000 compute units.
 
 ## Pourquoi chaque champ existe
 

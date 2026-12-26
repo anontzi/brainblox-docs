@@ -25,6 +25,18 @@ A partir de ahí, cada order se firma solo con tu clave ML-DSA.
 
 Un order de cierre envía todo lo que tiene el vault, rent incluido, a la dirección que elijas, menos el fee para quien lo envía. Queda un registro de 16 bytes con el siguiente número de order, así que si la misma clave vuelve a abrir el vault, los orders firmados antes del cierre nunca podrán ejecutarse. Un cierre toma como máximo 1 SOL más el rent del vault; si tiene más, envía una parte primero.
 
+## Comisiones y quema de $BBLX
+
+| | Devnet | Mainnet |
+|---|---|---|
+| Comisión para el ejecutor | 0,00001 SOL | 0,001 SOL más el 0,1 % de lo que envía la orden |
+| Quemado por orden | nada | 69 $BBLX de tu vault |
+| Formato de orden | versión 1 | versión 2 |
+
+Toda la comisión es para quien ejecuta la orden; Brainblox no se queda nada. En mainnet tu vault también guarda $BBLX para las quemas: justo después de activarlo, envía al menos **690 $BBLX** a la dirección $BBLX de tu vault (suficiente para 10 órdenes). El bunker te avisa cuando quedan 3 órdenes o menos, y Send espera hasta que recargues. Un cierre quema 69 y devuelve el resto de tus $BBLX junto con los SOL.
+
+Un vault con más de lo que puede llevar una orden (1 SOL) también se cierra de una vez: el bunker firma primero órdenes de envío por el resto y luego el cierre, todo con un solo PIN, y se ejecutan en orden.
+
 ::: danger Guarda tus 24 palabras
 No hay recuperación. Si se pierde la clave, se pierde lo que tiene el vault.
 :::

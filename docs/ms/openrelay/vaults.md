@@ -25,6 +25,18 @@ Sejak itu, setiap order ditandatangani dengan kunci ML-DSA anda sahaja.
 
 Order tutup menghantar semua yang dipegang vault, termasuk rentnya, ke alamat pilihan anda, tolak fee untuk penghantar. Rekod 16 bait ditinggalkan dengan nombor order seterusnya, jadi jika kunci yang sama membuka vault semula, order yang ditandatangani sebelum penutupan tidak boleh berjalan. Penutupan mengambil paling banyak 1 SOL tambah rent vault; hantar sebahagian dahulu jika ia memegang lebih.
 
+## Yuran dan pembakaran $BBLX
+
+| | Devnet | Mainnet |
+|---|---|---|
+| Yuran kepada pelaksana | 0.00001 SOL | 0.001 SOL tambah 0.1% daripada jumlah yang dihantar oleh order |
+| Dibakar setiap order | tiada | 69 $BBLX daripada vault anda |
+| Format order | versi 1 | versi 2 |
+
+Seluruh yuran pergi kepada sesiapa yang melaksanakan order; Brainblox tidak mengambil apa-apa. Di mainnet, vault anda juga menyimpan $BBLX untuk pembakaran: sejurus selepas mengaktifkan, hantar sekurang-kurangnya **690 $BBLX** ke alamat $BBLX vault anda (cukup untuk 10 order). Bunker memberi amaran apabila tinggal 3 order atau kurang, dan Send menunggu sehingga anda menambah baki. Penutupan membakar 69 dan memulangkan baki $BBLX anda bersama SOL.
+
+Vault yang memegang lebih daripada yang boleh diambil satu order (1 SOL) juga ditutup sekali gus: bunker menandatangani order hantar untuk bakinya dahulu, kemudian penutupan, semuanya dengan satu PIN, dan ia dijalankan mengikut urutan.
+
 ::: danger Simpan 24 perkataan anda
 Tiada pemulihan. Jika kunci hilang, apa yang dipegang vault juga hilang.
 :::

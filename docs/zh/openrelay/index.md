@@ -32,7 +32,7 @@ Solana 原生 ML-DSA 签名（SIMD-0759）已在 Edgenet 上线，预计 2027 �
 | SDK、relayer、yard、open relay 页面 | 已完成，在 devnet 和 Edgenet 上端到端测试通过 |
 | 测试 | 23 个，每种作弊都被拒绝 |
 | bunker 页面和游戏内的 UI | 即将推出 |
-| Mainnet | devnet 之后 |
+| Mainnet | 正在部署：每个订单销毁 69 $BBLX，并付给执行者 0.001 SOL 加 0.1% |
 | 审计 | 未审计：单个 order 最多 1 SOL |
 
 源码：[github.com/anontzi/brainblox-openrelay](https://github.com/anontzi/brainblox-openrelay)

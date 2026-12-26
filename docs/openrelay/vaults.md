@@ -25,6 +25,18 @@ From then on every order is signed with your ML-DSA key only.
 
 A close order sends everything the vault holds, its rent included, to an address you choose, minus the fee for whoever sends it. A 16-byte record stays behind with the next order number, so if the same key opens the vault again, orders signed before the close can never run. A close takes at most 1 SOL plus the vault's rent; send some out first if it holds more.
 
+## Fees and the $BBLX burn
+
+| | Devnet | Mainnet |
+|---|---|---|
+| Fee to the executor | 0.00001 SOL | 0.001 SOL plus 0.1% of what the order sends |
+| Burned per order | nothing | 69 $BBLX from your vault |
+| Order format | version 1 | version 2 |
+
+The whole fee goes to whoever executes the order; Brainblox takes nothing. On mainnet your vault also holds $BBLX for the burns: right after you activate, send at least **690 $BBLX** to your vault's $BBLX address (enough for 10 orders). The bunker warns you when 3 orders or fewer are left, and Send waits until you top up. A close burns 69 and sends the rest of your $BBLX back with the SOL.
+
+A vault holding more than one order may take (1 SOL) closes in one go too: the bunker signs send orders for the rest first, then the close, all with one PIN, and they run in order.
+
 ::: danger Keep your 24 words
 There is no recovery. If the key is lost, so is what the vault holds.
 :::
