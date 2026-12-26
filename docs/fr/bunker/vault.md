@@ -49,7 +49,7 @@ Coupez internet (Wi-Fi coupé ou mode avion) et signez. Votre clé ne touche jam
 <Fig src="/img/vault-swap-pin.webp" caption="Signature hors ligne." />
 
 ### De retour en ligne : postez-le dans le yard
-Rallumez internet et appuyez sur **Post to the yard**. L'order part dans le yard open relay sur Solana Edgenet, signé avec la même clé. N'importe qui peut l'exécuter sur la [page open relay](https://brainblox.world/openrelay) et gagner ses frais ; si personne ne le fait en 120 secondes, notre relayer s'en charge. Un order de swap expire 10 minutes après la signature.
+Rallumez internet et appuyez sur **Post to the yard**. L'order part dans le yard open relay sur Solana Edgenet, signé avec la même clé. N'importe qui peut l'exécuter sur la [page open relay](https://brainblox.world/openrelay) et gagner ses frais ; si personne ne le fait en 120 secondes, notre relayer s'en charge. Un order de swap expire 10 minutes après la signature. Si Edgenet est occupé, le bunker réessaie tout seul plusieurs fois ; s'il n'y arrive toujours pas, appuyez de nouveau sur **Post to the yard** un peu plus tard. Votre ordre reste signé, et le publier deux fois est sans risque.
 
 <Fig src="/img/vault-yard.webp" caption="Dans le yard : tout le monde peut l'exécuter." />
 

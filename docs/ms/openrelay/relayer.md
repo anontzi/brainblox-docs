@@ -44,7 +44,7 @@ npm run relayer
 | `POST /rpc {method, params}` | untuk halaman: menghantar bacaan, simulasi dan transaksi yang ditandatangani oleh halaman itu sendiri ke RPC relayer (RPC awam mainnet menolak pelayar); kaedah lain ditolak |
 | `GET /mainnet/quote?…` | untuk halaman: jawapan build Jupiter untuk swap, diminta oleh relayer |
 
-Letakkan `/devnet` atau `/mainnet` sebelum setiap laluan untuk memilih rangkaian (contohnya `GET /devnet/health`); tanpa awalan bermaksud devnet. Satu relayer boleh melayan kedua-dua rangkaian, masing-masing dengan RPC, program dan kuncinya sendiri (tetapan `DEVNET_*` dan `MAINNET_*`).
+Letakkan `/mainnet` atau `/devnet` sebelum setiap laluan untuk memilih rangkaian (contohnya `GET /mainnet/health`); tanpa awalan bermaksud mainnet. Satu relayer boleh melayan kedua-dua rangkaian, masing-masing dengan RPC, program dan kuncinya sendiri (tetapan `DEVNET_*` dan `MAINNET_*`).
 
 Ralat kembali sebagai `{ "error": "…" }` dengan status 400, dalam perkataan mudah (contohnya "the vault expects order number 3, this is 2").
 

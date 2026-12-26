@@ -9,7 +9,7 @@ Un order signé est publié en memo sur Solana Edgenet : `brainblox openrelay de
 Une publication fait environ 7,4 Ko, sous la limite de 8 192 octets d'Edgenet, et utilise environ 1,2 million de compute units, car le programme memo vérifie chaque octet.
 
 ::: info Pourquoi Edgenet
-Aujourd'hui, seul Edgenet accepte des transactions signées et payées par une clé ML-DSA. Votre order est toujours signé hors ligne, et les fonds bougent là où vit votre vault : devnet pendant les tests, mainnet au lancement. Quand ML-DSA natif arrivera sur mainnet (prévu en février 2027), le yard pourra y aller aussi.
+Aujourd'hui, seul Edgenet accepte des transactions signées et payées par une clé ML-DSA. Votre order est toujours signé hors ligne, et les fonds bougent là où vit votre vault : sur mainnet (devnet si vous l'avez choisi pour essayer avec des SOL de test). Quand ML-DSA natif arrivera sur mainnet (prévu en février 2027), le yard pourra y aller aussi.
 :::
 
 ## La page

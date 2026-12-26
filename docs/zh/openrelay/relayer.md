@@ -44,7 +44,7 @@ npm run relayer
 | `POST /rpc {method, params}` | 供页面使用：把读取、模拟和页面自己签名的交易转发到 relayer 的 RPC（公共 mainnet RPC 拒绝浏览器）；其他方法会被拒绝 |
 | `GET /mainnet/quote?…` | 供页面使用：由 relayer 向 Jupiter 请求的 swap build 结果 |
 
-在每个路径前加上 `/devnet` 或 `/mainnet` 来选择网络（例如 `GET /devnet/health`）；不加前缀则为 devnet。一个 relayer 可以同时服务两个网络，各自有自己的 RPC、程序和密钥（`DEVNET_*` 与 `MAINNET_*` 设置）。
+在每个路径前加上 `/mainnet` 或 `/devnet` 来选择网络（例如 `GET /mainnet/health`）；不加前缀则为 mainnet。一个 relayer 可以同时服务两个网络，各自有自己的 RPC、程序和密钥（`DEVNET_*` 与 `MAINNET_*` 设置）。
 
 错误以 `{ "error": "…" }` 形式返回，状态码 400，用通俗的话说明（例如 "the vault expects order number 3, this is 2"）。
 

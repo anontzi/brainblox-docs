@@ -9,7 +9,7 @@
 一条发布约 7.4 KB，低于 Edgenet 的 8,192 字节上限，大约消耗 120 万 compute units，因为 memo 程序会检查每个字节。
 
 ::: info 为什么用 Edgenet
-目前只有 Edgenet 接受由 ML-DSA 密钥签名并付费的交易。你的 order 仍然是离线签名的，资金在你的 vault 所在的网络上移动：测试期间在 devnet，上线后在 mainnet。等原生 ML-DSA 登陆 mainnet（目标 2027 年 2 月），yard 也可以迁过去。
+目前只有 Edgenet 接受由 ML-DSA 密钥签名并付费的交易。你的 order 仍然是离线签名的，资金在你的 vault 所在的网络上移动：在 mainnet（如果你选了 devnet 用测试 SOL 试用，则在 devnet）。等原生 ML-DSA 登陆 mainnet（目标 2027 年 2 月），yard 也可以迁过去。
 :::
 
 ## 页面

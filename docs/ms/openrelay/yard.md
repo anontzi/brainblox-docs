@@ -9,7 +9,7 @@ Order bertandatangan disiarkan sebagai memo di Solana Edgenet: `brainblox openre
 Satu siaran kira-kira 7.4 KB, di bawah had 8,192 bait Edgenet, dan menggunakan kira-kira 1.2 juta compute unit, kerana program memo menyemak setiap bait.
 
 ::: info Kenapa Edgenet
-Hari ini hanya Edgenet menerima transaksi yang ditandatangani dan dibayar oleh kunci ML-DSA. Order anda tetap ditandatangani di luar talian, dan dana bergerak di tempat vault anda berada: devnet semasa kami menguji, mainnet semasa pelancaran. Apabila ML-DSA asli sampai ke mainnet (disasarkan Februari 2027), yard juga boleh berpindah ke sana.
+Hari ini hanya Edgenet menerima transaksi yang ditandatangani dan dibayar oleh kunci ML-DSA. Order anda tetap ditandatangani di luar talian, dan dana bergerak di tempat vault anda berada: di mainnet (devnet jika anda memilihnya untuk mencuba dengan SOL ujian). Apabila ML-DSA asli sampai ke mainnet (disasarkan Februari 2027), yard juga boleh berpindah ke sana.
 :::
 
 ## Halaman

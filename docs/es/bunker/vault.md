@@ -49,7 +49,7 @@ Apaga internet (Wi-Fi apagado o modo avión) y firma. Tu clave nunca toca la red
 <Fig src="/img/vault-swap-pin.webp" caption="Firmando sin conexión." />
 
 ### De vuelta en línea: publícala en el yard
-Vuelve a encender internet y pulsa **Post to the yard**. La order va al yard de open relay en Solana Edgenet, firmada con la misma clave. Cualquiera puede ejecutarla en la [página de open relay](https://brainblox.world/openrelay) y ganar su comisión; si nadie lo hace en 120 segundos, lo hace nuestro relayer. Una order de swap caduca 10 minutos después de firmarla.
+Vuelve a encender internet y pulsa **Post to the yard**. La order va al yard de open relay en Solana Edgenet, firmada con la misma clave. Cualquiera puede ejecutarla en la [página de open relay](https://brainblox.world/openrelay) y ganar su comisión; si nadie lo hace en 120 segundos, lo hace nuestro relayer. Una order de swap caduca 10 minutos después de firmarla. Si Edgenet está ocupado, el bunker lo reintenta solo varias veces; si aun así no puede publicarla, pulsa **Post to the yard** otra vez en un momento. Tu orden sigue firmada y publicarla dos veces no causa ningún problema.
 
 <Fig src="/img/vault-yard.webp" caption="En el yard: cualquiera puede ejecutarla." />
 

@@ -49,7 +49,7 @@ Matikan internet (Wi-Fi mati atau mod pesawat) dan tandatangan. Kunci anda tidak
 <Fig src="/img/vault-swap-pin.webp" caption="Menandatangani di luar talian." />
 
 ### Kembali dalam talian: hantar ke yard
-Hidupkan semula internet dan tekan **Post to the yard**. Order masuk ke yard open relay di Solana Edgenet, ditandatangani dengan kunci yang sama. Sesiapa sahaja boleh melaksanakannya di [halaman open relay](https://brainblox.world/openrelay) dan memperoleh yurannya; jika tiada sesiapa dalam 120 saat, relayer kami yang melaksanakannya. Order swap tamat tempoh 10 minit selepas ditandatangani.
+Hidupkan semula internet dan tekan **Post to the yard**. Order masuk ke yard open relay di Solana Edgenet, ditandatangani dengan kunci yang sama. Sesiapa sahaja boleh melaksanakannya di [halaman open relay](https://brainblox.world/openrelay) dan memperoleh yurannya; jika tiada sesiapa dalam 120 saat, relayer kami yang melaksanakannya. Order swap tamat tempoh 10 minit selepas ditandatangani. Jika Edgenet sibuk, bunker akan mencuba semula sendiri beberapa kali; jika masih gagal, tekan **Post to the yard** sekali lagi sebentar lagi. Pesanan anda kekal ditandatangani, dan menghantarnya dua kali tidak mendatangkan masalah.
 
 <Fig src="/img/vault-yard.webp" caption="Dalam yard: sesiapa sahaja boleh melaksanakannya." />
 

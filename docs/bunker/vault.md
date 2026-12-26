@@ -49,7 +49,7 @@ Turn your internet off (Wi-Fi off or airplane mode) and sign. Your key never tou
 <Fig src="/img/vault-swap-pin.webp" caption="Signing offline." />
 
 ### Back online: post it to the yard
-Turn the internet back on and press **Post to the yard**. The order goes to the open relay yard on Solana Edgenet, signed with the same key. Anyone can execute it on the [open relay page](https://brainblox.world/openrelay) and earn its fee; if nobody does within 120 seconds, our relayer does. A swap order expires 10 minutes after you sign it.
+Turn the internet back on and press **Post to the yard**. The order goes to the open relay yard on Solana Edgenet, signed with the same key. Anyone can execute it on the [open relay page](https://brainblox.world/openrelay) and earn its fee; if nobody does within 120 seconds, our relayer does. A swap order expires 10 minutes after you sign it. If Edgenet is busy, the bunker tries again by itself a few times; if it still cannot post, press **Post to the yard** again in a moment. Your order stays signed, and posting it twice is harmless.
 
 <Fig src="/img/vault-yard.webp" caption="In the yard: anyone can execute it now." />
 

@@ -44,7 +44,7 @@ npm run relayer
 | `POST /rpc {method, params}` | para páginas: pasa lecturas, simulación y una transacción firmada por la propia página al RPC del relayer (el RPC público de mainnet rechaza navegadores); los demás métodos se rechazan |
 | `GET /mainnet/quote?…` | para páginas: la respuesta build de Jupiter para un swap, pedida por el relayer |
 
-Pon `/devnet` o `/mainnet` antes de cada ruta para elegir la red (por ejemplo `GET /devnet/health`); sin prefijo es devnet. Un solo relayer puede servir las dos redes, cada una con su RPC, programa y clave (ajustes `DEVNET_*` y `MAINNET_*`).
+Pon `/mainnet` o `/devnet` antes de cada ruta para elegir la red (por ejemplo `GET /mainnet/health`); sin prefijo es mainnet. Un solo relayer puede servir las dos redes, cada una con su RPC, programa y clave (ajustes `DEVNET_*` y `MAINNET_*`).
 
 Los errores vuelven como `{ "error": "…" }` con estado 400, en palabras simples (por ejemplo "the vault expects order number 3, this is 2").
 

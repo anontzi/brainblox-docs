@@ -9,7 +9,7 @@ A signed order is posted as a memo on Solana Edgenet: `brainblox openrelay devne
 A post is about 7.4 KB, under Edgenet's 8,192-byte limit, and uses about 1.2 million compute units, because the memo program checks every byte.
 
 ::: info Why Edgenet
-Today only Edgenet accepts transactions signed and paid by an ML-DSA key. Your order is still signed offline, and the funds move where your vault lives: devnet while we test, mainnet at launch. When native ML-DSA reaches mainnet (targeted Feb 2027), the yard can move there too.
+Today only Edgenet accepts transactions signed and paid by an ML-DSA key. Your order is still signed offline, and the funds move where your vault lives: on mainnet (devnet if you picked it to try with test SOL). When native ML-DSA reaches mainnet (targeted Feb 2027), the yard can move there too.
 :::
 
 ## The page

@@ -49,7 +49,7 @@ SOL、USDC 和 $BBLX 都发到同一个 vault 地址。请从 wallet 发送：�
 <Fig src="/img/vault-swap-pin.webp" caption="离线签名。" />
 
 ### 重新联网：发布到 yard
-打开网络，点 **Post to the yard**。order 会用同一个密钥签名后发到 Solana Edgenet 上的 open relay yard。任何人都可以在 [open relay 页面](https://brainblox.world/openrelay)执行它并赚取手续费；如果 120 秒内没人执行，我们的 relayer 会执行。swap order 在签名 10 分钟后过期。
+打开网络，点 **Post to the yard**。order 会用同一个密钥签名后发到 Solana Edgenet 上的 open relay yard。任何人都可以在 [open relay 页面](https://brainblox.world/openrelay)执行它并赚取手续费；如果 120 秒内没人执行，我们的 relayer 会执行。swap order 在签名 10 分钟后过期。 如果 Edgenet 繁忙，bunker 会自动重试几次；如果仍然发不出去，稍后再按一次 **Post to the yard**。你的订单仍然是签好的，发两次也没有关系。
 
 <Fig src="/img/vault-yard.webp" caption="在 yard 里：任何人都可以执行。" />
 
