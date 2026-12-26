@@ -10,7 +10,7 @@
 
 - **Vault anda hanya patuh kepada satu kunci**: kunci ML-DSA-44 anda, dikunci semasa vault dibuat. Tiada orang lain boleh menggerakkan dana anda: bukan kami, bukan relayer, bukan sesiapa yang menghantar transaksi anda.
 - **Anda menandatangani order di luar talian.** Order menyatakan berapa yang hendak dihantar, ke mana, fee untuk penghantar, nombor ordernya dan bila ia luput.
-- **Sesiapa boleh menghantarnya.** Relayer kami untuk sampai dengan cepat, atau board open relay, di mana sesiapa boleh melaksanakannya dengan wallet mereka dan mendapat fee.
+- **Sesiapa boleh menghantarnya.** Relayer kami untuk sampai dengan cepat, atau yard open relay, di mana sesiapa boleh melaksanakannya dengan wallet mereka dan mendapat fee.
 - **Program menyemak semuanya** sebelum mana-mana SOL bergerak, dan menolak order yang diubah, sudah digunakan, luput, atau dibuat untuk vault, program atau rangkaian lain.
 
 ## Kenapa
@@ -29,7 +29,7 @@ Tandatangan ML-DSA asli Solana (SIMD-0759) sudah aktif di Edgenet dan dijangka d
 | | |
 |---|---|
 | Program di devnet | [`eyr2uY8wPpvnEhGXC8knQF67HUWJgN1jJwNhM1s7kdm`](https://explorer.solana.com/address/eyr2uY8wPpvnEhGXC8knQF67HUWJgN1jJwNhM1s7kdm?cluster=devnet), IDL dan security.txt diterbitkan |
-| SDK, relayer, board, halaman open relay | Siap, diuji hujung ke hujung di devnet dan Edgenet |
+| SDK, relayer, yard, halaman open relay | Siap, diuji hujung ke hujung di devnet dan Edgenet |
 | Ujian | 23, setiap penipuan ditolak |
 | UI di halaman bunker dan dalam permainan | Akan datang |
 | Mainnet | Selepas devnet |

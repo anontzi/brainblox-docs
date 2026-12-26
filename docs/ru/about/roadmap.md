@@ -16,7 +16,7 @@
 
 ## В разработке
 
-- **Open relay**: программа, SDK, relayer, board и страница open relay работают в devnet и проверены. Дальше: UI на странице bunker и в игре, постоянно работающий relayer, затем mainnet. [Как это работает](../openrelay/)
+- **Open relay**: программа, SDK, relayer, yard и страница open relay работают в devnet и проверены. Дальше: UI на странице bunker и в игре, постоянно работающий relayer, затем mainnet. [Как это работает](../openrelay/)
 - **Терминал CHECK** в bunker. [Превью](../developers/check-terminal)
 - **Core в devnet**: 380 370 частей, каждая проверяется on-chain.
 

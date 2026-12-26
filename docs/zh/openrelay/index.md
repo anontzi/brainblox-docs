@@ -10,7 +10,7 @@
 
 - **你的 vault 只听一把密钥的**：你的 ML-DSA-44 密钥，在创建 vault 时锁定。其他任何人都无法动用你的资金：不是我们，不是 relayer，也不是替你发送交易的人。
 - **你离线签名 order。** 一个 order 写明发送多少、发到哪里、给发送者的 fee、order 编号以及何时过期。
-- **任何人都能发送它。** 用我们的 relayer 快速上链，或发到 open relay board，任何人都能用自己的 wallet 执行它并赚取 fee。
+- **任何人都能发送它。** 用我们的 relayer 快速上链，或发到 open relay yard，任何人都能用自己的 wallet 执行它并赚取 fee。
 - **程序检查一切**，在任何 SOL 移动之前，会拒绝被修改、已用过、已过期或为其他 vault、程序或网络而签的 order。
 
 ## 为什么
@@ -29,7 +29,7 @@ Solana 原生 ML-DSA 签名（SIMD-0759）已在 Edgenet 上线，预计 2027 �
 | | |
 |---|---|
 | devnet 上的程序 | [`eyr2uY8wPpvnEhGXC8knQF67HUWJgN1jJwNhM1s7kdm`](https://explorer.solana.com/address/eyr2uY8wPpvnEhGXC8knQF67HUWJgN1jJwNhM1s7kdm?cluster=devnet)，已发布 IDL 和 security.txt |
-| SDK、relayer、board、open relay 页面 | 已完成，在 devnet 和 Edgenet 上端到端测试通过 |
+| SDK、relayer、yard、open relay 页面 | 已完成，在 devnet 和 Edgenet 上端到端测试通过 |
 | 测试 | 23 个，每种作弊都被拒绝 |
 | bunker 页面和游戏内的 UI | 即将推出 |
 | Mainnet | devnet 之后 |

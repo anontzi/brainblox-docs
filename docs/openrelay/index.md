@@ -10,7 +10,7 @@
 
 - **Your vault answers to one key**: your ML-DSA-44 key, locked in when the vault is made. Nobody else can move your funds: not us, not a relayer, not whoever sends your transaction.
 - **You sign orders offline.** An order says how much to send, where, the fee for whoever sends it, its order number and when it expires.
-- **Anyone can send it.** Our relayer for a fast landing, or the open relay board, where anyone can execute it with their wallet and earn its fee.
+- **Anyone can send it.** Our relayer for a fast landing, or the open relay yard, where anyone can execute it with their wallet and earn its fee.
 - **The program checks everything** before any SOL moves, and refuses an order that was changed, used before, expired, or made for another vault, program or network.
 
 ## Why
@@ -29,7 +29,7 @@ Solana's native ML-DSA signatures (SIMD-0759) are live on Edgenet and expected o
 | | |
 |---|---|
 | Program on devnet | [`eyr2uY8wPpvnEhGXC8knQF67HUWJgN1jJwNhM1s7kdm`](https://explorer.solana.com/address/eyr2uY8wPpvnEhGXC8knQF67HUWJgN1jJwNhM1s7kdm?cluster=devnet), IDL and security.txt published |
-| SDK, relayer, board, open relay page | Done, tested end to end on devnet and Edgenet |
+| SDK, relayer, yard, open relay page | Done, tested end to end on devnet and Edgenet |
 | Tests | 23, every cheat refused |
 | UI in the bunker page and in-game | Coming |
 | Mainnet | After devnet |

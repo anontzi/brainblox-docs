@@ -10,7 +10,7 @@
 
 - **Votre vault n'obéit qu'à une clé** : votre clé ML-DSA-44, verrouillée à la création du vault. Personne d'autre ne peut déplacer vos fonds : ni nous, ni un relayer, ni celui qui envoie votre transaction.
 - **Vous signez les orders hors ligne.** Un order indique combien envoyer, où, le fee pour celui qui l'envoie, son numéro d'order et sa date d'expiration.
-- **Tout le monde peut l'envoyer.** Notre relayer pour une exécution rapide, ou le board open relay, où n'importe qui peut l'exécuter avec son wallet et gagner son fee.
+- **Tout le monde peut l'envoyer.** Notre relayer pour une exécution rapide, ou le yard open relay, où n'importe qui peut l'exécuter avec son wallet et gagner son fee.
 - **Le programme vérifie tout** avant que le moindre SOL ne bouge, et refuse un order modifié, déjà utilisé, expiré, ou fait pour un autre vault, programme ou réseau.
 
 ## Pourquoi
@@ -29,7 +29,7 @@ Les signatures ML-DSA natives de Solana (SIMD-0759) sont en ligne sur Edgenet et
 | | |
 |---|---|
 | Programme sur devnet | [`eyr2uY8wPpvnEhGXC8knQF67HUWJgN1jJwNhM1s7kdm`](https://explorer.solana.com/address/eyr2uY8wPpvnEhGXC8knQF67HUWJgN1jJwNhM1s7kdm?cluster=devnet), IDL et security.txt publiés |
-| SDK, relayer, board, page open relay | Faits, testés de bout en bout sur devnet et Edgenet |
+| SDK, relayer, yard, page open relay | Faits, testés de bout en bout sur devnet et Edgenet |
 | Tests | 23, chaque triche refusée |
 | UI sur la page du bunker et dans le jeu | Bientôt |
 | Mainnet | Après devnet |

@@ -1,6 +1,6 @@
 # SDK
 
-<p class="sub">两个小型 JavaScript 模块：创建、签名和读取 order，并把它们发布到 open relay board。可在浏览器和 Node 中运行。</p>
+<p class="sub">两个小型 JavaScript 模块：创建、签名和读取 order，并把它们发布到 open relay yard。可在浏览器和 Node 中运行。</p>
 
 SDK 在 [brainblox-openrelay](https://github.com/anontzi/brainblox-openrelay) 仓库（`sdk/`）中。目前还没有发布到 npm；克隆仓库后从中导入。
 
@@ -12,7 +12,7 @@ cd brainblox-openrelay && npm install
 ## 签名一个 order
 
 ```js
-import { edgenetKey } from './sdk/board.mjs'
+import { edgenetKey } from './sdk/yard.mjs'
 import { vaultFor, encodeOrder, signOrder, NETWORK, KIND } from './sdk/order.mjs'
 
 const program = 'eyr2uY8wPpvnEhGXC8knQF67HUWJgN1jJwNhM1s7kdm'   // devnet
@@ -32,7 +32,7 @@ const signature = signOrder(order, key.keys.secretKey)   // ML-DSA-44, offline
 
 ## 发送
 
-<Tabs :labels="['官方 relayer', 'Open relay board']">
+<Tabs :labels="['官方 relayer', 'Open relay yard']">
 <Tab>
 
 ```js
@@ -47,10 +47,10 @@ await fetch('http://127.0.0.1:8787/order', {
 <Tab>
 
 ```js
-import { postToBoard, readBoard } from './sdk/board.mjs'
+import { postToYard, readYard } from './sdk/yard.mjs'
 
-await postToBoard(key, order, signature)   // a native ML-DSA tx on Edgenet, no Ed25519 wallet
-const orders = await readBoard()           // [{ tx, time, order, signature }], newest first
+await postToYard(key, order, signature)   // a native ML-DSA tx on Edgenet, no Ed25519 wallet
+const orders = await readYard()           // [{ tx, time, order, signature }], newest first
 ```
 
 </Tab>
@@ -73,14 +73,14 @@ const orders = await readBoard()           // [{ tx, time, order, signature }], 
 | `nextOrderNumber(data)` | vault 的下一个 order 编号 |
 | `NETWORK`, `KIND`, `MAX_PER_ORDER`, `VAULT_LEN` | 常量 |
 
-### `sdk/board.mjs`
+### `sdk/yard.mjs`
 
 | 导出 | 作用 |
 |---|---|
 | `edgenetKey(seed)` | 由同一个 seed 生成、与游戏格式相同的 Edgenet 密钥 |
-| `postToBoard(key, order, signature)` | 把 order 发布到 Edgenet 上的 board |
-| `readBoard({ url?, limit? })` | board 上最新的 order |
-| `boardMemo` / `parseBoardMemo` | memo 格式 |
-| `BOARD`, `EDGENET` | board 账户和 Edgenet RPC |
+| `postToYard(key, order, signature)` | 把 order 发布到 Edgenet 上的 yard |
+| `readYard({ url?, limit? })` | yard 上最新的 order |
+| `yardMemo` / `parseYardMemo` | memo 格式 |
+| `YARD`, `EDGENET` | yard 账户和 Edgenet RPC |
 
 指令用 [@solana/kit](https://github.com/anza-xyz/kit) 构建；以 **v1** 交易发送，并设置 compute 上限（一个 order 约 600,000，创建 vault 约 1,400,000）。

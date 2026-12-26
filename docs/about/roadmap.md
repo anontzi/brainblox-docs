@@ -16,7 +16,7 @@
 
 ## Being built
 
-- **Open relay**: the program, SDK, relayer, board and open relay page are on devnet and tested. Next: the UI on the bunker page and in-game, a relayer that runs all the time, then mainnet. [How it works](../openrelay/)
+- **Open relay**: the program, SDK, relayer, yard and open relay page are on devnet and tested. Next: the UI on the bunker page and in-game, a relayer that runs all the time, then mainnet. [How it works](../openrelay/)
 - **CHECK terminal** in the bunker. [Preview](../developers/check-terminal)
 - **Core on devnet**: 380,370 pieces, each checked on chain.
 

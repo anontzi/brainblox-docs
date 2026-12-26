@@ -21,7 +21,7 @@ Had ini tidak menghalang sesiapa menghantar lebih banyak SOL ke vault, dan pepij
 
 ## Apa yang diliputi ujian
 
-23 ujian dijalankan terhadap program sebenar: jumlah, destinasi atau fee yang diubah, akaun destinasi selain yang ditandatangani, ulangan, order luput, order untuk vault, program atau rangkaian lain, tandatangan dari kunci lain, jenis tidak diketahui, mengambil lebih daripada yang dipegang vault atau rentnya, had 1 SOL, menggantikan kunci vault, SOL yang dihantar sebelum vault wujud, menutup vault, dan order lama selepas vault ditutup dan dibuka semula. Ujian hujung ke hujung di devnet dan Edgenet meliputi membuat vault, menghantar, board dan melaksanakan dari halaman.
+23 ujian dijalankan terhadap program sebenar: jumlah, destinasi atau fee yang diubah, akaun destinasi selain yang ditandatangani, ulangan, order luput, order untuk vault, program atau rangkaian lain, tandatangan dari kunci lain, jenis tidak diketahui, mengambil lebih daripada yang dipegang vault atau rentnya, had 1 SOL, menggantikan kunci vault, SOL yang dihantar sebelum vault wujud, menutup vault, dan order lama selepas vault ditutup dan dibuka semula. Ujian hujung ke hujung di devnet dan Edgenet meliputi membuat vault, menghantar, yard dan melaksanakan dari halaman.
 
 Belum diliputi: fuzzing dan semakan formal peraturan order.
 

@@ -1,6 +1,6 @@
 # SDK
 
-<p class="sub">Dos pequeños módulos de JavaScript: crear, firmar y leer orders, y publicarlos en el board de open relay. Funcionan en el navegador y en Node.</p>
+<p class="sub">Dos pequeños módulos de JavaScript: crear, firmar y leer orders, y publicarlos en el yard de open relay. Funcionan en el navegador y en Node.</p>
 
 El SDK está en el repo [brainblox-openrelay](https://github.com/anontzi/brainblox-openrelay) (`sdk/`). Aún no está en npm; clona el repo e importa desde él.
 
@@ -12,7 +12,7 @@ cd brainblox-openrelay && npm install
 ## Firmar un order
 
 ```js
-import { edgenetKey } from './sdk/board.mjs'
+import { edgenetKey } from './sdk/yard.mjs'
 import { vaultFor, encodeOrder, signOrder, NETWORK, KIND } from './sdk/order.mjs'
 
 const program = 'eyr2uY8wPpvnEhGXC8knQF67HUWJgN1jJwNhM1s7kdm'   // devnet
@@ -32,7 +32,7 @@ const signature = signOrder(order, key.keys.secretKey)   // ML-DSA-44, offline
 
 ## Enviarlo
 
-<Tabs :labels="['Relayer oficial', 'Board de open relay']">
+<Tabs :labels="['Relayer oficial', 'Yard de open relay']">
 <Tab>
 
 ```js
@@ -47,10 +47,10 @@ await fetch('http://127.0.0.1:8787/order', {
 <Tab>
 
 ```js
-import { postToBoard, readBoard } from './sdk/board.mjs'
+import { postToYard, readYard } from './sdk/yard.mjs'
 
-await postToBoard(key, order, signature)   // a native ML-DSA tx on Edgenet, no Ed25519 wallet
-const orders = await readBoard()           // [{ tx, time, order, signature }], newest first
+await postToYard(key, order, signature)   // a native ML-DSA tx on Edgenet, no Ed25519 wallet
+const orders = await readYard()           // [{ tx, time, order, signature }], newest first
 ```
 
 </Tab>
@@ -73,14 +73,14 @@ const orders = await readBoard()           // [{ tx, time, order, signature }], 
 | `nextOrderNumber(data)` | el siguiente número de order de un vault |
 | `NETWORK`, `KIND`, `MAX_PER_ORDER`, `VAULT_LEN` | constantes |
 
-### `sdk/board.mjs`
+### `sdk/yard.mjs`
 
 | Export | Qué hace |
 |---|---|
 | `edgenetKey(seed)` | una clave de Edgenet con la misma forma que la del juego, a partir de la misma seed |
-| `postToBoard(key, order, signature)` | publica el order en el board de Edgenet |
-| `readBoard({ url?, limit? })` | los orders más recientes del board |
-| `boardMemo` / `parseBoardMemo` | el formato del memo |
-| `BOARD`, `EDGENET` | la cuenta del board y el RPC de Edgenet |
+| `postToYard(key, order, signature)` | publica el order en el yard de Edgenet |
+| `readYard({ url?, limit? })` | los orders más recientes del yard |
+| `yardMemo` / `parseYardMemo` | el formato del memo |
+| `YARD`, `EDGENET` | la cuenta del yard y el RPC de Edgenet |
 
 Las instrucciones se crean con [@solana/kit](https://github.com/anza-xyz/kit); envíalas como transacción **v1** con un límite de compute (unos 600.000 para un order, 1.400.000 para crear un vault).

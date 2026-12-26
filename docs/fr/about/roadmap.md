@@ -16,7 +16,7 @@
 
 ## En construction
 
-- **Open relay** : le programme, le SDK, le relayer, le board et la page open relay sont sur devnet et testés. Ensuite : l'UI sur la page du bunker et dans le jeu, un relayer qui tourne en permanence, puis mainnet. [Fonctionnement](../openrelay/)
+- **Open relay** : le programme, le SDK, le relayer, le yard et la page open relay sont sur devnet et testés. Ensuite : l'UI sur la page du bunker et dans le jeu, un relayer qui tourne en permanence, puis mainnet. [Fonctionnement](../openrelay/)
 - **Terminal CHECK** dans le bunker. [Aperçu](../developers/check-terminal)
 - **Core sur devnet** : 380 370 morceaux, chacun vérifié on-chain.
 

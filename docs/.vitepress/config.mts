@@ -13,7 +13,7 @@ function sidebar(lang: Lang): DefaultTheme.SidebarItem[] {
     { text: t.groups[1], items: items('play/', t.play, ['world', 'controls', 'chat', 'teach-q404', 'missions-xp', 'leaderboard', 'rewards'], { 3: 'new' }) },
     { text: t.groups[2], items: items('key/', t.key, ['', 'pin', 'same-key']) },
     { text: t.groups[3], items: items('bunker/', t.bunker, ['', 'assistant', 'swap', 'outbox', 'rewards-wallet']) },
-    { text: t.groups[4], items: items('openrelay/', t.openrelay, ['', 'vaults', 'orders', 'relayer', 'board', 'limits', 'sdk'], { 0: 'devnet' }) },
+    { text: t.groups[4], items: items('openrelay/', t.openrelay, ['', 'vaults', 'orders', 'relayer', 'yard', 'limits', 'sdk'], { 0: 'devnet' }) },
     { text: t.groups[5], items: items('developers/', t.developers, ['lean', 'check-terminal', 'minecraft', 'q404', 'on-chain', 'upload', 'repos'], { 1: 'soon' }) },
     { text: t.groups[6], items: items('about/', t.about, ['roadmap', 'changelog', 'security', 'contribute']) },
   ].map(g => ({ ...g, collapsed: false }))

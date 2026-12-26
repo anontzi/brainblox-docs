@@ -26,7 +26,7 @@ sidebar: false
 <div class="cards">
   <a class="card" href="./start/browser"><span class="tag">start</span><b>Play in the browser</b><span class="d">Pick a brain, rebuild it from the chain, turn your internet off and play.</span></a>
   <a class="card" href="./play/teach-q404"><span class="tag">earn</span><b>Teach Q404</b><span class="d">Write swap orders in any language, fix what Q404 got wrong, 5 XP each.</span></a>
-  <a class="card" href="./play/leaderboard"><span class="tag">show</span><b>Leaderboard</b><span class="d">Sync your signed XP to Edgenet and see it on the board.</span></a>
+  <a class="card" href="./play/leaderboard"><span class="tag">show</span><b>Leaderboard</b><span class="d">Sync your signed XP to Edgenet and see it in the yard.</span></a>
 </div>
 
 </Tab>
@@ -44,7 +44,7 @@ sidebar: false
 <div class="cards">
   <a class="card" href="./openrelay/"><span class="tag">devnet</span><b>How it works</b><span class="d">A vault only your ML-DSA key can move, and orders anyone can send.</span></a>
   <a class="card" href="./openrelay/vaults"><span class="tag">once</span><b>Vaults</b><span class="d">Make one, fund it once, close it and get the deposit back.</span></a>
-  <a class="card" href="./openrelay/board"><span class="tag">earn</span><b>Open relay board</b><span class="d">Execute other people's signed orders with your wallet and earn their fee.</span></a>
+  <a class="card" href="./openrelay/yard"><span class="tag">earn</span><b>Open relay yard</b><span class="d">Execute other people's signed orders with your wallet and earn their fee.</span></a>
 </div>
 
 </Tab>

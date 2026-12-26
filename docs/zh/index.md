@@ -44,7 +44,7 @@ sidebar: false
 <div class="cards">
   <a class="card" href="./openrelay/"><span class="tag">devnet</span><b>工作原理</b><span class="d">只有你的 ML-DSA 密钥能动用的 vault，以及任何人都能发送的 order。</span></a>
   <a class="card" href="./openrelay/vaults"><span class="tag">一次</span><b>Vaults</b><span class="d">创建一个，充值一次，关闭时取回押金。</span></a>
-  <a class="card" href="./openrelay/board"><span class="tag">赚取</span><b>Open relay board</b><span class="d">用你的 wallet 执行别人签好的 order，赚取他们的 fee。</span></a>
+  <a class="card" href="./openrelay/yard"><span class="tag">赚取</span><b>Open relay yard</b><span class="d">用你的 wallet 执行别人签好的 order，赚取他们的 fee。</span></a>
 </div>
 
 </Tab>

@@ -44,7 +44,7 @@ sidebar: false
 <div class="cards">
   <a class="card" href="./openrelay/"><span class="tag">devnet</span><b>Cara ia berfungsi</b><span class="d">Vault yang hanya boleh digerakkan oleh kunci ML-DSA anda, dan order yang boleh dihantar oleh sesiapa sahaja.</span></a>
   <a class="card" href="./openrelay/vaults"><span class="tag">sekali</span><b>Vaults</b><span class="d">Buat satu, isi sekali, tutup dan dapatkan semula deposit.</span></a>
-  <a class="card" href="./openrelay/board"><span class="tag">kumpul</span><b>Board open relay</b><span class="d">Laksanakan order bertandatangan orang lain dengan wallet anda dan dapatkan fee mereka.</span></a>
+  <a class="card" href="./openrelay/yard"><span class="tag">kumpul</span><b>Yard open relay</b><span class="d">Laksanakan order bertandatangan orang lain dengan wallet anda dan dapatkan fee mereka.</span></a>
 </div>
 
 </Tab>

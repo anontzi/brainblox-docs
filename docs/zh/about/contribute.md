@@ -25,7 +25,7 @@
 
 | 保留 | 例子 |
 |---|---|
-| 技术术语 | vault, relayer, open relay, swap, wallet, order, outbox, bunker, seed, PIN, XP, leaderboard |
+| 技术术语 | vault, relayer, open relay, swap, wallet, order, outbox, yard, bunker, seed, PIN, XP, leaderboard |
 | 名称 | Brainblox, Q404, Lite, Core, ML-DSA-44, Solana, Edgenet, devnet, mainnet |
 | 代码 | 命令、文件名、函数名、程序地址、错误名 |
 | 游戏文字 | 游戏里看到的按钮和消息，例如 **Run in this browser** |

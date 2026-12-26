@@ -44,7 +44,7 @@ sidebar: false
 <div class="cards">
   <a class="card" href="./openrelay/"><span class="tag">devnet</span><b>Cómo funciona</b><span class="d">Un vault que solo tu clave ML-DSA puede mover, y orders que cualquiera puede enviar.</span></a>
   <a class="card" href="./openrelay/vaults"><span class="tag">una vez</span><b>Vaults</b><span class="d">Crea uno, fóndealo una vez, ciérralo y recupera el depósito.</span></a>
-  <a class="card" href="./openrelay/board"><span class="tag">ganar</span><b>Board de open relay</b><span class="d">Ejecuta los orders firmados de otros con tu wallet y gana su fee.</span></a>
+  <a class="card" href="./openrelay/yard"><span class="tag">ganar</span><b>Yard de open relay</b><span class="d">Ejecuta los orders firmados de otros con tu wallet y gana su fee.</span></a>
 </div>
 
 </Tab>

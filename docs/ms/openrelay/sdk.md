@@ -1,6 +1,6 @@
 # SDK
 
-<p class="sub">Dua modul JavaScript kecil: bina, tandatangan dan baca order, dan siarkannya ke board open relay. Ia berjalan dalam pelayar dan Node.</p>
+<p class="sub">Dua modul JavaScript kecil: bina, tandatangan dan baca order, dan siarkannya ke yard open relay. Ia berjalan dalam pelayar dan Node.</p>
 
 SDK berada dalam repo [brainblox-openrelay](https://github.com/anontzi/brainblox-openrelay) (`sdk/`). Ia belum ada di npm; clone repo dan import daripadanya.
 
@@ -12,7 +12,7 @@ cd brainblox-openrelay && npm install
 ## Tandatangan order
 
 ```js
-import { edgenetKey } from './sdk/board.mjs'
+import { edgenetKey } from './sdk/yard.mjs'
 import { vaultFor, encodeOrder, signOrder, NETWORK, KIND } from './sdk/order.mjs'
 
 const program = 'eyr2uY8wPpvnEhGXC8knQF67HUWJgN1jJwNhM1s7kdm'   // devnet
@@ -32,7 +32,7 @@ const signature = signOrder(order, key.keys.secretKey)   // ML-DSA-44, offline
 
 ## Hantarnya
 
-<Tabs :labels="['Relayer rasmi', 'Board open relay']">
+<Tabs :labels="['Relayer rasmi', 'Yard open relay']">
 <Tab>
 
 ```js
@@ -47,10 +47,10 @@ await fetch('http://127.0.0.1:8787/order', {
 <Tab>
 
 ```js
-import { postToBoard, readBoard } from './sdk/board.mjs'
+import { postToYard, readYard } from './sdk/yard.mjs'
 
-await postToBoard(key, order, signature)   // a native ML-DSA tx on Edgenet, no Ed25519 wallet
-const orders = await readBoard()           // [{ tx, time, order, signature }], newest first
+await postToYard(key, order, signature)   // a native ML-DSA tx on Edgenet, no Ed25519 wallet
+const orders = await readYard()           // [{ tx, time, order, signature }], newest first
 ```
 
 </Tab>
@@ -73,14 +73,14 @@ const orders = await readBoard()           // [{ tx, time, order, signature }], 
 | `nextOrderNumber(data)` | nombor order seterusnya sesuatu vault |
 | `NETWORK`, `KIND`, `MAX_PER_ORDER`, `VAULT_LEN` | pemalar |
 
-### `sdk/board.mjs`
+### `sdk/yard.mjs`
 
 | Export | Apa yang ia buat |
 |---|---|
 | `edgenetKey(seed)` | kunci Edgenet dalam bentuk yang sama seperti kunci permainan, daripada seed yang sama |
-| `postToBoard(key, order, signature)` | menyiarkan order ke board di Edgenet |
-| `readBoard({ url?, limit? })` | order terbaharu di board |
-| `boardMemo` / `parseBoardMemo` | format memo |
-| `BOARD`, `EDGENET` | akaun board dan RPC Edgenet |
+| `postToYard(key, order, signature)` | menyiarkan order ke yard di Edgenet |
+| `readYard({ url?, limit? })` | order terbaharu di yard |
+| `yardMemo` / `parseYardMemo` | format memo |
+| `YARD`, `EDGENET` | akaun yard dan RPC Edgenet |
 
 Arahan dibina dengan [@solana/kit](https://github.com/anza-xyz/kit); hantarnya sebagai transaksi **v1** dengan had compute (kira-kira 600,000 untuk satu order, 1,400,000 untuk membuat vault).

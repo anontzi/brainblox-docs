@@ -5,7 +5,7 @@
 <div class="cards">
   <a class="card" href="https://github.com/anontzi/brainblox"><span class="tag">游戏</span><b>brainblox</b><span class="d">游戏、网站、Q404、bunker 页面、上传脚本和 devnet 程序。</span></a>
   <a class="card" href="https://github.com/anontzi/brainblox-bunker"><span class="tag">应用</span><b>brainblox-bunker</b><span class="d">bunker 的可安装应用，位于 bunker.brainblox.world。</span></a>
-  <a class="card" href="https://github.com/anontzi/brainblox-openrelay"><span class="tag">devnet</span><b>brainblox-openrelay</b><span class="d">vault 程序、SDK、relayer、board 和 open relay 页面。</span></a>
+  <a class="card" href="https://github.com/anontzi/brainblox-openrelay"><span class="tag">devnet</span><b>brainblox-openrelay</b><span class="d">vault 程序、SDK、relayer、yard 和 open relay 页面。</span></a>
   <a class="card" href="https://github.com/anontzi/brainblox-lean"><span class="tag">工具</span><b>brainblox-lean</b><span class="d">在你的电脑上检查任意 GitHub 仓库的 Lean 证明和 Rust 代码。</span></a>
   <a class="card" href="https://github.com/anontzi/brainblox-minecraft"><span class="tag">粉丝</span><b>brainblox-minecraft</b><span class="d">Minecraft Java 版的 Lite 地图和聊天 mod。</span></a>
   <a class="card" href="https://github.com/anontzi/brainblox-docs"><span class="tag">docs</span><b>brainblox-docs</b><span class="d">就是这份文档。任何页面都可以提出修改。</span></a>

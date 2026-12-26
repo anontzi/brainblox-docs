@@ -21,7 +21,7 @@ La limite n'empêche personne d'envoyer plus de SOL à un vault, et un bug pourr
 
 ## Ce que couvrent les tests
 
-23 tests tournent contre le vrai programme : montant, destination ou fee modifiés, compte de destination différent de celui signé, rejeux, orders expirés, orders pour un autre vault, programme ou réseau, signatures d'une autre clé, type inconnu, retrait de plus que ce que contient le vault ou que son rent, la limite de 1 SOL, remplacement de la clé d'un vault, SOL envoyés avant que le vault n'existe, fermeture d'un vault, et anciens orders après fermeture et réouverture d'un vault. Un test de bout en bout sur devnet et Edgenet couvre la création d'un vault, l'envoi, le board et l'exécution depuis la page.
+23 tests tournent contre le vrai programme : montant, destination ou fee modifiés, compte de destination différent de celui signé, rejeux, orders expirés, orders pour un autre vault, programme ou réseau, signatures d'une autre clé, type inconnu, retrait de plus que ce que contient le vault ou que son rent, la limite de 1 SOL, remplacement de la clé d'un vault, SOL envoyés avant que le vault n'existe, fermeture d'un vault, et anciens orders après fermeture et réouverture d'un vault. Un test de bout en bout sur devnet et Edgenet couvre la création d'un vault, l'envoi, le yard et l'exécution depuis la page.
 
 Pas encore couvert : fuzzing et vérifications formelles des règles d'order.
 

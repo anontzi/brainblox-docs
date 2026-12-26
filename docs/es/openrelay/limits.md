@@ -21,7 +21,7 @@ El límite no impide que alguien envíe más SOL a un vault, y un bug podría sa
 
 ## Qué cubren los tests
 
-23 tests corren contra el programa real: monto, destino o fee cambiados, una cuenta de destino distinta de la firmada, repeticiones, orders caducados, orders para otro vault, programa o red, firmas de otra clave, un tipo desconocido, sacar más de lo que tiene el vault o su rent, el límite de 1 SOL, reemplazar la clave de un vault, SOL enviado antes de que existiera el vault, cerrar un vault, y orders viejos tras cerrar y volver a abrir un vault. Una prueba de principio a fin en devnet y Edgenet cubre crear un vault, enviar, el board y ejecutar desde la página.
+23 tests corren contra el programa real: monto, destino o fee cambiados, una cuenta de destino distinta de la firmada, repeticiones, orders caducados, orders para otro vault, programa o red, firmas de otra clave, un tipo desconocido, sacar más de lo que tiene el vault o su rent, el límite de 1 SOL, reemplazar la clave de un vault, SOL enviado antes de que existiera el vault, cerrar un vault, y orders viejos tras cerrar y volver a abrir un vault. Una prueba de principio a fin en devnet y Edgenet cubre crear un vault, enviar, el yard y ejecutar desde la página.
 
 Aún no cubierto: fuzzing y verificación formal de las reglas de los orders.
 

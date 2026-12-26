@@ -16,7 +16,7 @@
 
 ## 正在构建
 
-- **Open relay**：程序、SDK、relayer、board 和 open relay 页面已在 devnet 上测试通过。下一步：bunker 页面和游戏内的 UI，一个一直运行的 relayer，然后上 mainnet。[工作原理](../openrelay/)
+- **Open relay**：程序、SDK、relayer、yard 和 open relay 页面已在 devnet 上测试通过。下一步：bunker 页面和游戏内的 UI，一个一直运行的 relayer，然后上 mainnet。[工作原理](../openrelay/)
 - bunker 里的 **CHECK 终端**。[预览](../developers/check-terminal)
 - **devnet 上的 Core**：380,370 块，每块都在链上校验。
 

@@ -12,7 +12,7 @@ The documentation for [Brainblox](https://brainblox.world): the game, your post-
 | Play | world, controls, chat, Teach Q404, missions and XP, leaderboard, rewards |
 | Your key | the 24 words, the PIN, one key on every device |
 | Bunker | Assistant, swaps, outbox, rewards wallet |
-| Open relay | vaults, orders, relayers, the board, limits, SDK (devnet) |
+| Open relay | vaults, orders, relayers, the yard, limits, SDK (devnet) |
 | Developers | Lean checks, CHECK terminal (coming), Minecraft, Q404, on-chain proofs, uploads, repos |
 | About | roadmap, changelog, security, contribute |
 

@@ -25,7 +25,7 @@
 
 | Оставлять | Примеры |
 |---|---|
-| Технические термины | vault, relayer, open relay, swap, wallet, order, outbox, bunker, seed, PIN, XP, leaderboard |
+| Технические термины | vault, relayer, open relay, swap, wallet, order, outbox, yard, bunker, seed, PIN, XP, leaderboard |
 | Названия | Brainblox, Q404, Lite, Core, ML-DSA-44, Solana, Edgenet, devnet, mainnet |
 | Код | команды, имена файлов, имена функций, адреса программ, имена ошибок |
 | Текст игры | кнопки и сообщения, которые вы видите в игре, например **Run in this browser** |

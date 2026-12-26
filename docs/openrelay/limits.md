@@ -21,7 +21,7 @@ The limit does not stop anyone from sending more SOL to a vault, and a bug could
 
 ## What the tests cover
 
-23 tests run against the real program: a changed amount, destination or fee, a destination account other than the one signed, replays, expired orders, orders for another vault, program or network, signatures from another key, an unknown kind, taking more than the vault holds or its rent, the 1 SOL limit, replacing a vault's key, SOL sent before the vault existed, closing a vault, and old orders after a vault is closed and opened again. An end-to-end run on devnet and Edgenet covers making a vault, sending, the board and executing from the page.
+23 tests run against the real program: a changed amount, destination or fee, a destination account other than the one signed, replays, expired orders, orders for another vault, program or network, signatures from another key, an unknown kind, taking more than the vault holds or its rent, the 1 SOL limit, replacing a vault's key, SOL sent before the vault existed, closing a vault, and old orders after a vault is closed and opened again. An end-to-end run on devnet and Edgenet covers making a vault, sending, the yard and executing from the page.
 
 Not covered yet: fuzzing and formal checks of the order rules.
 

@@ -16,7 +16,7 @@
 
 ## Sedang dibina
 
-- **Open relay**: program, SDK, relayer, board dan halaman open relay ada di devnet dan sudah diuji. Seterusnya: UI di halaman bunker dan dalam permainan, relayer yang berjalan sepanjang masa, kemudian mainnet. [Cara ia berfungsi](../openrelay/)
+- **Open relay**: program, SDK, relayer, yard dan halaman open relay ada di devnet dan sudah diuji. Seterusnya: UI di halaman bunker dan dalam permainan, relayer yang berjalan sepanjang masa, kemudian mainnet. [Cara ia berfungsi](../openrelay/)
 - **Terminal CHECK** dalam bunker. [Pratonton](../developers/check-terminal)
 - **Core di devnet**: 380,370 kepingan, setiap satu disemak on-chain.
 
