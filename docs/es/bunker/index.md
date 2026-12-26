@@ -8,7 +8,7 @@
 |---|---|---|
 | En el juego | Un bunker de hormigón a unos 100 bloques del inicio; pulsa E en la puerta | Terminales Swap y Outbox |
 | Página del bunker | [brainblox.world/bunker](https://brainblox.world/bunker) | Pestañas: Assistant, Swap, Rewards wallet, Teach Q404 |
-| App del bunker | [bunker.brainblox.world](https://bunker.brainblox.world) | La misma página como app instalable que se abre sin internet tras una visita |
+| App del bunker | [brainblox.world/bunker](https://brainblox.world/bunker), instalada desde el navegador | La misma página como app instalable que se abre sin internet tras una visita |
 
 Los tres firman con la misma clave ML-DSA-44 y usan el mismo código de orders y firma.
 

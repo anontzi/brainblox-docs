@@ -8,7 +8,7 @@
 |---|---|---|
 | Dalam permainan | Bunker konkrit kira-kira 100 blok dari titik mula; tekan E di pintu | Terminal Swap dan Outbox |
 | Halaman bunker | [brainblox.world/bunker](https://brainblox.world/bunker) | Tab: Assistant, Swap, Rewards wallet, Teach Q404 |
-| App bunker | [bunker.brainblox.world](https://bunker.brainblox.world) | Halaman yang sama sebagai app boleh pasang yang dibuka tanpa internet selepas satu lawatan |
+| App bunker | [brainblox.world/bunker](https://brainblox.world/bunker), dipasang dari pelayar | Halaman yang sama sebagai app boleh pasang yang dibuka tanpa internet selepas satu lawatan |
 
 Ketiga-tiganya menandatangani dengan kunci ML-DSA-44 yang sama dan menjalankan kod order dan tandatangan yang sama.
 

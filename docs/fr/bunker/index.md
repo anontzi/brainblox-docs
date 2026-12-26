@@ -8,7 +8,7 @@
 |---|---|---|
 | Dans le jeu | Un bunker en béton à environ 100 blocs du départ ; appuyez sur E à la porte | Terminaux Swap et Outbox |
 | Page du bunker | [brainblox.world/bunker](https://brainblox.world/bunker) | Onglets : Assistant, Swap, Rewards wallet, Teach Q404 |
-| App du bunker | [bunker.brainblox.world](https://bunker.brainblox.world) | La même page en app installable qui s'ouvre internet coupé après une première visite |
+| App du bunker | [brainblox.world/bunker](https://brainblox.world/bunker), installée depuis le navigateur | La même page en app installable qui s'ouvre internet coupé après une première visite, avec la même clé que le jeu |
 
 Les trois signent avec la même clé ML-DSA-44 et utilisent le même code d'orders et de signature.
 

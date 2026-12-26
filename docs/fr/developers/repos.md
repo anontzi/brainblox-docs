@@ -4,7 +4,7 @@
 
 <div class="cards">
   <a class="card" href="https://github.com/anontzi/brainblox"><span class="tag">jeu</span><b>brainblox</b><span class="d">Le jeu, le site, Q404, la page du bunker, les scripts d'upload et le programme devnet.</span></a>
-  <a class="card" href="https://github.com/anontzi/brainblox-bunker"><span class="tag">app</span><b>brainblox-bunker</b><span class="d">Le bunker en app installable sur bunker.brainblox.world.</span></a>
+  <a class="card" href="https://github.com/anontzi/brainblox-bunker"><span class="tag">app</span><b>brainblox-bunker</b><span class="d">bunker.brainblox.world : déplace vers brainblox.world une clé que votre navigateur y gardait, puis ouvre le bunker.</span></a>
   <a class="card" href="https://github.com/anontzi/brainblox-openrelay"><span class="tag">devnet</span><b>brainblox-openrelay</b><span class="d">Programme de vault, SDK, relayer, yard et page open relay.</span></a>
   <a class="card" href="https://github.com/anontzi/brainblox-lean"><span class="tag">outil</span><b>brainblox-lean</b><span class="d">Vérifiez les preuves Lean et le code Rust de n'importe quel repo GitHub sur votre ordinateur.</span></a>
   <a class="card" href="https://github.com/anontzi/brainblox-minecraft"><span class="tag">fan</span><b>brainblox-minecraft</b><span class="d">La map Lite pour Minecraft Java et le mod de chat.</span></a>
