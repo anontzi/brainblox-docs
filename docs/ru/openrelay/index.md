@@ -1,8 +1,8 @@
 # Как работает open relay
 
-<p class="sub">Vault, который может двигать только ваш ключ ML-DSA, и order, которые может отправить кто угодно. Никакого сервера, которому нужно доверять. Попробуйте уже сейчас с тестовыми SOL: откройте <a href="https://brainblox.world/bunker?net=devnet">brainblox.world/bunker</a> и выберите Devnet в меню Network. Vault на mainnet скоро.</p>
+<p class="sub">Vault, который может двигать только ваш ключ ML-DSA, и order, которые может отправить кто угодно. Никакого сервера, которому нужно доверять. Уже работает в Solana mainnet: откройте <a href="https://brainblox.world/bunker">brainblox.world/bunker</a> и нажмите Vault (<a href="/ru/bunker/vault">пошаговое руководство</a>). Выберите Devnet в меню Network, чтобы попробовать с тестовыми SOL.</p>
 
-<span class="pill devnet">В devnet</span> <span class="pill soon">UI скоро</span>
+<span class="pill live">Работает в mainnet</span> <span class="pill devnet">Devnet для тестов</span>
 
 <Fig src="/img/openrelay-flow.webp" caption="Весь процесс: один раз создайте vault, подписывайте каждый order офлайн, отправляйте любым способом, а программа проверит всё." />
 
@@ -31,8 +31,8 @@
 | Программа в devnet | [`eyr2uY8wPpvnEhGXC8knQF67HUWJgN1jJwNhM1s7kdm`](https://explorer.solana.com/address/eyr2uY8wPpvnEhGXC8knQF67HUWJgN1jJwNhM1s7kdm?cluster=devnet), IDL и security.txt опубликованы |
 | SDK, relayer, yard, страница open relay | Готовы, проверены от начала до конца в devnet и Edgenet |
 | Тесты | 23, каждый обман отклонён |
-| UI на странице bunker и в игре | Скоро |
+| UI на странице bunker | Работает в mainnet и devnet ([руководство](/ru/bunker/vault)); в игре — следующим |
 | Mainnet | Запущено, проверенная программа [`3Uf6QVa2…`](https://solscan.io/account/3Uf6QVa2hbpDzVLyTTcvVvw7HiXgga1PGhz1owVCa743): каждый ордер сжигает 69 $BBLX и платит исполнителю 0,001 SOL плюс 0,1% |
-| Аудит | Без аудита: один order — не больше 1 SOL |
+| Аудит | Без аудита: один order — не больше 1 SOL или 100 USDC |
 
 Исходники: [github.com/anontzi/brainblox-openrelay](https://github.com/anontzi/brainblox-openrelay)

@@ -7,7 +7,7 @@
 | | Where | What |
 |---|---|---|
 | In the game | A concrete bunker about 100 blocks from the start; press E at the door | Swap and Outbox terminals |
-| Bunker page | [brainblox.world/bunker](https://brainblox.world/bunker) | Tabs: Assistant, Swap, Rewards wallet, Teach Q404 |
+| Bunker page | [brainblox.world/bunker](https://brainblox.world/bunker) | Tabs: Vault, Assistant, Swap, Rewards wallet, Teach Q404 |
 | Bunker app | [brainblox.world/bunker](https://brainblox.world/bunker), installed from the browser | The same page as an installable app that opens with the internet off after one visit, with the same key as the game |
 
 All three sign with the same ML-DSA-44 key and run the same order and signing code.
