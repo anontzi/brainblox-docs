@@ -1,0 +1,24 @@
+name: Something wrong on a page
+description: A mistake, an old fact, a broken link or a bad translation
+labels: [docs]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: Filled in when you use the button on the page
+      placeholder: docs/openrelay/limits.md
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Language
+      placeholder: English
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong or missing?
+      description: Quote the sentence if you can, and say what it should be
+    validations:
+      required: true

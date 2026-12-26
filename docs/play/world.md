@@ -7,7 +7,7 @@
 ## How bytes become blocks
 
 - The model file is cut into **chunks**, laid out in a grid with paths between them.
-- A byte's **colour** comes from its value: the first hex digit picks the hue, the second the lightness. Zero bytes are grey.
+- A byte's **color** comes from its value: the first hex digit picks the hue, the second the lightness. Zero bytes are gray.
 - A block's **height** grows for some byte values, so the world has texture.
 - A **sign** in front of every chunk says which on-chain pieces it holds.
 

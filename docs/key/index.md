@@ -4,7 +4,7 @@
 
 ## What it is
 
-ML-DSA-44 is a post-quantum signature scheme standardised by NIST (FIPS 204). Your key signs your XP, your Teach Q404 examples, your rewards-wallet binding and your swap orders. On Solana Edgenet the network itself checks these signatures.
+ML-DSA-44 is a post-quantum signature scheme standardized by NIST (FIPS 204). Your key signs your XP, your Teach Q404 examples, your rewards-wallet binding and your swap orders. On Solana Edgenet the network itself checks these signatures.
 
 ## Make a key
 

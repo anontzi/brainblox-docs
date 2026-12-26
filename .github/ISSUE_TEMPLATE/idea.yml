@@ -1,0 +1,10 @@
+name: Idea for the docs
+description: A page, a guide or an example that is missing
+labels: [idea]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What would help?
+    validations:
+      required: true

@@ -6,7 +6,7 @@
 
 ## The idea
 
-Brainblox cuts an AI model file (a GGUF) into pieces and puts every piece on Solana, each one signed with **ML-DSA-44**, a post-quantum signature standardised by NIST (FIPS 204). In the game, that model becomes a world where **one block is one byte**. The same model always builds the same world.
+Brainblox cuts an AI model file (a GGUF) into pieces and puts every piece on Solana, each one signed with **ML-DSA-44**, a post-quantum signature standardized by NIST (FIPS 204). In the game, that model becomes a world where **one block is one byte**. The same model always builds the same world.
 
 The chat runs on your own device: the game rebuilds the model from the chain, checks it, loads it, and then asks you to turn your internet off.
 

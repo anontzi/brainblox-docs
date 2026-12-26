@@ -1,20 +1,21 @@
 <script setup lang="ts">
 // Home hero: title on the left, a small field of byte blocks on the right that fills in piece by piece,
-// the way the game rebuilds a model from its on-chain pieces. Colours follow the game's byte palette:
+// the way the game rebuilds a model from its on-chain pieces. Colors follow the game's byte palette:
 // the first hex digit picks the hue, the second the lightness.
 import { onMounted, onBeforeUnmount, ref } from 'vue'
 import { withBase } from 'vitepress'
+import { useLang } from '../lang'
 
 const N = 12 * 9
 const bytes = ref<number[]>(Array.from({ length: N }, (_, i) => (i * 97 + 31) % 256))
 const shown = ref<boolean[]>(Array(N).fill(false))
 const color = (b: number) => b === 0 ? '#c9c6d6' : `hsl(${(b >> 4) * 22.5} 62% ${34 + (b & 15) * 2.6}%)`
-let t: ReturnType<typeof setInterval> | undefined
+let timer: ReturnType<typeof setInterval> | undefined
 onMounted(() => {
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
   if (reduce) { shown.value = shown.value.map(() => true); return }
   let k = 0
-  t = setInterval(() => {
+  timer = setInterval(() => {
     if (k < N) { const s = shown.value.slice(); s[(k * 37) % N] = true; shown.value = s; k++ }
     else {
       // once full, keep a few bytes changing, like new pieces arriving
@@ -22,21 +23,23 @@ onMounted(() => {
     }
   }, 45)
 })
-onBeforeUnmount(() => t && clearInterval(t))
+onBeforeUnmount(() => timer && clearInterval(timer))
+const { t, lang } = useLang()
+const L = (path: string) => withBase(lang.value.prefix + path)
 const openSearch = () => (document.querySelector('.DocSearch-Button') as HTMLElement | null)?.click()
 </script>
 
 <template>
   <section class="hh">
     <div class="txt">
-      <p class="hand">one block = one byte</p>
-      <h1>Brainblox <em>Docs</em></h1>
-      <p class="sub">Everything about Brainblox: the game where every block is one byte of a real AI on Solana, your post-quantum ML-DSA key, the bunker, the open relay vault and the tools for developers.</p>
-      <button class="ask" @click="openSearch"><span>🔎</span> Search the docs… <kbd>Ctrl K</kbd></button>
+      <p class="hand">{{ t.hero.hand }}</p>
+      <h1>Brainblox <em>{{ t.hero.title }}</em></h1>
+      <p class="sub">{{ t.hero.sub }}</p>
+      <button class="ask" @click="openSearch"><span>🔎</span> {{ t.hero.search }} <kbd>Ctrl K</kbd></button>
       <div class="btns">
-        <a class="b brand" :href="withBase('/start/')">Get started</a>
-        <a class="b alt" href="https://brainblox.world/play.html">Play now ↗</a>
-        <a class="b alt" :href="withBase('/openrelay/')">Open relay</a>
+        <a class="b brand" :href="L('start/')">{{ t.hero.start }}</a>
+        <a class="b alt" href="https://brainblox.world/play.html">{{ t.hero.play }} ↗</a>
+        <a class="b alt" :href="L('openrelay/')">{{ t.hero.relay }}</a>
       </div>
     </div>
     <div class="art" aria-hidden="true">
@@ -44,7 +47,7 @@ const openSearch = () => (document.querySelector('.DocSearch-Button') as HTMLEle
       <div class="field">
         <i v-for="(b, i) in bytes" :key="i" :class="{ on: shown[i] }" :style="{ background: color(b) }" />
       </div>
-      <p class="cap">a model, rebuilt piece by piece</p>
+      <p class="cap">{{ t.hero.cap }}</p>
     </div>
   </section>
 </template>

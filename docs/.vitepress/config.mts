@@ -1,91 +1,49 @@
-import { defineConfig } from 'vitepress'
+import { defineConfig, type DefaultTheme } from 'vitepress'
+import { LANGS, T, type Lang } from './i18n'
 
-// Sidebar badges: <span class="sb new">New</span> etc. are rendered by the theme's CSS.
-const badge = (text: string, kind: string) => `${text} <span class="sb ${kind}">${kind === 'devnet' ? 'Devnet' : kind === 'soon' ? 'Coming' : 'New'}</span>`
+// One sidebar with every section on every page, like GitBook; badges are styled by the theme.
+function sidebar(lang: Lang): DefaultTheme.SidebarItem[] {
+  const t = T[lang]
+  const p = LANGS.find(l => l.code === lang)!.prefix
+  const b = (text: string, kind: 'new' | 'devnet' | 'soon') => `${text} <span class="sb ${kind}">${t.badge[kind]}</span>`
+  const items = (base: string, labels: string[], paths: string[], badges: Record<number, 'new' | 'devnet' | 'soon'> = {}) =>
+    labels.map((text, i) => ({ text: badges[i] ? b(text, badges[i]) : text, link: p + base + paths[i] }))
+  return [
+    { text: t.groups[0], items: items('start/', t.start, ['', 'browser', 'terminal', 'brains']) },
+    { text: t.groups[1], items: items('play/', t.play, ['world', 'controls', 'chat', 'teach-q404', 'missions-xp', 'leaderboard', 'rewards'], { 3: 'new' }) },
+    { text: t.groups[2], items: items('key/', t.key, ['', 'pin', 'same-key']) },
+    { text: t.groups[3], items: items('bunker/', t.bunker, ['', 'assistant', 'swap', 'outbox', 'rewards-wallet']) },
+    { text: t.groups[4], items: items('openrelay/', t.openrelay, ['', 'vaults', 'orders', 'relayer', 'board', 'limits', 'sdk'], { 0: 'devnet' }) },
+    { text: t.groups[5], items: items('developers/', t.developers, ['lean', 'check-terminal', 'minecraft', 'q404', 'on-chain', 'upload', 'repos'], { 1: 'soon' }) },
+    { text: t.groups[6], items: items('about/', t.about, ['roadmap', 'changelog', 'security', 'contribute']) },
+  ].map(g => ({ ...g, collapsed: false }))
+}
 
-const guide = [
-  {
-    text: 'Start',
-    items: [
-      { text: 'What is Brainblox', link: '/start/' },
-      { text: 'Play in the browser', link: '/start/browser' },
-      { text: 'Play from the terminal', link: '/start/terminal' },
-      { text: 'The three brains', link: '/start/brains' },
+function theme(lang: Lang): DefaultTheme.Config {
+  const t = T[lang]
+  const p = LANGS.find(l => l.code === lang)!.prefix
+  return {
+    nav: [
+      { text: t.nav[0], link: p + 'start/', activeMatch: `^${p}(start|play|key|bunker)/` },
+      { text: t.nav[1], link: p + 'openrelay/', activeMatch: `^${p}openrelay/` },
+      { text: t.nav[2], link: p + 'developers/lean', activeMatch: `^${p}(developers|about)/` },
+      { text: t.nav[3], link: 'https://brainblox.world/play.html' },
     ],
-  },
-  {
-    text: 'Play',
-    items: [
-      { text: 'The world', link: '/play/world' },
-      { text: 'Controls', link: '/play/controls' },
-      { text: 'Chat with the AI', link: '/play/chat' },
-      { text: badge('Teach Q404', 'new'), link: '/play/teach-q404' },
-      { text: 'Missions and XP', link: '/play/missions-xp' },
-      { text: 'Leaderboard', link: '/play/leaderboard' },
-      { text: 'Rewards', link: '/play/rewards' },
-    ],
-  },
-  {
-    text: 'Your key',
-    items: [
-      { text: 'ML-DSA-44 key and 24 words', link: '/key/' },
-      { text: 'PIN', link: '/key/pin' },
-      { text: 'Same key everywhere', link: '/key/same-key' },
-    ],
-  },
-  {
-    text: 'Bunker',
-    items: [
-      { text: 'Bunker page and app', link: '/bunker/' },
-      { text: 'Assistant', link: '/bunker/assistant' },
-      { text: 'Swap', link: '/bunker/swap' },
-      { text: 'Outbox', link: '/bunker/outbox' },
-      { text: 'Rewards wallet', link: '/bunker/rewards-wallet' },
-    ],
-  },
-]
-
-const openrelay = [
-  {
-    text: 'Open relay',
-    items: [
-      { text: badge('How it works', 'devnet'), link: '/openrelay/' },
-      { text: 'Vaults', link: '/openrelay/vaults' },
-      { text: 'Orders', link: '/openrelay/orders' },
-      { text: 'Official relayer', link: '/openrelay/relayer' },
-      { text: 'Open relay board and page', link: '/openrelay/board' },
-      { text: 'Limits and safety', link: '/openrelay/limits' },
-      { text: 'SDK', link: '/openrelay/sdk' },
-    ],
-  },
-]
-
-const developers = [
-  {
-    text: 'Developers',
-    items: [
-      { text: 'Lean checks', link: '/developers/lean' },
-      { text: badge('CHECK terminal', 'soon'), link: '/developers/check-terminal' },
-      { text: 'Brainblox in Minecraft', link: '/developers/minecraft' },
-      { text: 'Q404 on npm and Hugging Face', link: '/developers/q404' },
-      { text: 'On-chain proofs', link: '/developers/on-chain' },
-      { text: 'Upload a model', link: '/developers/upload' },
-      { text: 'All repos', link: '/developers/repos' },
-    ],
-  },
-  {
-    text: 'About',
-    items: [
-      { text: 'Roadmap', link: '/about/roadmap' },
-      { text: 'Changelog', link: '/about/changelog' },
-      { text: 'Security', link: '/about/security' },
-    ],
-  },
-]
+    sidebar: sidebar(lang),
+    outline: { level: [2, 3], label: t.outline },
+    lastUpdated: { text: t.updated, formatOptions: { dateStyle: 'medium' } },
+    docFooter: { prev: t.prev, next: t.next },
+    sidebarMenuLabel: t.menu,
+    returnToTopLabel: t.top,
+    footer: {
+      message: t.footer,
+      copyright: 'Apache-2.0 · <a href="https://brainblox.world">brainblox.world</a> · <a href="https://github.com/anontzi">GitHub</a> · <a href="https://x.com/brainbloxsol">X</a>',
+    },
+  }
+}
 
 export default defineConfig({
   title: 'Brainblox Docs',
-  description: 'Brainblox documentation: play, your ML-DSA key, the bunker, the open relay vault and developer tools.',
   base: '/brainblox-docs/',
   cleanUrls: true,
   lastUpdated: true,
@@ -95,29 +53,24 @@ export default defineConfig({
     ['link', { rel: 'icon', href: '/brainblox-docs/img/favicon.svg', type: 'image/svg+xml' }],
     ['meta', { property: 'og:image', content: 'https://anontzi.github.io/brainblox-docs/img/whats-next.webp' }],
   ],
+  locales: Object.fromEntries(LANGS.map(l => [
+    l.code === 'en' ? 'root' : l.code,
+    { label: l.label, lang: l.html, link: l.prefix, description: T[l.code].description, themeConfig: theme(l.code) },
+  ])),
   themeConfig: {
     logo: '/img/favicon.svg',
     siteTitle: 'Brainblox',
-    nav: [
-      { text: 'Guide', link: '/start/', activeMatch: '^/(start|play|key|bunker)/' },
-      { text: 'Open relay', link: '/openrelay/', activeMatch: '^/openrelay/' },
-      { text: 'Developers', link: '/developers/lean', activeMatch: '^/(developers|about)/' },
-      { text: 'Play', link: 'https://brainblox.world/play.html' },
-    ],
-    // One sidebar with every section on every page, like GitBook; sections fold.
-    sidebar: [...guide, ...openrelay, ...developers].map(g => ({ ...g, collapsed: false })),
     socialLinks: [
       { icon: 'github', link: 'https://github.com/anontzi/brainblox' },
       { icon: 'x', link: 'https://x.com/brainbloxsol' },
     ],
-    search: { provider: 'local' },
-    outline: { level: [2, 3], label: 'On this page' },
-    editLink: { pattern: 'https://github.com/anontzi/brainblox-docs/edit/main/docs/:path', text: 'Suggest an edit on GitHub' },
-    lastUpdated: { text: 'Last updated', formatOptions: { dateStyle: 'medium' } },
-    docFooter: { prev: 'Previous', next: 'Next' },
-    footer: {
-      message: 'On Solana mainnet, devnet and Edgenet. Devnet and Edgenet are test networks that can be reset.',
-      copyright: 'Apache-2.0 · <a href="https://brainblox.world">brainblox.world</a> · <a href="https://github.com/anontzi">GitHub</a> · <a href="https://x.com/brainbloxsol">X</a>',
+    search: {
+      provider: 'local',
+      options: {
+        locales: Object.fromEntries(LANGS.filter(l => l.code !== 'en').map(l => [l.code, {
+          translations: { button: { buttonText: T[l.code].search, buttonAriaLabel: T[l.code].search }, modal: { noResultsText: T[l.code].noResults } },
+        }])),
+      },
     },
   },
 })

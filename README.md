@@ -14,7 +14,11 @@ The documentation for [Brainblox](https://brainblox.world): the game, your post-
 | Bunker | Assistant, swaps, outbox, rewards wallet |
 | Open relay | vaults, orders, relayers, the board, limits, SDK (devnet) |
 | Developers | Lean checks, CHECK terminal (coming), Minecraft, Q404, on-chain proofs, uploads, repos |
-| About | roadmap, changelog, security |
+| About | roadmap, changelog, security, contribute |
+
+## Languages
+
+English, Français, Русский, 中文, Español and Bahasa Melayu. Pick one with the flag button at the top right; it opens the same page in that language. English pages are in `docs/`, the others in `docs/fr/`, `docs/ru/`, `docs/zh/`, `docs/es/` and `docs/ms/`. Menu and sidebar labels are in `docs/.vitepress/i18n.ts`.
 
 ## Run it locally
 
@@ -28,7 +32,7 @@ Built with [VitePress](https://vitepress.dev). Pages are Markdown files in `docs
 
 ## Contributing
 
-Every page has "Suggest an edit on GitHub". Fixes and clearer wording are welcome.
+Every page ends with **Edit this page** (opens a pull request in GitHub's editor, no git needed) and **Report an issue** (a form with the page and language filled in). See [CONTRIBUTING.md](CONTRIBUTING.md) for the rules and what stays in English in every language.
 
 ## License
 

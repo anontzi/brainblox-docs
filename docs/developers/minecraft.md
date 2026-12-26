@@ -42,6 +42,6 @@ Then: launcher → **Brainblox** profile → Play → Singleplayer → **Brainbl
 
 ## The world
 
-The 105,454,432 bytes of SmolLM2-135M, cut into chunks of 320 × 288 bytes with stone paths between them, about 11,090 × 10,002 blocks. Colour and height come from each byte, as in the game. Creative, peaceful, always day.
+The 105,454,432 bytes of SmolLM2-135M, cut into chunks of 320 × 288 bytes with stone paths between them, about 11,090 × 10,002 blocks. Color and height come from each byte, as in the game. Creative, peaceful, always day.
 
 Step-by-step player guide and source: [github.com/anontzi/brainblox-minecraft](https://github.com/anontzi/brainblox-minecraft)

@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: A bug in the game
+    url: https://github.com/anontzi/brainblox/issues
+    about: Problems with the game or brainblox.world go to the game repo

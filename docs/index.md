@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Brainblox Docs
+sidebar: false
 ---
 
 <div class="home">

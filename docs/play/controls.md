@@ -25,4 +25,4 @@ A joystick to move, drag to look, and **JUMP**, **RUN**, **CHAT**, **VIEW** and 
 
 ## The map card
 
-Bottom right (top centre on a phone). It always points at one target: the current task's place, or the bunker when the task has no place. The route is worked out in the browser, offline, and glowing tiles on the ground show the next part of it.
+Bottom right (top center on a phone). It always points at one target: the current task's place, or the bunker when the task has no place. The route is worked out in the browser, offline, and glowing tiles on the ground show the next part of it.
