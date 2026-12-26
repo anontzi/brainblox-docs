@@ -1,10 +1,8 @@
 # Changelog
 
-## 2026-12-26 (mainnet Vault guide)
+## 2026-12-26 (SDK on npm)
 
 - SDK page: install from npm (`npm install brainblox-openrelay`) and import `brainblox-openrelay/order`, `/route` and `/yard`; build your own app, issues and pull requests welcome. In all six languages.
-- New page, Bunker → Vault on mainnet: the 95-second narrated guide video and every step with screenshots (make, activate, $BBLX for the burns, swap, send, close), all the fees per order kind, why a vault holds a rent deposit (about 0.053 SOL, given back on close) and the limits. In all six languages.
-- Open relay is marked live on mainnet in every language, with a link to the guide; devnet stays for testing. One order takes at most 1 SOL or 100 USDC.
 
 ## 2026-12-26 (swaps)
 

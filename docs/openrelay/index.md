@@ -1,8 +1,8 @@
 # How open relay works
 
-<p class="sub">A vault only your ML-DSA key can move, and orders anyone can send. No server you have to trust. Live on Solana mainnet: open <a href="https://brainblox.world/bunker">brainblox.world/bunker</a> and press Vault (<a href="/bunker/vault">step-by-step guide</a>). Pick Devnet in the Network menu to try it with test SOL.</p>
+<p class="sub">A vault only your ML-DSA key can move, and orders anyone can send. No server you have to trust. Try it now with test SOL: open <a href="https://brainblox.world/bunker?net=devnet">brainblox.world/bunker</a> and pick Devnet in the Network menu. The mainnet vault is coming soon.</p>
 
-<span class="pill live">Live on mainnet</span> <span class="pill devnet">Devnet for testing</span>
+<span class="pill devnet">On devnet</span> <span class="pill soon">UI coming</span>
 
 <Fig src="/img/openrelay-flow.webp" caption="The whole flow: make a vault once, sign every order offline, send it any way, and the program checks everything." />
 
@@ -31,8 +31,8 @@ Solana's native ML-DSA signatures (SIMD-0759) are live on Edgenet and expected o
 | Program on devnet | [`eyr2uY8wPpvnEhGXC8knQF67HUWJgN1jJwNhM1s7kdm`](https://explorer.solana.com/address/eyr2uY8wPpvnEhGXC8knQF67HUWJgN1jJwNhM1s7kdm?cluster=devnet), IDL and security.txt published |
 | SDK, relayer, yard, open relay page | Done, tested end to end on devnet and Edgenet |
 | Tests | 23, every cheat refused |
-| UI in the bunker page | Live on mainnet and devnet ([guide](/bunker/vault)); in the game next |
+| UI in the bunker page and in-game | Coming |
 | Mainnet | Live, verified program [`3Uf6QVa2…`](https://solscan.io/account/3Uf6QVa2hbpDzVLyTTcvVvw7HiXgga1PGhz1owVCa743): every order burns 69 $BBLX and pays its executor 0.001 SOL plus 0.1% |
-| Audit | Not audited: one order takes at most 1 SOL or 100 USDC |
+| Audit | Not audited: one order takes at most 1 SOL |
 
 Source: [github.com/anontzi/brainblox-openrelay](https://github.com/anontzi/brainblox-openrelay)

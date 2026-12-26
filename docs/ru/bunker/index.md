@@ -7,7 +7,7 @@
 | | Где | Что |
 |---|---|---|
 | В игре | Бетонный bunker примерно в 100 блоках от старта; нажмите E у двери | Терминалы Swap и Outbox |
-| Страница bunker | [brainblox.world/bunker](https://brainblox.world/bunker) | Вкладки: Vault, Assistant, Swap, Rewards wallet, Teach Q404 |
+| Страница bunker | [brainblox.world/bunker](https://brainblox.world/bunker) | Вкладки: Assistant, Swap, Rewards wallet, Teach Q404 |
 | Приложение bunker | [brainblox.world/bunker](https://brainblox.world/bunker), установка из браузера | Та же страница как устанавливаемое приложение, которое открывается без интернета после первого визита |
 
 Все три подписывают одним ключом ML-DSA-44 и используют один и тот же код order и подписи.

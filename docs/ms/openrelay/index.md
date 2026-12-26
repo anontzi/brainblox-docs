@@ -1,8 +1,8 @@
 # Cara open relay berfungsi
 
-<p class="sub">Vault yang hanya boleh digerakkan oleh kunci ML-DSA anda, dan order yang boleh dihantar oleh sesiapa sahaja. Tiada pelayan yang perlu anda percayai. Sudah aktif di Solana mainnet: buka <a href="https://brainblox.world/bunker">brainblox.world/bunker</a> dan tekan Vault (<a href="/ms/bunker/vault">panduan langkah demi langkah</a>). Pilih Devnet dalam menu Network untuk mencubanya dengan SOL ujian.</p>
+<p class="sub">Vault yang hanya boleh digerakkan oleh kunci ML-DSA anda, dan order yang boleh dihantar oleh sesiapa sahaja. Tiada pelayan yang perlu anda percayai. Cuba sekarang dengan SOL ujian: buka <a href="https://brainblox.world/bunker?net=devnet">brainblox.world/bunker</a> dan pilih Devnet dalam menu Network. Vault mainnet akan datang tidak lama lagi.</p>
 
-<span class="pill live">Aktif di mainnet</span> <span class="pill devnet">Devnet untuk ujian</span>
+<span class="pill devnet">Di devnet</span> <span class="pill soon">UI akan datang</span>
 
 <Fig src="/img/openrelay-flow.webp" caption="Seluruh aliran: buat vault sekali, tandatangan setiap order di luar talian, hantar dengan apa-apa cara, dan program menyemak semuanya." />
 
@@ -31,8 +31,8 @@ Tandatangan ML-DSA asli Solana (SIMD-0759) sudah aktif di Edgenet dan dijangka d
 | Program di devnet | [`eyr2uY8wPpvnEhGXC8knQF67HUWJgN1jJwNhM1s7kdm`](https://explorer.solana.com/address/eyr2uY8wPpvnEhGXC8knQF67HUWJgN1jJwNhM1s7kdm?cluster=devnet), IDL dan security.txt diterbitkan |
 | SDK, relayer, yard, halaman open relay | Siap, diuji hujung ke hujung di devnet dan Edgenet |
 | Ujian | 23, setiap penipuan ditolak |
-| UI di halaman bunker | Aktif di mainnet dan devnet ([panduan](/ms/bunker/vault)); dalam permainan seterusnya |
+| UI di halaman bunker dan dalam permainan | Akan datang |
 | Mainnet | Sudah live, program disahkan [`3Uf6QVa2…`](https://solscan.io/account/3Uf6QVa2hbpDzVLyTTcvVvw7HiXgga1PGhz1owVCa743): setiap order membakar 69 $BBLX dan membayar pelaksananya 0.001 SOL tambah 0.1% |
-| Audit | Belum diaudit: satu order mengambil paling banyak 1 SOL atau 100 USDC |
+| Audit | Belum diaudit: satu order mengambil paling banyak 1 SOL |
 
 Sumber: [github.com/anontzi/brainblox-openrelay](https://github.com/anontzi/brainblox-openrelay)

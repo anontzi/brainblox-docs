@@ -7,7 +7,7 @@
 | | 位置 | 内容 |
 |---|---|---|
 | 游戏中 | 离起点约 100 个方块的混凝土 bunker；在门口按 E | Swap 和 Outbox 终端 |
-| Bunker 页面 | [brainblox.world/bunker](https://brainblox.world/bunker) | 标签页：Vault、Assistant、Swap、Rewards wallet、Teach Q404 |
+| Bunker 页面 | [brainblox.world/bunker](https://brainblox.world/bunker) | 标签页：Assistant、Swap、Rewards wallet、Teach Q404 |
 | Bunker 应用 | [brainblox.world/bunker](https://brainblox.world/bunker)，从浏览器安装 | 同一页面的可安装应用，访问一次后断网也能打开 |
 
 三者都用同一把 ML-DSA-44 密钥签名，运行同样的 order 和签名代码。
