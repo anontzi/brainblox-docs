@@ -104,7 +104,7 @@ Solana хранит аккаунт, только пока на нём лежит
 | В vault | только SOL, USDC и $BBLX; другие tokens идут сразу на адрес |
 
 ::: warning Без аудита
-Программа — verified build в Solana mainnet ([`3Uf6QVa2…`](https://solscan.io/account/3Uf6QVa2hbpDzVLyTTcvVvw7HiXgga1PGhz1owVCa743)), но аудита ещё не было. Держите суммы небольшими.
+Программа — verified build в Solana mainnet ([`3Uf6QVa2…`](https://solscan.io/account/3Uf6QVa2hbpDzVLyTTcvVvw7HiXgga1PGhz1owVCa743)), но аудита ещё не было. Держите суммы небольшими. Кроме того, она окончательная: её upgrade authority [отозван](https://solscan.io/tx/5KesMnJJwJv5CbUb6wSENCy1ZKR4gCn3E9Qc5Z4trvU7qGyTJ65qtqCuFRkkXU9pe8CV4VoqPPnaM18dSRd4af6u), так что изменить её не может никто, включая команду.
 :::
 
 ::: danger Сохраните 24 слова

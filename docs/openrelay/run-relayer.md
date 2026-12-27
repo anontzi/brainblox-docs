@@ -75,5 +75,5 @@ It shows the program, your relayer's address and its minimum fee. Every order it
 You do not need to open the HTTP port to earn: the yard watcher finds the orders by itself. Open it only if you want apps to send orders to your relayer directly (see [Official relayer](./relayer) for the API).
 
 ::: tip Not audited
-BloxVault is a verified build on mainnet but not audited yet. Keep only a little SOL in the relayer's wallet.
+BloxVault is a verified build on mainnet, final (nobody can upgrade it) but not audited yet. Keep only a little SOL in the relayer's wallet.
 :::

@@ -104,7 +104,7 @@ Solana only keeps an account while it holds a minimum balance for its size, call
 | Into the vault | SOL, USDC and $BBLX only; other tokens go straight to an address |
 
 ::: warning Not audited
-The program is a verified build on Solana mainnet ([`3Uf6QVa2…`](https://solscan.io/account/3Uf6QVa2hbpDzVLyTTcvVvw7HiXgga1PGhz1owVCa743)) but not audited yet. Keep amounts small.
+The program is a verified build on Solana mainnet ([`3Uf6QVa2…`](https://solscan.io/account/3Uf6QVa2hbpDzVLyTTcvVvw7HiXgga1PGhz1owVCa743)) but not audited yet. Keep amounts small. It is also final: its upgrade authority was [revoked](https://solscan.io/tx/5KesMnJJwJv5CbUb6wSENCy1ZKR4gCn3E9Qc5Z4trvU7qGyTJ65qtqCuFRkkXU9pe8CV4VoqPPnaM18dSRd4af6u), so nobody, the team included, can change it.
 :::
 
 ::: danger Keep your 24 words

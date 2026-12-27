@@ -75,5 +75,5 @@ Ia menunjukkan program, alamat relayer anda dan fee minimumnya. Setiap order yan
 Anda tidak perlu membuka port HTTP untuk memperoleh fee: pemerhati yard mencari order dengan sendiri. Bukanya hanya jika anda mahu aplikasi menghantar order terus ke relayer anda (lihat [Relayer rasmi](./relayer) untuk API).
 
 ::: tip Belum diaudit
-BloxVault ialah build yang disahkan di mainnet tetapi belum diaudit. Simpan sedikit SOL sahaja dalam wallet relayer.
+BloxVault ialah build yang disahkan di mainnet, muktamad (tiada sesiapa boleh menaik tarafnya), tetapi belum diaudit. Simpan sedikit SOL sahaja dalam wallet relayer.
 :::

@@ -75,5 +75,5 @@ curl http://localhost:8787/mainnet/health
 赚 fee 不需要开放 HTTP 端口：yard 监视会自己找到 order。只有想让应用直接把 order 发给你的 relayer 时才需要开放（API 见 [官方 relayer](./relayer)）。
 
 ::: tip 尚未审计
-BloxVault 在 mainnet 上是经过验证的构建，但尚未审计。relayer 的 wallet 里只放少量 SOL。
+BloxVault 在 mainnet 上是经过验证的构建，已最终定版（任何人都无法升级），但尚未审计。relayer 的 wallet 里只放少量 SOL。
 :::

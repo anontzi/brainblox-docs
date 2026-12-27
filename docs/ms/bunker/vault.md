@@ -104,7 +104,7 @@ Solana hanya menyimpan sesuatu akaun selagi ia memegang baki minimum mengikut sa
 | Ke dalam vault | hanya SOL, USDC dan $BBLX; token lain terus ke sesuatu alamat |
 
 ::: warning Belum diaudit
-Program ini ialah verified build di Solana mainnet ([`3Uf6QVa2…`](https://solscan.io/account/3Uf6QVa2hbpDzVLyTTcvVvw7HiXgga1PGhz1owVCa743)) tetapi belum diaudit. Gunakan jumlah yang kecil.
+Program ini ialah verified build di Solana mainnet ([`3Uf6QVa2…`](https://solscan.io/account/3Uf6QVa2hbpDzVLyTTcvVvw7HiXgga1PGhz1owVCa743)) tetapi belum diaudit. Gunakan jumlah yang kecil. Ia juga muktamad: upgrade authority-nya telah [dibatalkan](https://solscan.io/tx/5KesMnJJwJv5CbUb6wSENCy1ZKR4gCn3E9Qc5Z4trvU7qGyTJ65qtqCuFRkkXU9pe8CV4VoqPPnaM18dSRd4af6u), jadi tiada sesiapa, termasuk pasukan kami, boleh mengubahnya.
 :::
 
 ::: danger Simpan 24 perkataan anda

@@ -104,7 +104,7 @@ Solana 只会保留余额不低于其大小对应最低额度的账户，这个�
 | 进入 vault | 只有 SOL、USDC 和 $BBLX；其他 token 直接发到地址 |
 
 ::: warning 尚未审计
-该程序是 Solana mainnet 上的 verified build（[`3Uf6QVa2…`](https://solscan.io/account/3Uf6QVa2hbpDzVLyTTcvVvw7HiXgga1PGhz1owVCa743)），但尚未审计。请只放小额资金。
+该程序是 Solana mainnet 上的 verified build（[`3Uf6QVa2…`](https://solscan.io/account/3Uf6QVa2hbpDzVLyTTcvVvw7HiXgga1PGhz1owVCa743)），但尚未审计。请只放小额资金。它也已最终定版：其 upgrade authority 已被[撤销](https://solscan.io/tx/5KesMnJJwJv5CbUb6wSENCy1ZKR4gCn3E9Qc5Z4trvU7qGyTJ65qtqCuFRkkXU9pe8CV4VoqPPnaM18dSRd4af6u)，任何人（包括团队）都无法再修改它。
 :::
 
 ::: danger 保管好你的 24 个单词

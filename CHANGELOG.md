@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-27
+
+- Vault and Run your own relayer pages: Vault v1 on mainnet is final, its upgrade authority [revoked](https://solscan.io/tx/5KesMnJJwJv5CbUb6wSENCy1ZKR4gCn3E9Qc5Z4trvU7qGyTJ65qtqCuFRkkXU9pe8CV4VoqPPnaM18dSRd4af6u), so nobody, the team included, can change it. In all six languages.
+
 ## 2026-12-26 (mainnet open)
 
 - Open relay yard page: Jupiter Wallet connects too, next to Backpack, in all six languages.

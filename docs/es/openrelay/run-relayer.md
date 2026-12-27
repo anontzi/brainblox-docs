@@ -75,5 +75,5 @@ Muestra el programa, la dirección de tu relayer y su fee mínimo. Cada order qu
 No hace falta abrir el puerto HTTP para ganar: la vigilancia del yard encuentra los orders sola. Ábrelo solo si quieres que las apps envíen orders directamente a tu relayer (consulta [Relayer oficial](./relayer) para la API).
 
 ::: tip Sin auditar
-BloxVault es un build verificado en mainnet pero aún sin auditar. Guarda solo un poco de SOL en el wallet del relayer.
+BloxVault es un build verificado en mainnet, definitivo (nadie puede actualizarlo), pero aún sin auditar. Guarda solo un poco de SOL en el wallet del relayer.
 :::
