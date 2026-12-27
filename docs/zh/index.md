@@ -62,7 +62,7 @@ sidebar: false
 <h2>继续探索</h2>
 
 <div class="cards">
-  <a class="card img" href="./about/roadmap"><img src="/img/whats-next.webp" alt="Brainblox 的下一步"><div class="in"><b>Roadmap</b><span class="d">已上线、进行中和计划中的内容。</span></div></a>
+  <a class="card img" href="./about/roadmap"><img src="/img/roadmap-cards.webp" alt="Brainblox 的下一步"><div class="in"><b>Roadmap</b><span class="d">已上线、进行中和计划中的内容。</span></div></a>
   <a class="card img" href="./openrelay/"><img src="/img/openrelay-flow.webp" alt="Open relay 流程"><div class="in"><b>Open relay</b><span class="d">一张图看懂整个流程。</span></div></a>
   <a class="card img" href="./developers/repos"><img src="/img/landing.webp" alt="brainblox.world"><div class="in"><b>所有仓库</b><span class="d">游戏、bunker、open relay、Lean、Minecraft。</span></div></a>
 </div>

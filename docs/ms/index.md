@@ -62,7 +62,7 @@ sidebar: false
 <h2>Teruskan</h2>
 
 <div class="cards">
-  <a class="card img" href="./about/roadmap"><img src="/img/whats-next.webp" alt="Apa seterusnya untuk Brainblox"><div class="in"><b>Roadmap</b><span class="d">Apa yang aktif, sedang dibina dan dirancang.</span></div></a>
+  <a class="card img" href="./about/roadmap"><img src="/img/roadmap-cards.webp" alt="Apa seterusnya untuk Brainblox"><div class="in"><b>Roadmap</b><span class="d">Apa yang aktif, sedang dibina dan dirancang.</span></div></a>
   <a class="card img" href="./openrelay/"><img src="/img/openrelay-flow.webp" alt="Aliran open relay"><div class="in"><b>Open relay</b><span class="d">Seluruh aliran dalam satu gambar.</span></div></a>
   <a class="card img" href="./developers/repos"><img src="/img/landing.webp" alt="brainblox.world"><div class="in"><b>Semua repo</b><span class="d">Permainan, bunker, open relay, Lean, Minecraft.</span></div></a>
 </div>

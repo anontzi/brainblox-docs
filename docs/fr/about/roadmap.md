@@ -2,27 +2,30 @@
 
 <p class="sub">Ce qui est en ligne, ce qui est en construction et ce qui vient ensuite. La roadmap complète avec chaque élément est sur <a href="https://brainblox.world/roadmap">brainblox.world/roadmap</a>.</p>
 
-<Fig src="/img/whats-next.webp" caption="La suite : le programme Brainblox avec l'open relay, puis le terminal CHECK." />
-
 ## En ligne
 
 - Jouer dans le navigateur et depuis le terminal, avec les trois cerveaux on-chain
 - Connexion post-quantique avec une clé ML-DSA-44 et un PIN, missions signées, XP et leaderboard
 - Le bunker : swap dans le jeu, sur brainblox.world/bunker et en app, avec l'Assistant
 - Brainblox Q404-0.1 sur mainnet, npm et Hugging Face
+- **BloxVault sur Solana mainnet** : garder du SOL, de l'USDC et du $BBLX, envoyer, swapper via Jupiter et fermer depuis brainblox.world/bunker, avec un [open relay](../openrelay/) que chacun peut faire tourner
 - Teach Q404, le wallet de récompenses et les snapshots
 - Brainblox Lite sur Minecraft Java
 - [Lean checks](../developers/lean) en outil autonome
+- **Core sur devnet** : les 380 370 morceaux sont en ligne, chacun accepté seulement après que notre programme a vérifié sa signature on-chain.
 
 ## En construction
 
-- **Open relay** : le programme, le SDK, le relayer, le yard et la page open relay sont sur devnet et testés. Ensuite : l'UI sur la page du bunker et dans le jeu, un relayer qui tourne en permanence, puis mainnet. [Fonctionnement](../openrelay/)
+- **Open relay dans le jeu** : un terminal Vault dans le bunker du jeu, pour le même vault déjà en ligne sur la page du bunker. [Fonctionnement](../openrelay/)
+- **BloxVault v2** : chaque ordre demande deux signatures, celle de votre wallet Solana et celle de votre clé ML-DSA-44. Ensuite : devnet, petits vaults sur mainnet, puis un bounty public. Le vault actuel reste en ligne et inchangé. Après le bounty : USDC et swaps, et nous explorons Helius (Rings) pour des dépôts et retraits privés. [GitHub](https://github.com/anontzi/bloxvault-bounty)
+- **Card hunt**, un événement limité : trouvez de vraies cartes à collectionner gradées, dont des cartes Pokémon, détenues sous forme de NFT sur Solana et cachées dans le jeu, et réclamez-en une avec une signature ML-DSA-44 hors ligne. Participation gratuite. Les règles complètes seront publiées avant le début. Sans affiliation avec Pokémon ni approbation de sa part.
+- **Dépôts et retraits privés** avec Privacy Cash : chaque vault a un nouveau wallet, et l'argent entre et sort par le pool, jamais directement depuis ou vers votre wallet principal. La conception et un premier module sont prêts ; ensuite un test avec de vrais SOL. Non audité.
 - **Terminal CHECK** dans le bunker. [Aperçu](../developers/check-terminal)
-- **Core sur devnet** : 380 370 morceaux, chacun vérifié on-chain.
 
 ## Prévu
 
 - Paiement des récompenses, une fois les règles finales annoncées
-- Tokens et swaps depuis le vault
+- Ajouter de la liquidité (LP) depuis le chat, avec une version plus récente du vault
+- Autres chaînes (encore à l'étude) : les coins d'autres chaînes entrent dans votre vault et en sortent par des swaps. Plus tard, nous voulons étudier comment agir sur d'autres chaînes avec des ordres signés sur Solana. Les ordres sont toujours vérifiés sur Solana avec votre clé ML-DSA-44, mais tout ce qui est détenu sur une autre chaîne dépend aussi du lien entre les chaînes
 
 Les éléments prévus sont des plans, pas des promesses. Chaque changement apparaît dans le [changelog](./changelog).

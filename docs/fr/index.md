@@ -62,7 +62,7 @@ sidebar: false
 <h2>Pour aller plus loin</h2>
 
 <div class="cards">
-  <a class="card img" href="./about/roadmap"><img src="/img/whats-next.webp" alt="La suite pour Brainblox"><div class="in"><b>Roadmap</b><span class="d">Ce qui est en ligne, en cours et prévu.</span></div></a>
+  <a class="card img" href="./about/roadmap"><img src="/img/roadmap-cards.webp" alt="La suite pour Brainblox"><div class="in"><b>Roadmap</b><span class="d">Ce qui est en ligne, en cours et prévu.</span></div></a>
   <a class="card img" href="./openrelay/"><img src="/img/openrelay-flow.webp" alt="Le flux open relay"><div class="in"><b>Open relay</b><span class="d">Tout le flux en une image.</span></div></a>
   <a class="card img" href="./developers/repos"><img src="/img/landing.webp" alt="brainblox.world"><div class="in"><b>Tous les repos</b><span class="d">Jeu, bunker, open relay, Lean, Minecraft.</span></div></a>
 </div>

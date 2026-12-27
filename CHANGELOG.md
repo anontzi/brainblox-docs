@@ -2,6 +2,10 @@
 
 ## 2026-12-27
 
+- Roadmap page: a Planned line for other chains (coins come in and out through swaps; moving things on other chains with orders signed on Solana is still being researched), in all six languages.
+- Roadmap page: private vault deposits and withdrawals with Privacy Cash moved from Planned to Being built, in all six languages.
+- Roadmap page: Core on devnet moved to Live, since all 380,370 pieces are up and verified. The BloxVault v2 line now says USDC and swaps come after the bounty, and that Privacy Cash and Helius (Rings) are being explored, in all six languages.
+- Roadmap page brought up to date: BloxVault and the open relay are live on Solana mainnet (it still said devnet), BloxVault v2 with two signatures and the Card hunt event are in progress, and Add LP and private vault deposits and withdrawals are planned. The old "What's next" picture is gone. In all six languages.
 - Vault page, Swap: when Jupiter has no route from USDC to the token picked (USDC to $BBLX), the bunker says to swap USDC → SOL first, then SOL → that token, in all six languages.
 - Vault and Vaults pages: a new token account for the destination adds about 0.00075 SOL to the fee (its rent at today's rate), not 0.002 SOL, in all six languages.
 - Vault and Run your own relayer pages: Vault v1 on mainnet is final, its upgrade authority [revoked](https://solscan.io/tx/5KesMnJJwJv5CbUb6wSENCy1ZKR4gCn3E9Qc5Z4trvU7qGyTJ65qtqCuFRkkXU9pe8CV4VoqPPnaM18dSRd4af6u), so nobody, the team included, can change it. In all six languages.

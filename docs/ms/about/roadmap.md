@@ -2,27 +2,30 @@
 
 <p class="sub">Apa yang aktif, apa yang sedang dibina dan apa seterusnya. Roadmap penuh dengan setiap item ada di <a href="https://brainblox.world/roadmap">brainblox.world/roadmap</a>.</p>
 
-<Fig src="/img/whats-next.webp" caption="Apa seterusnya: program Brainblox dengan open relay, kemudian terminal CHECK." />
-
 ## Aktif
 
 - Main dalam pelayar dan dari terminal, dengan tiga otak on-chain
 - Log masuk pasca-kuantum dengan kunci ML-DSA-44 dan PIN, misi bertandatangan, XP dan leaderboard
 - Bunker: swap dalam permainan, di brainblox.world/bunker dan sebagai app tersendiri, dengan Assistant
 - Brainblox Q404-0.1 di mainnet, npm dan Hugging Face
+- **BloxVault di Solana mainnet**: simpan SOL, USDC dan $BBLX, hantar, swap melalui Jupiter dan tutup dari brainblox.world/bunker, dengan [open relay](../openrelay/) yang boleh dijalankan sesiapa sahaja
 - Teach Q404, wallet ganjaran dan snapshot
 - Brainblox Lite di Minecraft Java
 - [Lean checks](../developers/lean) secara berasingan
+- **Core di devnet**: kesemua 380,370 kepingan telah dimuat naik, setiap satu diterima hanya selepas program kami mengesahkan tandatangannya on-chain.
 
 ## Sedang dibina
 
-- **Open relay**: program, SDK, relayer, yard dan halaman open relay ada di devnet dan sudah diuji. Seterusnya: UI di halaman bunker dan dalam permainan, relayer yang berjalan sepanjang masa, kemudian mainnet. [Cara ia berfungsi](../openrelay/)
+- **Open relay dalam permainan**: terminal Vault dalam bunker permainan, untuk vault yang sama yang sudah aktif di halaman bunker. [Cara ia berfungsi](../openrelay/)
+- **BloxVault v2**: setiap pesanan memerlukan dua tandatangan, satu daripada wallet Solana anda dan satu daripada kunci ML-DSA-44 anda. Seterusnya: devnet, vault kecil di mainnet, kemudian bounty awam. Vault sekarang kekal aktif tanpa perubahan. Selepas bounty: USDC dan swap, dan kami sedang meneroka Helius (Rings) untuk deposit dan pengeluaran peribadi. [GitHub](https://github.com/anontzi/bloxvault-bounty)
+- **Card hunt**, acara terhad: cari kad koleksi sebenar yang telah digred, termasuk kad Pokémon, dipegang sebagai NFT di Solana dan disembunyikan dalam permainan, dan tuntut satu dengan tandatangan ML-DSA-44 luar talian. Penyertaan percuma. Peraturan penuh akan diumumkan sebelum ia bermula. Tiada kaitan dengan atau sokongan daripada Pokémon.
+- **Deposit dan pengeluaran peribadi** dengan Privacy Cash: setiap vault mendapat wallet baharu, dan wang masuk serta keluar melalui pool, tidak pernah terus dari atau ke wallet utama anda. Reka bentuk dan modul pertama sudah siap; seterusnya ujian dengan SOL sebenar. Belum diaudit.
 - **Terminal CHECK** dalam bunker. [Pratonton](../developers/check-terminal)
-- **Core di devnet**: 380,370 kepingan, setiap satu disemak on-chain.
 
 ## Dirancang
 
 - Pembayaran ganjaran, selepas peraturan akhir diumumkan
-- Token dan swap dari vault
+- Tambah LP dari chat, dengan versi vault yang lebih baharu
+- Rantaian lain (masih dikaji): syiling dari rantaian lain masuk ke vault anda dan keluar melalui swap. Kemudian kami mahu mengkaji cara menggerakkan sesuatu di rantaian lain dengan arahan yang anda tandatangani di Solana. Arahan masih disemak di Solana dengan kunci ML-DSA-44 anda, tetapi apa-apa yang dipegang di rantaian lain juga bergantung pada pautan antara rantaian
 
 Item yang dirancang ialah rancangan, bukan janji. Setiap perubahan dicatat dalam [changelog](./changelog).

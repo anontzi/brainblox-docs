@@ -62,7 +62,7 @@ sidebar: false
 <h2>Keep going</h2>
 
 <div class="cards">
-  <a class="card img" href="./about/roadmap"><img src="/img/whats-next.webp" alt="What's next for Brainblox"><div class="in"><b>Roadmap</b><span class="d">What is live, in progress and planned.</span></div></a>
+  <a class="card img" href="./about/roadmap"><img src="/img/roadmap-cards.webp" alt="What's next for Brainblox"><div class="in"><b>Roadmap</b><span class="d">What is live, in progress and planned.</span></div></a>
   <a class="card img" href="./openrelay/"><img src="/img/openrelay-flow.webp" alt="Open relay flow"><div class="in"><b>Open relay</b><span class="d">The whole flow in one picture.</span></div></a>
   <a class="card img" href="./developers/repos"><img src="/img/landing.webp" alt="brainblox.world"><div class="in"><b>All repos</b><span class="d">Game, bunker, open relay, Lean, Minecraft.</span></div></a>
 </div>
