@@ -48,7 +48,7 @@ Di mainnet, vault memegang **USDC** selain SOL, dan menukar melalui **Jupiter** 
 
 Bunker meminta harga daripada Jupiter dahulu, dengan slippage dinamik paling banyak 3%, kemudian anda menandatangan di luar talian. Order menyatakan paling sedikit yang anda dapat: jika harga jatuh melepasinya, swap tidak berjalan dan tiada apa keluar dari vault anda. Ia tamat dalam 10 minit. Satu order menukar paling banyak 1 SOL atau 100 USDC.
 
-Yuran pergi kepada pelaksana: 0.001 SOL tambah 0.1% daripada apa yang keluar dari vault (dalam USDC apabila ia USDC; untuk USDC → SOL, 0.1% daripada SOL yang anda terima), tambah kira-kira 0.002 SOL apabila alamat itu perlukan akaun token baharu. Setiap order membakar 69 $BBLX. Penutupan juga memulangkan USDC anda.
+Yuran pergi kepada pelaksana: 0.001 SOL tambah 0.1% daripada apa yang keluar dari vault (dalam USDC apabila ia USDC; untuk USDC → SOL, 0.1% daripada SOL yang anda terima), tambah kira-kira 0.00075 SOL (sewa akaun pada kadar semasa) apabila alamat itu perlukan akaun token baharu. Setiap order membakar 69 $BBLX. Penutupan juga memulangkan USDC anda.
 
 ::: danger Simpan 24 perkataan anda
 Tiada pemulihan. Jika kunci hilang, apa yang dipegang vault juga hilang.

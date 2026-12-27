@@ -48,7 +48,7 @@ Sur mainnet, un vault garde des **USDC** en plus des SOL, et échange via **Jupi
 
 Le bunker demande d'abord un prix à Jupiter, avec un slippage dynamique de 3 % au plus, puis vous signez hors ligne. L'order indique le minimum que vous recevez : si le prix passe en dessous, le swap ne s'exécute pas et rien ne sort de votre vault. Il expire au bout de 10 minutes. Un order échange au plus 1 SOL ou 100 USDC.
 
-Les frais vont à l'exécuteur : 0,001 SOL plus 0,1 % de ce qui sort du vault (en USDC quand ce sont des USDC ; pour USDC → SOL, 0,1 % des SOL reçus), plus environ 0,002 SOL quand l'adresse a besoin d'un nouveau compte token. Chaque order brûle 69 $BBLX. Une fermeture renvoie aussi vos USDC.
+Les frais vont à l'exécuteur : 0,001 SOL plus 0,1 % de ce qui sort du vault (en USDC quand ce sont des USDC ; pour USDC → SOL, 0,1 % des SOL reçus), plus environ 0,00075 SOL (le loyer du compte au tarif actuel) quand l'adresse a besoin d'un nouveau compte token. Chaque order brûle 69 $BBLX. Une fermeture renvoie aussi vos USDC.
 
 ::: danger Gardez vos 24 mots
 Il n'y a aucune récupération. Si la clé est perdue, ce que contient le vault l'est aussi.

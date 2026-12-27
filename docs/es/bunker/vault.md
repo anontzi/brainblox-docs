@@ -84,7 +84,7 @@ Toda la comisión va a quien ejecuta la order. Brainblox no se queda nada. El ej
 | Swap USDC → otro token | 0.001 SOL + 0.1 % de los USDC cambiados, pagado en USDC | 69 $BBLX |
 | Cierre | 0.001 SOL + 0.1 % del SOL que sale, sin contar el rent | 69 $BBLX |
 
-Cuando la dirección de destino aún no tiene cuenta para ese token, el ejecutor la crea y la comisión la cubre: unos **0.002 SOL** más. El bunker muestra cada comisión antes de firmar.
+Cuando la dirección de destino aún no tiene cuenta para ese token, el ejecutor la crea y la comisión la cubre: unos **0.00075 SOL** más. El bunker muestra cada comisión antes de firmar.
 
 Ejemplo: un swap de 0.1 SOL a USDC dentro de tu vault cuesta 0.0011 SOL y quema 69 $BBLX.
 

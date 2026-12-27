@@ -84,7 +84,7 @@ The whole fee goes to whoever executes the order. Brainblox takes nothing. The e
 | Swap USDC → any other token | 0.001 SOL + 0.1% of the USDC swapped, paid in USDC | 69 $BBLX |
 | Close | 0.001 SOL + 0.1% of the SOL that leaves, not counting the rent | 69 $BBLX |
 
-When the address you send to has no account for that token yet, the executor makes one and the fee covers it: about **0.002 SOL** more. The bunker shows every fee before you sign.
+When the address you send to has no account for that token yet, the executor makes one and the fee covers it: about **0.00075 SOL** more. The bunker shows every fee before you sign.
 
 Example: swapping 0.1 SOL to USDC into your vault costs 0.0011 SOL and burns 69 $BBLX.
 

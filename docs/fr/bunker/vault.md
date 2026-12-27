@@ -84,7 +84,7 @@ Tous les frais vont à celui qui exécute l'order. Brainblox ne prend rien. L'ex
 | Swap USDC → un autre token | 0.001 SOL + 0.1 % des USDC échangés, payés en USDC | 69 $BBLX |
 | Fermeture | 0.001 SOL + 0.1 % des SOL qui sortent, hors rent | 69 $BBLX |
 
-Quand l'adresse de destination n'a pas encore de compte pour ce token, l'exécutant en crée un et les frais le couvrent : environ **0.002 SOL** de plus. Le bunker affiche tous les frais avant la signature.
+Quand l'adresse de destination n'a pas encore de compte pour ce token, l'exécutant en crée un et les frais le couvrent : environ **0.00075 SOL** de plus. Le bunker affiche tous les frais avant la signature.
 
 Exemple : swap de 0.1 SOL en USDC dans votre vault : 0.0011 SOL de frais et 69 $BBLX brûlés.
 

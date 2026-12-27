@@ -48,7 +48,7 @@ En mainnet un vault guarda **USDC** además de SOL, y cambia a través de **Jupi
 
 El bunker primero le pide un precio a Jupiter, con un slippage dinámico de 3% como máximo, y luego firmas sin conexión. El order dice lo mínimo que recibes: si el precio baja de eso, el swap no corre y no sale nada de tu vault. Caduca en 10 minutos. Un order cambia como máximo 1 SOL o 100 USDC.
 
-Las comisiones van al ejecutor: 0,001 SOL más el 0,1% de lo que sale del vault (en USDC cuando son USDC; para USDC → SOL, el 0,1% de los SOL que recibes), más unos 0,002 SOL cuando la dirección necesita una cuenta de token nueva. Cada order quema 69 $BBLX. Un cierre también devuelve tus USDC.
+Las comisiones van al ejecutor: 0,001 SOL más el 0,1% de lo que sale del vault (en USDC cuando son USDC; para USDC → SOL, el 0,1% de los SOL que recibes), más unos 0,00075 SOL (la renta de la cuenta a la tarifa actual) cuando la dirección necesita una cuenta de token nueva. Cada order quema 69 $BBLX. Un cierre también devuelve tus USDC.
 
 ::: danger Guarda tus 24 palabras
 No hay recuperación. Si se pierde la clave, se pierde lo que tiene el vault.

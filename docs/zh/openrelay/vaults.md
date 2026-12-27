@@ -48,7 +48,7 @@ vault 里超过一个订单能取的数额（1 SOL）时也能一次关闭：bun
 
 bunker 会先向 Jupiter 询价，动态滑点最多 3%，然后你离线签名。order 写明你至少能拿到多少：如果价格跌破这个数，兑换不会执行，vault 里什么都不会转出。order 10 分钟后过期。一个 order 最多兑换 1 SOL 或 100 USDC。
 
-手续费归执行者：0.001 SOL 加上从 vault 转出部分的 0.1%（转出 USDC 时用 USDC 支付；USDC → SOL 时按收到的 SOL 的 0.1%），如果目标地址需要新的代币账户，再加约 0.002 SOL。每个 order 销毁 69 $BBLX。关闭 vault 时 USDC 也会一起退回。
+手续费归执行者：0.001 SOL 加上从 vault 转出部分的 0.1%（转出 USDC 时用 USDC 支付；USDC → SOL 时按收到的 SOL 的 0.1%），如果目标地址需要新的代币账户，再加约 0.00075 SOL（按当前费率计算的账户租金）。每个 order 销毁 69 $BBLX。关闭 vault 时 USDC 也会一起退回。
 
 ::: danger 保管好你的 24 个单词
 没有任何恢复手段。密钥丢失，vault 里的资金也就丢失。

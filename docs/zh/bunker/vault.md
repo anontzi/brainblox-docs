@@ -84,7 +84,7 @@ SOL、USDC 和 $BBLX 都发到同一个 vault 地址。请从 wallet 发送：�
 | Swap USDC → 其他 token | 0.001 SOL + 兑换 USDC 的 0.1%，以 USDC 支付 | 69 $BBLX |
 | 关闭 | 0.001 SOL + 转出 SOL（不含 rent）的 0.1% | 69 $BBLX |
 
-如果收款地址还没有该 token 的账户，执行者会创建一个，手续费会包含这部分：大约多 **0.002 SOL**。bunker 会在你签名前显示每一项费用。
+如果收款地址还没有该 token 的账户，执行者会创建一个，手续费会包含这部分：大约多 **0.00075 SOL**。bunker 会在你签名前显示每一项费用。
 
 例子：在 vault 内把 0.1 SOL swap 成 USDC，手续费 0.0011 SOL，销毁 69 $BBLX。
 

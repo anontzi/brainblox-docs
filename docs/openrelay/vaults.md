@@ -48,7 +48,7 @@ On mainnet a vault holds **USDC** as well as SOL, and swaps through **Jupiter** 
 
 The bunker asks Jupiter for a price first, with a dynamic slippage of at most 3%, then you sign offline. The order says the least you get: if the price moves past it, the swap does not run and nothing leaves your vault. It expires in 10 minutes. One order swaps at most 1 SOL or 100 USDC.
 
-Fees go to the executor: 0.001 SOL plus 0.1% of what leaves the vault (in USDC when it is USDC; for USDC → SOL, 0.1% of the SOL you get), plus about 0.002 SOL when the address needs a new token account. Every order burns 69 $BBLX. A close sends your USDC back too.
+Fees go to the executor: 0.001 SOL plus 0.1% of what leaves the vault (in USDC when it is USDC; for USDC → SOL, 0.1% of the SOL you get), plus about 0.00075 SOL (the account's rent at today's rate) when the address needs a new token account. Every order burns 69 $BBLX. A close sends your USDC back too.
 
 ::: danger Keep your 24 words
 There is no recovery. If the key is lost, so is what the vault holds.

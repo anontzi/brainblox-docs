@@ -84,7 +84,7 @@ Seluruh yuran pergi kepada sesiapa yang melaksanakan order. Brainblox tidak meng
 | Swap USDC → token lain | 0.001 SOL + 0.1% daripada USDC yang ditukar, dibayar dalam USDC | 69 $BBLX |
 | Tutup | 0.001 SOL + 0.1% daripada SOL yang keluar, tidak termasuk rent | 69 $BBLX |
 
-Apabila alamat tujuan belum mempunyai akaun untuk token itu, pelaksana membuatnya dan yuran menampungnya: kira-kira **0.002 SOL** lagi. Bunker menunjukkan setiap yuran sebelum anda menandatangan.
+Apabila alamat tujuan belum mempunyai akaun untuk token itu, pelaksana membuatnya dan yuran menampungnya: kira-kira **0.00075 SOL** lagi. Bunker menunjukkan setiap yuran sebelum anda menandatangan.
 
 Contoh: swap 0.1 SOL kepada USDC ke dalam vault anda berharga 0.0011 SOL dan membakar 69 $BBLX.
 
