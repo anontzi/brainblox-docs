@@ -39,7 +39,7 @@ SOL、USDC 和 $BBLX 都发到同一个 vault 地址。请从 wallet 发送：�
 点 **Swap**。选择 SOL 或 USDC 和数量，再选想要的 token 和去向。SOL ⇄ USDC 可以进你的 vault，也可以发到任意地址；SOL 或 USDC 换成其他 token 会直接发到某个地址。
 
 ### 获取价格
-**Get the price** 会向 Jupiter 询价。slippage 自动设置，最多 3%。order 里写明你最少能拿到多少：如果价格越过这个值，swap 不会执行，vault 里什么都不会转出。
+**Get the price** 会向 Jupiter 询价。slippage 自动设置，最多 3%。order 里写明你最少能拿到多少：如果价格越过这个值，swap 不会执行，vault 里什么都不会转出。如果 Jupiter 找不到从 USDC 到你所选 token 的路线（比如 USDC 到 $BBLX，它只和 SOL 交易），bunker 会提示你：先 swap USDC → SOL，再 SOL → 那个 token。
 
 <Fig src="/img/vault-swap-price.webp" caption="Jupiter 的价格、最少到账和手续费。" />
 

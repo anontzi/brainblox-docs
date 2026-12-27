@@ -2,6 +2,7 @@
 
 ## 2026-12-27
 
+- Vault page, Swap: when Jupiter has no route from USDC to the token picked (USDC to $BBLX), the bunker says to swap USDC → SOL first, then SOL → that token, in all six languages.
 - Vault and Vaults pages: a new token account for the destination adds about 0.00075 SOL to the fee (its rent at today's rate), not 0.002 SOL, in all six languages.
 - Vault and Run your own relayer pages: Vault v1 on mainnet is final, its upgrade authority [revoked](https://solscan.io/tx/5KesMnJJwJv5CbUb6wSENCy1ZKR4gCn3E9Qc5Z4trvU7qGyTJ65qtqCuFRkkXU9pe8CV4VoqPPnaM18dSRd4af6u), so nobody, the team included, can change it. In all six languages.
 

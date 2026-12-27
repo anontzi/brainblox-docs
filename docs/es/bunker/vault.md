@@ -39,7 +39,7 @@ SOL, USDC y $BBLX van todos a la misma dirección del vault. Envía desde un wal
 Pulsa **Swap**. Elige SOL o USDC y la cantidad, luego el token que quieres y adónde va. SOL ⇄ USDC puede ir a tu vault o a cualquier dirección; SOL o USDC a cualquier otro token va directo a una dirección.
 
 ### Pide el precio
-**Get the price** consulta a Jupiter. El slippage se ajusta solo, como máximo 3 %. La order fija lo mínimo que recibes: si el precio lo supera, el swap no se ejecuta y nada sale de tu vault.
+**Get the price** consulta a Jupiter. El slippage se ajusta solo, como máximo 3 %. La order fija lo mínimo que recibes: si el precio lo supera, el swap no se ejecuta y nada sale de tu vault. Si Jupiter no tiene ruta de USDC al token elegido (USDC a $BBLX, que solo cotiza contra SOL), el bunker te lo dice: primero haz un swap USDC → SOL y luego SOL → ese token.
 
 <Fig src="/img/vault-swap-price.webp" caption="El precio de Jupiter, lo mínimo que recibes y la comisión." />
 
