@@ -4,34 +4,10 @@
 
 ## How it reads you
 
-Type an order like `swap 0.2 SOL to USDC` or `swap 50 USDC to ETH on Base`, or free wording like `turn half a sol into usdc`. Q404 also knows when a message asks for help, the order, a reset or the token list. Typed commands work too, and `help` lists them all: `swap`, `refund`, `recipient`, `amount`, `flip`, `show`, `clear`, `tokens`.
+Type an order like `swap 0.2 SOL to USDC` or `swap 5 USDC to SOL`, or free wording like `turn half a sol into usdc`. Q404 also knows when a message asks for help, the order, a reset or the token list. Typed commands work too, and `help` lists them all: `swap`, `recipient`, `amount`, `flip`, `show`, `review`, `clear`, `tokens`.
 
-Q404 only suggests: its reading goes through the same strict parser as a typed command, and the assistant shows "I read that as: …" and asks for whatever is missing (the recipient and the refund address).
+Q404 only suggests: its reading goes through the same strict parser as a typed command, and the assistant shows "I read that as: …" and asks for whatever is missing (for example the amount or the token).
 
-## The whole swap in the chat
+## From chat to the swap form
 
-<div class="steps">
-
-### Order ready
-Once the order is complete, the chat shows **Sign with ML-DSA**.
-
-<Fig src="/img/chat-1-ready.webp" caption="Order ready in the chat." />
-
-### Sign offline
-Sign with your PIN while the internet is off.
-
-<Fig src="/img/chat-2-signed.webp" caption="Signed with ML-DSA." />
-
-### Sync and deposit
-Turn the internet on: the order is synced as a memo on Solana Edgenet and you get a deposit address with a QR code.
-
-<Fig src="/img/chat-3-deposit.webp" caption="Deposit address with a QR code." />
-
-### Go offline again
-Once the deposit is seen, the chat asks you to turn the internet off while 1Click delivers.
-
-<Fig src="/img/chat-4-seen.webp" caption="Deposit seen: you can go offline." />
-
-</div>
-
-The assistant keeps the internet rule and reminds you until you do it. An order signed earlier and not synced is picked up when you open the chat.
+Once the order is complete, the chat opens the [Vault swap form](./vault#swap) with the order filled in. Check the price, sign offline with your PIN, then post the order to the yard, the same steps as a swap you fill in by hand. The assistant never signs by itself. It says why when an order cannot be done, for example another chain or a token the Vault does not hold.

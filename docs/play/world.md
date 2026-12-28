@@ -27,4 +27,4 @@ Pink glitches hop around near you; they never hurt you. Every glitch you shoot d
 
 ## The bunker
 
-A concrete bunker stands about 100 blocks from the start. Press **E** at the door to go down into the room, where the Swap and Outbox terminals are. See [Bunker](../bunker/).
+A concrete bunker stands about 100 blocks from the start. Press **E** at the door to go down into the room, where the Swap and Rewards terminals are. See [Bunker](../bunker/).

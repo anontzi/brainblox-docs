@@ -27,4 +27,4 @@ Glitch merah jambu melompat di sekeliling anda; ia tidak pernah mencederakan and
 
 ## Bunker
 
-Sebuah bunker konkrit terletak kira-kira 100 blok dari titik mula. Tekan **E** di pintu untuk turun ke bilik, tempat terminal Swap dan Outbox berada. Lihat [Bunker](../bunker/).
+Sebuah bunker konkrit terletak kira-kira 100 blok dari titik mula. Tekan **E** di pintu untuk turun ke bilik, tempat terminal Swap dan Rewards berada. Lihat [Bunker](../bunker/).

@@ -8,7 +8,7 @@ La XP la declara cada uno, las reglas pueden cambiar y no se promete nada. El pr
 
 ## Vincular un wallet
 
-En el bunker (la pestaña **Rewards wallet** en la página y la app del bunker, o el botón en el Outbox del juego), pega la dirección pública del wallet de Solana que tiene tus $BBLX y marca "I understand this is for good". No hay conexión de wallet ni nada que firmar en el wallet: el vínculo es un memo firmado con tu clave ML-DSA en Solana Edgenet. Mira [Wallet de recompensas](../bunker/rewards-wallet).
+En el bunker (la pestaña **Rewards wallet** en la página y la app del bunker, o el botón en el terminal Rewards del juego), pega la dirección pública del wallet de Solana que tiene tus $BBLX y marca "I understand this is for good". No hay conexión de wallet ni nada que firmar en el wallet: el vínculo es un memo firmado con tu clave ML-DSA en Solana Edgenet. Mira [Wallet de recompensas](../bunker/rewards-wallet).
 
 Cuenta el primer vínculo de una clave, y un wallet pertenece a la primera clave que lo vinculó.
 

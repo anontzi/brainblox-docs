@@ -6,7 +6,7 @@
 
 | | Où | Quoi |
 |---|---|---|
-| Dans le jeu | Un bunker en béton à environ 100 blocs du départ ; appuyez sur E à la porte | Terminaux Swap et Outbox |
+| Dans le jeu | Un bunker en béton à environ 100 blocs du départ ; appuyez sur E à la porte | Terminaux Swap et Rewards |
 | Page du bunker | [brainblox.world/bunker](https://brainblox.world/bunker) | Onglets : Vault, Assistant, Swap, Rewards wallet, Teach Q404 |
 | App du bunker | [brainblox.world/bunker](https://brainblox.world/bunker), installée depuis le navigateur | La même page en app installable qui s'ouvre internet coupé après une première visite, avec la même clé que le jeu |
 
@@ -27,7 +27,5 @@ Avant de vous dire de passer hors ligne, le bunker vérifie que tout marche hors
 
 <div class="cards">
   <a class="card" href="./assistant"><b>Assistant</b><span class="d">Dites le swap avec vos mots.</span></a>
-  <a class="card" href="./swap"><b>Swap</b><span class="d">Le formulaire manuel et les étapes.</span></a>
-  <a class="card" href="./outbox"><b>Outbox</b><span class="d">Les orders signés et leur statut.</span></a>
   <a class="card" href="./rewards-wallet"><b>Wallet de récompenses</b><span class="d">Liez le wallet qui détient vos $BBLX.</span></a>
 </div>

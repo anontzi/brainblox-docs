@@ -27,4 +27,4 @@
 
 ## Bunker
 
-一座混凝土 bunker 位于离起点约 100 个方块的地方。在门口按 **E** 进入下面的房间，那里有 Swap 和 Outbox 终端。见 [Bunker](../bunker/)。
+一座混凝土 bunker 位于离起点约 100 个方块的地方。在门口按 **E** 进入下面的房间，那里有 Swap 和 Rewards 终端。见 [Bunker](../bunker/)。

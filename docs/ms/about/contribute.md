@@ -25,7 +25,7 @@ Kekalkan perkara ini dalam bahasa Inggeris dalam setiap bahasa, kerana begitulah
 
 | Kekalkan | Contoh |
 |---|---|
-| Istilah teknikal | vault, relayer, open relay, swap, wallet, order, outbox, yard, bunker, seed, PIN, XP, leaderboard |
+| Istilah teknikal | vault, relayer, open relay, swap, wallet, order, yard, bunker, seed, PIN, XP, leaderboard |
 | Nama | Brainblox, Q404, Lite, Core, ML-DSA-44, Solana, Edgenet, devnet, mainnet |
 | Kod | arahan, nama fail, nama fungsi, alamat program, nama ralat |
 | Teks permainan | butang dan mesej yang anda lihat dalam permainan, seperti **Run in this browser** |

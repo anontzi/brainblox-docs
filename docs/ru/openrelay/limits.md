@@ -2,6 +2,8 @@
 
 <p class="sub">Аудита пока нет. Держите в vault не больше 1 SOL.</p>
 
+> Эта страница о первой программе open relay. У BloxVault v2 нет лимита на один order: см. [Bounty](./bounty).
+
 ## Лимит 1 SOL
 
 - Один order забирает из vault не больше **1 SOL** — сумма и fee вместе.

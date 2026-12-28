@@ -34,8 +34,6 @@ sidebar: false
 
 <div class="cards">
   <a class="card" href="./bunker/assistant"><span class="tag">对话</span><b>Assistant</b><span class="d">用自己的话说出 swap；Q404 在你的设备上读懂它。</span></a>
-  <a class="card" href="./bunker/swap"><span class="tag">签名</span><b>Swap</b><span class="d">用 PIN 离线签名，联网同步，存入资金，然后再次断网。</span></a>
-  <a class="card" href="./bunker/outbox"><span class="tag">追踪</span><b>Outbox</b><span class="d">每个已签名的 order 及其状态，直到 swap 完成。</span></a>
 </div>
 
 </Tab>

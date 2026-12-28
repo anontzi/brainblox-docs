@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-28
+
+- New Bounty page (Open relay section) in all six languages: the 10 SOL BloxVault v2 bounty is open with no end date, the vault and program addresses, the rules, why the program is final (upgrade authority revoked), and what the Lean model and the 70 tests do and do not cover.
+- Roadmap page: the BloxVault v2 line now says it is live on mainnet and final, its rules are modelled in Lean, and the bounty is open; USDC and swaps come next. All six languages.
+- Removed the Swap and Outbox pages and the old 1Click flow from the Assistant and Chat pages, in all six languages. Orders read in the chat now open the Vault swap form to check, sign and post. The Assistant page lists the current commands (`review` added, `refund` removed).
+- Limits and safety page: a note that it covers the first open relay program, and that BloxVault v2 has no per-order limit. The game's Outbox terminal is now called Rewards in the Bunker, World and Rewards pages.
+
 ## 2026-12-27
 
 - Roadmap page: a Planned line for other chains (coins come in and out through swaps; moving things on other chains with orders signed on Solana is still being researched), in all six languages.

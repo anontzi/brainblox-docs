@@ -27,4 +27,4 @@ Des glitches roses sautillent autour de vous ; ils ne font jamais de mal. Chaque
 
 ## Le bunker
 
-Un bunker en béton se trouve à environ 100 blocs du départ. Appuyez sur **E** à la porte pour descendre dans la salle, où se trouvent les terminaux Swap et Outbox. Voir [Bunker](../bunker/).
+Un bunker en béton se trouve à environ 100 blocs du départ. Appuyez sur **E** à la porte pour descendre dans la salle, où se trouvent les terminaux Swap et Rewards. Voir [Bunker](../bunker/).

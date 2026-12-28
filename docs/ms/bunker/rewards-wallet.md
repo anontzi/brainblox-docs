@@ -7,7 +7,7 @@
 <div class="steps">
 
 ### Bukanya
-Tab **Rewards wallet** di halaman dan app bunker, atau butang dalam Outbox permainan.
+Tab **Rewards wallet** di halaman dan app bunker, atau butang dalam terminal Rewards permainan.
 
 ### Tampal alamat wallet anda
 Alamat awam wallet Solana yang menyimpan $BBLX anda, dan tandakan "I understand this is for good".

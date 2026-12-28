@@ -6,7 +6,7 @@
 
 | | Где | Что |
 |---|---|---|
-| В игре | Бетонный bunker примерно в 100 блоках от старта; нажмите E у двери | Терминалы Swap и Outbox |
+| В игре | Бетонный bunker примерно в 100 блоках от старта; нажмите E у двери | Терминалы Swap и Rewards |
 | Страница bunker | [brainblox.world/bunker](https://brainblox.world/bunker) | Вкладки: Vault, Assistant, Swap, Rewards wallet, Teach Q404 |
 | Приложение bunker | [brainblox.world/bunker](https://brainblox.world/bunker), установка из браузера | Та же страница как устанавливаемое приложение, которое открывается без интернета после первого визита |
 
@@ -27,7 +27,5 @@ Order создаются и подписываются **офлайн**, отп�
 
 <div class="cards">
   <a class="card" href="./assistant"><b>Assistant</b><span class="d">Опишите swap своими словами.</span></a>
-  <a class="card" href="./swap"><b>Swap</b><span class="d">Ручная форма и шаги.</span></a>
-  <a class="card" href="./outbox"><b>Outbox</b><span class="d">Подписанные order и их статус.</span></a>
   <a class="card" href="./rewards-wallet"><b>Wallet для наград</b><span class="d">Привяжите wallet с вашими $BBLX.</span></a>
 </div>

@@ -8,7 +8,7 @@ XP is self-reported, the rules may change, and nothing is promised. The first pa
 
 ## Bind a wallet
 
-In the bunker (the **Rewards wallet** tab on the bunker page and app, or the button in the game's Outbox) paste the public address of the Solana wallet that holds your $BBLX and tick "I understand this is for good". There is no wallet connection and nothing to sign in the wallet: the binding is one memo signed with your ML-DSA key on Solana Edgenet. See [Rewards wallet](../bunker/rewards-wallet).
+In the bunker (the **Rewards wallet** tab on the bunker page and app, or the button in the game's Rewards terminal) paste the public address of the Solana wallet that holds your $BBLX and tick "I understand this is for good". There is no wallet connection and nothing to sign in the wallet: the binding is one memo signed with your ML-DSA key on Solana Edgenet. See [Rewards wallet](../bunker/rewards-wallet).
 
 The first binding of a key counts, and a wallet belongs to the first key that bound it.
 

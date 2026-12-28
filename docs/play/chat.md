@@ -12,22 +12,4 @@ The guide is the same model the world is made of, running on your computer. It c
 
 ## In Q404 mode
 
-The chat is the order assistant. It reads orders like `swp 0.5 solna to usdc on base`, asks for what is missing, and takes the swap through the same steps as the bunker:
-
-<div class="steps">
-
-### Sign with ML-DSA
-Offline, with your PIN.
-
-### Sync
-Turn the internet on: the order goes to Solana Edgenet as a memo, and you get a deposit address with a QR code.
-
-### Deposit
-Send the deposit from your wallet.
-
-### Go offline again
-Once the deposit is seen, the chat tells you to turn the internet off while 1Click delivers to your wallet.
-
-</div>
-
-<Fig src="/img/q404-swap.webp" caption="A swap in the chat, from order to deposit." />
+The chat is the order assistant. It reads orders like `swp 0.5 solna to usdc`, asks for what is missing, and opens the [Vault swap form](../bunker/vault#swap) with the order filled in. There you check the price, sign offline with your PIN and post the order to the yard.

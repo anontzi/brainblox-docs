@@ -2,6 +2,8 @@
 
 <p class="sub">Aún sin auditar. De momento, guarda como máximo 1 SOL en un vault.</p>
 
+> Esta página trata del primer programa open relay. BloxVault v2 no tiene límite por order: mira el [Bounty](./bounty).
+
 ## El límite de 1 SOL
 
 - Un order saca como máximo **1 SOL** de un vault, monto y fee juntos.

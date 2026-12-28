@@ -11,8 +11,8 @@ The documentation for [Brainblox](https://brainblox.world): the game, your post-
 | Start | browser and terminal, the three brains |
 | Play | world, controls, chat, Teach Q404, missions and XP, leaderboard, rewards |
 | Your key | the 24 words, the PIN, one key on every device |
-| Bunker | Assistant, swaps, outbox, rewards wallet |
-| Open relay | vaults, orders, relayers, the yard, limits, SDK (devnet) |
+| Bunker | Vault, assistant, rewards wallet |
+| Open relay | vaults, orders, relayers, the yard, limits, the 10 SOL bounty, SDK |
 | Developers | Lean checks, CHECK terminal (coming), Minecraft, Q404, on-chain proofs, uploads, repos |
 | About | roadmap, changelog, security, contribute |
 

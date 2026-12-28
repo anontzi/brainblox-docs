@@ -2,6 +2,8 @@
 
 <p class="sub">Belum diaudit. Buat masa ini, simpan paling banyak 1 SOL dalam vault.</p>
 
+> Halaman ini tentang program open relay yang pertama. BloxVault v2 tiada had bagi setiap order: lihat [Bounty](./bounty).
+
 ## Had 1 SOL
 
 - Satu order mengambil paling banyak **1 SOL** dari vault, jumlah dan fee sekali.

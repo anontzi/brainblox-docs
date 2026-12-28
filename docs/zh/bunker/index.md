@@ -6,7 +6,7 @@
 
 | | 位置 | 内容 |
 |---|---|---|
-| 游戏中 | 离起点约 100 个方块的混凝土 bunker；在门口按 E | Swap 和 Outbox 终端 |
+| 游戏中 | 离起点约 100 个方块的混凝土 bunker；在门口按 E | Swap 和 Rewards 终端 |
 | Bunker 页面 | [brainblox.world/bunker](https://brainblox.world/bunker) | 标签页：Vault、Assistant、Swap、Rewards wallet、Teach Q404 |
 | Bunker 应用 | [brainblox.world/bunker](https://brainblox.world/bunker)，从浏览器安装 | 同一页面的可安装应用，访问一次后断网也能打开 |
 
@@ -27,7 +27,5 @@ order 在 **离线** 时创建并签名，**联网** 时发送，然后你再次
 
 <div class="cards">
   <a class="card" href="./assistant"><b>Assistant</b><span class="d">用自己的话说出 swap。</span></a>
-  <a class="card" href="./swap"><b>Swap</b><span class="d">手动表单和步骤。</span></a>
-  <a class="card" href="./outbox"><b>Outbox</b><span class="d">已签名的 order 及其状态。</span></a>
   <a class="card" href="./rewards-wallet"><b>奖励 wallet</b><span class="d">绑定持有你 $BBLX 的 wallet。</span></a>
 </div>

@@ -34,8 +34,6 @@ sidebar: false
 
 <div class="cards">
   <a class="card" href="./bunker/assistant"><span class="tag">hablar</span><b>Assistant</b><span class="d">Di el swap con tus palabras; Q404 lo lee en tu dispositivo.</span></a>
-  <a class="card" href="./bunker/swap"><span class="tag">firmar</span><b>Swap</b><span class="d">Firma sin conexión con tu PIN, sincroniza en línea, deposita y vuelve a desconectarte.</span></a>
-  <a class="card" href="./bunker/outbox"><span class="tag">seguir</span><b>Outbox</b><span class="d">Cada order firmado y su estado, hasta que termina el swap.</span></a>
 </div>
 
 </Tab>

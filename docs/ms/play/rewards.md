@@ -8,7 +8,7 @@ XP dilaporkan sendiri, peraturan boleh berubah, dan tiada apa dijanjikan. Bayara
 
 ## Ikat wallet
 
-Di bunker (tab **Rewards wallet** di halaman dan app bunker, atau butang dalam Outbox permainan), tampal alamat awam wallet Solana yang menyimpan $BBLX anda dan tandakan "I understand this is for good". Tiada sambungan wallet dan tiada apa untuk ditandatangani dalam wallet: ikatan ialah satu memo yang ditandatangani dengan kunci ML-DSA anda di Solana Edgenet. Lihat [Wallet ganjaran](../bunker/rewards-wallet).
+Di bunker (tab **Rewards wallet** di halaman dan app bunker, atau butang dalam terminal Rewards permainan), tampal alamat awam wallet Solana yang menyimpan $BBLX anda dan tandakan "I understand this is for good". Tiada sambungan wallet dan tiada apa untuk ditandatangani dalam wallet: ikatan ialah satu memo yang ditandatangani dengan kunci ML-DSA anda di Solana Edgenet. Lihat [Wallet ganjaran](../bunker/rewards-wallet).
 
 Ikatan pertama sesuatu kunci yang dikira, dan wallet menjadi milik kunci pertama yang mengikatnya.
 

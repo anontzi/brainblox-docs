@@ -7,7 +7,7 @@
 <div class="steps">
 
 ### 打开它
-bunker 页面和应用的 **Rewards wallet** 标签页，或游戏 Outbox 中的按钮。
+bunker 页面和应用的 **Rewards wallet** 标签页，或游戏 Rewards 终端中的按钮。
 
 ### 粘贴你的 wallet 地址
 持有你 $BBLX 的 Solana wallet 的公开地址，并勾选 "I understand this is for good"。

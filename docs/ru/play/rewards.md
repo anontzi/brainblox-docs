@@ -8,7 +8,7 @@ XP заявляется самими игроками, правила могут
 
 ## Привязать wallet
 
-В bunker (вкладка **Rewards wallet** на странице и в приложении bunker или кнопка в Outbox игры) вставьте публичный адрес wallet Solana с вашими $BBLX и отметьте "I understand this is for good". Подключать wallet и что-то в нём подписывать не нужно: привязка — это один memo, подписанный вашим ключом ML-DSA в Solana Edgenet. См. [Wallet для наград](../bunker/rewards-wallet).
+В bunker (вкладка **Rewards wallet** на странице и в приложении bunker или кнопка в терминале Rewards игры) вставьте публичный адрес wallet Solana с вашими $BBLX и отметьте "I understand this is for good". Подключать wallet и что-то в нём подписывать не нужно: привязка — это один memo, подписанный вашим ключом ML-DSA в Solana Edgenet. См. [Wallet для наград](../bunker/rewards-wallet).
 
 Засчитывается первая привязка ключа, а wallet принадлежит первому ключу, который его привязал.
 

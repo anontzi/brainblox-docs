@@ -6,7 +6,7 @@
 
 | | Where | What |
 |---|---|---|
-| In the game | A concrete bunker about 100 blocks from the start; press E at the door | Swap and Outbox terminals |
+| In the game | A concrete bunker about 100 blocks from the start; press E at the door | Swap and Rewards terminals |
 | Bunker page | [brainblox.world/bunker](https://brainblox.world/bunker) | Tabs: Vault, Assistant, Swap, Rewards wallet, Teach Q404 |
 | Bunker app | [brainblox.world/bunker](https://brainblox.world/bunker), installed from the browser | The same page as an installable app that opens with the internet off after one visit, with the same key as the game |
 
@@ -27,7 +27,5 @@ Before telling you to go offline, the bunker checks that everything works offlin
 
 <div class="cards">
   <a class="card" href="./assistant"><b>Assistant</b><span class="d">Say the swap in your own words.</span></a>
-  <a class="card" href="./swap"><b>Swap</b><span class="d">The manual form and the steps.</span></a>
-  <a class="card" href="./outbox"><b>Outbox</b><span class="d">Signed orders and their status.</span></a>
   <a class="card" href="./rewards-wallet"><b>Rewards wallet</b><span class="d">Bind the wallet that holds your $BBLX.</span></a>
 </div>

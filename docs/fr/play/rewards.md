@@ -8,7 +8,7 @@ L'XP est déclarée par chacun, les règles peuvent changer et rien n'est promis
 
 ## Lier un wallet
 
-Dans le bunker (l'onglet **Rewards wallet** sur la page et l'app du bunker, ou le bouton dans l'Outbox du jeu), collez l'adresse publique du wallet Solana qui détient vos $BBLX et cochez "I understand this is for good". Pas de connexion de wallet et rien à signer dans le wallet : le lien est un memo signé avec votre clé ML-DSA sur Solana Edgenet. Voir [Wallet de récompenses](../bunker/rewards-wallet).
+Dans le bunker (l'onglet **Rewards wallet** sur la page et l'app du bunker, ou le bouton dans le terminal Rewards du jeu), collez l'adresse publique du wallet Solana qui détient vos $BBLX et cochez "I understand this is for good". Pas de connexion de wallet et rien à signer dans le wallet : le lien est un memo signé avec votre clé ML-DSA sur Solana Edgenet. Voir [Wallet de récompenses](../bunker/rewards-wallet).
 
 Le premier lien d'une clé compte, et un wallet appartient à la première clé qui l'a lié.
 

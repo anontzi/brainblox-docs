@@ -6,7 +6,7 @@
 
 | | Di mana | Apa |
 |---|---|---|
-| Dalam permainan | Bunker konkrit kira-kira 100 blok dari titik mula; tekan E di pintu | Terminal Swap dan Outbox |
+| Dalam permainan | Bunker konkrit kira-kira 100 blok dari titik mula; tekan E di pintu | Terminal Swap dan Rewards |
 | Halaman bunker | [brainblox.world/bunker](https://brainblox.world/bunker) | Tab: Vault, Assistant, Swap, Rewards wallet, Teach Q404 |
 | App bunker | [brainblox.world/bunker](https://brainblox.world/bunker), dipasang dari pelayar | Halaman yang sama sebagai app boleh pasang yang dibuka tanpa internet selepas satu lawatan |
 
@@ -27,7 +27,5 @@ Sebelum menyuruh anda pergi ke luar talian, bunker menyemak bahawa semuanya berf
 
 <div class="cards">
   <a class="card" href="./assistant"><b>Assistant</b><span class="d">Sebut swap dengan perkataan anda sendiri.</span></a>
-  <a class="card" href="./swap"><b>Swap</b><span class="d">Borang manual dan langkah-langkahnya.</span></a>
-  <a class="card" href="./outbox"><b>Outbox</b><span class="d">Order bertandatangan dan statusnya.</span></a>
   <a class="card" href="./rewards-wallet"><b>Wallet ganjaran</b><span class="d">Ikat wallet yang menyimpan $BBLX anda.</span></a>
 </div>

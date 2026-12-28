@@ -4,34 +4,10 @@
 
 ## 它如何理解你
 
-输入 `swap 0.2 SOL to USDC` 或 `swap 50 USDC to ETH on Base` 这样的 order，或者 `turn half a sol into usdc` 这样的自由说法。Q404 也知道一条消息是在要帮助、查看 order、重置还是要 token 列表。手动输入的命令同样可用，`help` 会列出全部命令：`swap`、`refund`、`recipient`、`amount`、`flip`、`show`、`clear`、`tokens`。
+输入 `swap 0.2 SOL to USDC` 或 `swap 5 USDC to SOL` 这样的 order，或者 `turn half a sol into usdc` 这样的自由说法。Q404 也知道一条消息是在要帮助、查看 order、重置还是要 token 列表。手动输入的命令同样可用，`help` 会列出全部命令：`swap`、`recipient`、`amount`、`flip`、`show`、`review`、`clear`、`tokens`。
 
-Q404 只提供建议：它的理解会经过和手动输入命令相同的严格解析器，助手会显示 "I read that as: …"，并询问缺少的信息（收款人和退款地址）。
+Q404 只提供建议：它的理解会经过和手动输入命令相同的严格解析器，助手会显示 "I read that as: …"，并询问缺少的信息（例如数量或 token）。
 
-## 在聊天中完成整个 swap
+## 从聊天到 swap 表单
 
-<div class="steps">
-
-### Order 就绪
-order 填完整后，聊天会显示 **Sign with ML-DSA**。
-
-<Fig src="/img/chat-1-ready.webp" caption="聊天中 order 已就绪。" />
-
-### 离线签名
-在断网状态下用 PIN 签名。
-
-<Fig src="/img/chat-2-signed.webp" caption="已用 ML-DSA 签名。" />
-
-### 同步并存入
-打开网络：order 作为 memo 同步到 Solana Edgenet，你会收到带二维码的存款地址。
-
-<Fig src="/img/chat-3-deposit.webp" caption="带二维码的存款地址。" />
-
-### 再次断网
-存款被看到后，聊天会请你断开网络，同时 1Click 完成交付。
-
-<Fig src="/img/chat-4-seen.webp" caption="已看到存款：你可以断网了。" />
-
-</div>
-
-助手会坚持网络规则，并一直提醒你直到你照做。之前签好但还没同步的 order，会在你打开聊天时被继续处理。
+order 填写完整后，聊天会打开[Vault 的 swap 表单](./vault#swap)，并带上已填好的 order。检查价格，用 PIN 离线签名，然后把 order 发布到 yard，步骤和手动填写的 swap 一样。助手从不自行签名。当 order 无法完成时（例如涉及其他链，或 Vault 里没有的 token），它会说明原因。

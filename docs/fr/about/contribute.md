@@ -25,7 +25,7 @@ Gardez ceci en anglais dans toutes les langues, car c'est ainsi qu'ils apparaiss
 
 | À garder | Exemples |
 |---|---|
-| Termes techniques | vault, relayer, open relay, swap, wallet, order, outbox, yard, bunker, seed, PIN, XP, leaderboard |
+| Termes techniques | vault, relayer, open relay, swap, wallet, order, yard, bunker, seed, PIN, XP, leaderboard |
 | Noms | Brainblox, Q404, Lite, Core, ML-DSA-44, Solana, Edgenet, devnet, mainnet |
 | Code | commandes, noms de fichiers, noms de fonctions, adresses de programmes, noms d'erreurs |
 | Texte du jeu | boutons et messages que vous voyez dans le jeu, comme **Run in this browser** |

@@ -12,22 +12,4 @@
 
 ## 在 Q404 模式下
 
-聊天就是 order 助手。它读懂 `swp 0.5 solna to usdc on base` 这样的 order，询问缺少的信息，并按和 bunker 相同的步骤完成 swap：
-
-<div class="steps">
-
-### 用 ML-DSA 签名
-离线，用你的 PIN。
-
-### 同步
-打开网络：order 作为 memo 发送到 Solana Edgenet，你会收到带二维码的存款地址。
-
-### 存入
-从你的 wallet 发送存款。
-
-### 再次断网
-存款被看到后，聊天会提示你断开网络，同时 1Click 把资金送到你的 wallet。
-
-</div>
-
-<Fig src="/img/q404-swap.webp" caption="聊天中的一次 swap，从 order 到存款。" />
+聊天就是 order 助手。它能读懂 `swp 0.5 solna to usdc` 这样的 order，询问缺少的信息，然后打开[Vault 的 swap 表单](../bunker/vault#swap)，带上已填好的 order。你在那里检查价格，用 PIN 离线签名，并把 order 发布到 yard。

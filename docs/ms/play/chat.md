@@ -12,22 +12,4 @@ Pemandu ialah model yang sama yang membentuk dunia, berjalan di komputer anda. I
 
 ## Dalam mod Q404
 
-Sembang ialah pembantu order. Ia membaca order seperti `swp 0.5 solna to usdc on base`, bertanya apa yang kurang, dan membawa swap melalui langkah yang sama seperti bunker:
-
-<div class="steps">
-
-### Tandatangan dengan ML-DSA
-Di luar talian, dengan PIN anda.
-
-### Segerakkan
-Hidupkan internet: order pergi ke Solana Edgenet sebagai memo, dan anda mendapat alamat deposit dengan kod QR.
-
-### Deposit
-Hantar deposit dari wallet anda.
-
-### Luar talian semula
-Sebaik deposit dilihat, sembang memberitahu anda supaya mematikan internet sementara 1Click menghantar ke wallet anda.
-
-</div>
-
-<Fig src="/img/q404-swap.webp" caption="Swap dalam sembang, dari order hingga deposit." />
+Sembang ini ialah pembantu order. Ia membaca order seperti `swp 0.5 solna to usdc`, bertanya apa yang kurang, dan membuka [borang swap Vault](../bunker/vault#swap) dengan order yang sudah diisi. Di situ anda menyemak harga, menandatangan luar talian dengan PIN dan menghantar order ke yard.

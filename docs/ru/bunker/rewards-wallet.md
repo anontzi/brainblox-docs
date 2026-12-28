@@ -7,7 +7,7 @@
 <div class="steps">
 
 ### Откройте её
-Вкладка **Rewards wallet** на странице и в приложении bunker или кнопка в Outbox игры.
+Вкладка **Rewards wallet** на странице и в приложении bunker или кнопка в терминале Rewards игры.
 
 ### Вставьте адрес wallet
 Публичный адрес wallet Solana с вашими $BBLX, и отметьте "I understand this is for good".

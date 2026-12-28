@@ -2,6 +2,8 @@
 
 <p class="sub">尚未审计。目前 vault 里最多只放 1 SOL。</p>
 
+> 本页讲的是第一版 open relay 程序。BloxVault v2 没有单个 order 的上限：见 [Bounty](./bounty)。
+
 ## 1 SOL 上限
 
 - 一个 order 最多从 vault 取走 **1 SOL**，金额和 fee 合计。

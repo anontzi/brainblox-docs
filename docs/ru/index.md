@@ -34,8 +34,6 @@ sidebar: false
 
 <div class="cards">
   <a class="card" href="./bunker/assistant"><span class="tag">речь</span><b>Assistant</b><span class="d">Опишите swap своими словами; Q404 прочитает его на вашем устройстве.</span></a>
-  <a class="card" href="./bunker/swap"><span class="tag">подпись</span><b>Swap</b><span class="d">Подпишите офлайн PIN-кодом, синхронизируйте онлайн, внесите депозит и снова уйдите офлайн.</span></a>
-  <a class="card" href="./bunker/outbox"><span class="tag">статус</span><b>Outbox</b><span class="d">Каждый подписанный order и его статус до завершения swap.</span></a>
 </div>
 
 </Tab>

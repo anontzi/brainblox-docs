@@ -27,4 +27,4 @@ Glitches rosas saltan cerca de ti; nunca te hacen daño. Cada glitch derribado d
 
 ## El bunker
 
-Un bunker de hormigón está a unos 100 bloques del inicio. Pulsa **E** en la puerta para bajar a la sala, donde están las terminales Swap y Outbox. Mira [Bunker](../bunker/).
+Un bunker de hormigón está a unos 100 bloques del inicio. Pulsa **E** en la puerta para bajar a la sala, donde están las terminales Swap y Rewards. Mira [Bunker](../bunker/).

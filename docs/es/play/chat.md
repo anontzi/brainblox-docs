@@ -12,22 +12,4 @@ El guía es el mismo modelo del que está hecho el mundo, corriendo en tu ordena
 
 ## En modo Q404
 
-El chat es el asistente de orders. Lee orders como `swp 0.5 solna to usdc on base`, pregunta lo que falta y lleva el swap por los mismos pasos que el bunker:
-
-<div class="steps">
-
-### Firmar con ML-DSA
-Sin conexión, con tu PIN.
-
-### Sincronizar
-Enciende internet: el order va a Solana Edgenet como memo y recibes una dirección de depósito con un código QR.
-
-### Depositar
-Envía el depósito desde tu wallet.
-
-### Desconectarte otra vez
-Cuando se ve el depósito, el chat te dice que apagues internet mientras 1Click entrega a tu wallet.
-
-</div>
-
-<Fig src="/img/q404-swap.webp" caption="Un swap en el chat, del order al depósito." />
+El chat es el asistente de orders. Lee orders como `swp 0.5 solna to usdc`, pregunta lo que falta y abre el [formulario de swap del Vault](../bunker/vault#swap) con el order rellenado. Ahí revisas el precio, firmas sin conexión con tu PIN y publicas el order en el yard.

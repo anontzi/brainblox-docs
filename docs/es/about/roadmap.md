@@ -17,7 +17,7 @@
 ## En construcción
 
 - **Open relay en el juego**: una terminal Vault en el bunker del juego, para el mismo vault que ya está activo en la página del bunker. [Cómo funciona](../openrelay/)
-- **BloxVault v2**: cada orden necesita dos firmas, la de tu wallet de Solana y la de tu clave ML-DSA-44. Lo siguiente: devnet, vaults pequeños en mainnet y luego un bounty público. El vault actual sigue activo y sin cambios. Tras el bounty: USDC y swaps, y exploramos Helius (Rings) para depósitos y retiros privados. [GitHub](https://github.com/anontzi/bloxvault-bounty)
+- **BloxVault v2**: cada orden necesita dos firmas, la de tu wallet de Solana y la de tu clave ML-DSA-44. Está activo en mainnet y es definitivo (la upgrade authority está revocada), sus reglas están modeladas en Lean y el [bounty](https://brainblox.world/bounty) de 10 SOL está abierto. Lo siguiente: USDC y swaps, y exploramos Helius (Rings) para depósitos y retiros privados. El vault actual sigue activo y sin cambios. [GitHub](https://github.com/anontzi/bloxvault-bounty)
 - **Card hunt**, un evento limitado: encuentra cartas coleccionables reales y graduadas, incluidas cartas Pokémon, en forma de NFT en Solana y escondidas en el juego, y reclama una con una firma ML-DSA-44 sin conexión. Participar es gratis. Las reglas completas saldrán antes de empezar. Sin afiliación con Pokémon ni respaldo suyo.
 - **Depósitos y retiros privados** con Privacy Cash: cada vault tiene una wallet nueva, y el dinero entra y sale por el pool, nunca directo desde o hacia tu wallet principal. El diseño y un primer módulo están listos; sigue una prueba con SOL reales. Sin auditar.
 - **Terminal CHECK** en el bunker. [Adelanto](../developers/check-terminal)

@@ -34,8 +34,6 @@ sidebar: false
 
 <div class="cards">
   <a class="card" href="./bunker/assistant"><span class="tag">cakap</span><b>Assistant</b><span class="d">Sebut swap dengan perkataan anda sendiri; Q404 membacanya di peranti anda.</span></a>
-  <a class="card" href="./bunker/swap"><span class="tag">tandatangan</span><b>Swap</b><span class="d">Tandatangan di luar talian dengan PIN, segerakkan dalam talian, buat deposit, kemudian luar talian semula.</span></a>
-  <a class="card" href="./bunker/outbox"><span class="tag">jejak</span><b>Outbox</b><span class="d">Setiap order bertandatangan dan statusnya, sehingga swap selesai.</span></a>
 </div>
 
 </Tab>

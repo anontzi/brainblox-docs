@@ -8,7 +8,7 @@ XP 由玩家自行上报，规则可能会改，没有任何承诺。第一次�
 
 ## 绑定 wallet
 
-在 bunker 中（bunker 页面和应用的 **Rewards wallet** 标签页，或游戏 Outbox 中的按钮），粘贴持有你 $BBLX 的 Solana wallet 的公开地址，并勾选 "I understand this is for good"。不需要连接 wallet，也不需要在 wallet 里签名：绑定是一条在 Solana Edgenet 上用你的 ML-DSA 密钥签名的 memo。见 [奖励 wallet](../bunker/rewards-wallet)。
+在 bunker 中（bunker 页面和应用的 **Rewards wallet** 标签页，或游戏 Rewards 终端中的按钮），粘贴持有你 $BBLX 的 Solana wallet 的公开地址，并勾选 "I understand this is for good"。不需要连接 wallet，也不需要在 wallet 里签名：绑定是一条在 Solana Edgenet 上用你的 ML-DSA 密钥签名的 memo。见 [奖励 wallet](../bunker/rewards-wallet)。
 
 一个密钥的第一次绑定有效，一个 wallet 属于第一个绑定它的密钥。
 

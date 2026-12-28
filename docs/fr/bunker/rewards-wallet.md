@@ -7,7 +7,7 @@
 <div class="steps">
 
 ### L'ouvrir
-L'onglet **Rewards wallet** sur la page et l'app du bunker, ou le bouton dans l'Outbox du jeu.
+L'onglet **Rewards wallet** sur la page et l'app du bunker, ou le bouton dans le terminal Rewards du jeu.
 
 ### Coller l'adresse de votre wallet
 L'adresse publique du wallet Solana qui détient vos $BBLX, puis cochez "I understand this is for good".
