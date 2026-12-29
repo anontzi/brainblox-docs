@@ -18,7 +18,7 @@
 
 - **游戏内的 open relay**：在游戏的 bunker 里加入 Vault 终端，使用的就是 bunker 页面上已上线的同一个 vault。[工作原理](../openrelay/)
 - **BloxVault v2**：每个订单都需要两个签名，一个来自你的 Solana wallet，一个来自你的 ML-DSA-44 密钥。它已在 mainnet 上线且不可更改（upgrade authority 已撤销），其规则已在 Lean 中建模，10 SOL 的 [bounty](https://brainblox.world/bounty) 已开放。下一步：USDC 和 swap，我们也在探索用 Helius (Rings) 做私密存取款。现有的 vault 继续运行，不作改动。 [GitHub](https://github.com/anontzi/bloxvault-bounty)
-- **Card hunt** 限时活动：在游戏中寻找隐藏的真实评级卡牌（包括 Pokémon 卡牌，以 Solana NFT 形式持有），并用离线 ML-DSA-44 签名领取。免费参加，完整规则会在开始前公布。与 Pokémon 无关联，也未获其认可。
+- **Card hunt** 限时活动，即将推出，目前内部测试中：真实的评级收藏卡（包括 Pokémon 卡牌）以 Solana NFT 形式持有，并隐藏在游戏中。集齐某张卡的字母 B R A I N B L O X 即可赢得该卡。需要持有 150 万枚 $BBLX。无需连接钱包：粘贴你的地址，卡牌就会发送到该地址。完整规则会在开始前公布。与 Pokémon 无关联，也未获其认可。
 - **私密存入和取出**，使用 Privacy Cash：每个 vault 使用新的 wallet，资金通过资金池进出，不会直接从你的主 wallet 转入或转出。设计和第一个模块已完成；下一步用真实 SOL 测试。未经审计。
 - bunker 里的 **CHECK 终端**。[预览](../developers/check-terminal)
 

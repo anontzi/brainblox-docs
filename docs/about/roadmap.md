@@ -18,7 +18,7 @@
 
 - **Open relay in the game**: a Vault terminal in the game's bunker, for the same vault that is live on the bunker page. [How it works](../openrelay/)
 - **BloxVault v2**: every order needs two signatures, your Solana wallet's and your ML-DSA-44 key's. It is live on mainnet and final (the upgrade authority is revoked), its rules are modelled in Lean, and the 10 SOL [bounty](https://brainblox.world/bounty) is open. Next: USDC and swaps, and we are exploring Helius (Rings) for private deposits and withdrawals. Today's vault stays live and unchanged. [GitHub](https://github.com/anontzi/bloxvault-bounty)
-- **Card hunt**, a limited event: find real graded trading cards, including Pokémon cards, held as NFTs on Solana, hidden in the game, and claim one with an offline ML-DSA-44 signature. Free to join. The full rules come before it starts. Not affiliated with or endorsed by Pokémon.
+- **Card hunt**, a limited event, coming soon and in internal testing: real graded trading cards, including Pokémon cards, held as NFTs on Solana, hidden in the game. Collect the letters B R A I N B L O X of a card to win it. You need to hold 1.5M $BBLX. No wallet connect: you paste your address and the card is sent there. The full rules come before it starts. Not affiliated with or endorsed by Pokémon.
 - **Private deposits and withdrawals** with Privacy Cash: each vault gets a new wallet, and money goes in and out through the pool, never straight from or to your main wallet. Design and a first module are done; next a test with real SOL. Not audited.
 - **CHECK terminal** in the bunker. [Preview](../developers/check-terminal)
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-29
+
+- Roadmap, six languages: corrected the card hunt. It is won by collecting letters, needs 1.5M $BBLX, and is coming soon. It does not use an ML-DSA-44 signature and is not free to join.
+
 ## 2026-12-28
 
 - New Bounty page (Open relay section) in all six languages: the 10 SOL BloxVault v2 bounty is open with no end date, the vault and program addresses, the rules, why the program is final (upgrade authority revoked), and what the Lean model and the 70 tests do and do not cover.
