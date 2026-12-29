@@ -1,32 +1,20 @@
-# 三个大脑
+# 几个大脑
 
-<p class="sub">三个 AI 模型，都在 Solana 上。在浏览器里玩时你选择其中一个；世界由它的字节构成。</p>
+<p class="sub">游戏由我们自己的聊天模型驱动。另外三个模型存放在 Solana 上。</p>
 
-<Fig src="/img/models-section.webp" caption="brainblox.world 上的三个大脑：Q404 在 mainnet，Lite 和 Core 在 Edgenet，Core 也在 devnet。" />
+## Q404 Spark
+
+我们自己的模型，由 Brainblox 从零训练：1040 万参数，文件 20 MB，在浏览器里用纯 JavaScript 运行。它能回答关于 Brainblox 的问题，认识加密领域的知名人物，不知道时会直说，也能读取 swap 订单。仅支持英语。它非常小：可能出错，拼写错误也可能让它理解偏。**它还没有上链。**
+
+浏览器版、终端版游戏以及地堡里的 Assistant 都使用它。
 
 ## Brainblox Q404-0.1 <span class="pill live">mainnet</span>
 
-我们自己的模型，只训练来读懂 swap 请求。它把 `turn half a sol into usdc pls` 这样的自由说法变成 `swap 0.5 SOL to USDC` 这样的命令，并判断一条消息的用途：swap、帮助、显示 order、清空、检查、token 列表，或其他。
+我们只用来读取 swap 订单的模型：3.8 MB，以 5,218 笔 memo 交易存在 Solana 主网，清单用 ML-DSA-44 签名。Spark 读不出的订单由它兜底，也发布在 [npm 和 Hugging Face](../developers/q404)。
 
-| | |
-|---|---|
-| 文件 | `q404.bin`，3.77 MB |
-| 参数 | 3,622,255（int8，每行一个缩放值） |
-| 运行于 | `q404.js`，纯 JavaScript，每条消息约 10 ms，在你的设备上 |
-| 准确率 | 2,000 条预留测试消息中 96.4% 完全正确 |
-| 链上 | Solana mainnet，5,218 笔 memo 交易，manifest 由 ML-DSA-44 签名 |
-| 许可证 | Apache-2.0，保留 NOTICE 文件和署名 |
+## Solana 上的开放模型
 
-这个模型只提供建议：它读到的内容会经过和手动输入命令相同的严格解析器，在你亲自签名之前什么都不会被签名。在游戏里，它的世界大约是其他两个的三分之一大小，每个方块都链接到它在 Solscan 上的 mainnet 交易。
+- **Lite** <span class="pill">Edgenet</span>: SmolLM2-135M，105.5 MB，25,746 个分片，在 Edgenet 上。也是 [Minecraft 地图](../developers/minecraft)。
+- **Core** <span class="pill">Edgenet</span> <span class="pill devnet">devnet</span>: Qwen3.5-0.8B，533 MB，130,010 个分片，在 Edgenet 上，也在 devnet 上，由我们的程序逐片验证 ML-DSA-44 签名。
 
-## Lite：SmolLM2-135M <span class="pill">Edgenet</span>
-
-105.5 MB，共 25,746 块。加载快，占用内存少；聊天回答简短，使用英文。浏览器和手机上的最佳选择。它也是 [Minecraft 地图](../developers/minecraft)。
-
-## Core：Qwen3.5-0.8B <span class="pill">Edgenet</span> <span class="pill devnet">devnet</span>
-
-Edgenet 上 533 MB，共 130,010 块。更聪明的 AI，但需要大约 1 GB 内存，所以在手机上可能很慢，甚至导致标签页关闭。终端版始终使用这个模型。它也正在上传到 devnet，在那里由我们自己的程序在链上校验每一块的 ML-DSA-44 签名。
-
-## 聊着天就能 swap
-
-在 Lite 和 Core 中，Q404 会先在你的设备上读取每条消息。swap order 会交给 order 助手并走完整个 swap 流程；其他消息交给语言模型。见 [与 AI 聊天](../play/chat)。
+两者都从[终端](./terminal)运行。

@@ -1,6 +1,6 @@
 # Main dari terminal
 
-<p class="sub">Satu arahan menjalankan permainan dan model penuh di komputer anda sendiri, di macOS atau Linux.</p>
+<p class="sub">Satu arahan menjalankan permainan dengan Q404 Spark pada komputer anda sendiri, di macOS atau Linux.</p>
 
 <div class="steps">
 
@@ -10,19 +10,21 @@
 curl -fsSL https://brainblox.world/play.sh | bash
 ```
 
-Ia perlukan Node.js 20 atau lebih baharu. Di Mac, ia memasang llama.cpp dengan Homebrew.
-
-### Tunggu muat turun
-Ia meletakkan permainan dalam `~/brainblox`, memuat turun model sekali (533 MB, Core) dan membuka `http://localhost:8000`.
+Ia memerlukan Node.js 20 atau lebih baharu. Permainan diletakkan di `~/brainblox` dan membuka `http://localhost:8000`.
 
 ### Matikan internet
-Sebelum permainan bermula, ia meminta anda pergi ke luar talian, sama seperti dalam pelayar.
+Sebelum permainan bermula ia meminta anda pergi luar talian, sama seperti dalam pelayar.
 
 ### Guna kunci yang sama
-Versi terminal mempunyai storannya sendiri, jadi ia bermula tanpa kunci. Tekan **I have 24 words** dan taip perkataan kunci yang anda sudah gunakan. Lihat [Kunci yang sama di mana-mana](../key/same-key).
+Versi terminal mempunyai storan sendiri, jadi ia bermula tanpa kunci. Tekan **I have 24 words** dan taip perkataan kunci yang sudah anda guna. Lihat [Kunci sama di mana-mana](../key/same-key).
 
 </div>
 
-::: info Akan datang
-Memilih Q404, Lite atau Core dari arahan dan terminal CHECK belum aktif. Kedua-duanya tersenarai dalam [roadmap](../about/roadmap).
-:::
+## Atau jalankan model terbuka
+
+Core dan Lite berjalan dengan llama.cpp (pada Mac skrip memasangnya dengan Homebrew). Model dimuat turun sekali sahaja.
+
+```sh
+curl -fsSL https://brainblox.world/play-llm.sh | bash            # Core: Qwen3.5-0.8B, 533 MB
+curl -fsSL https://brainblox.world/play-llm.sh | bash -s lite    # Lite: SmolLM2-135M, 105 MB
+```

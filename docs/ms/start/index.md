@@ -8,12 +8,13 @@
 
 Brainblox memotong fail model AI (GGUF) kepada kepingan dan meletakkan setiap kepingan di Solana, setiap satu ditandatangani dengan **ML-DSA-44**, tandatangan pasca-kuantum yang diseragamkan oleh NIST (FIPS 204). Dalam permainan, model itu menjadi dunia di mana **satu blok = satu bait**. Model yang sama sentiasa membina dunia yang sama.
 
-Sembang berjalan di peranti anda sendiri: permainan membina semula model dari rantaian, menyemaknya, memuatkannya, kemudian meminta anda mematikan internet.
+Sembang berjalan pada peranti anda: permainan memuatkan Q404 Spark, menyemak cap jarinya, kemudian meminta anda mematikan internet.
 
 ## Apa yang ada on-chain
 
 | | Di mana | Apa |
 |---|---|---|
+| **Q404 Spark** | Belum on-chain | Model sembang kami 20 MB, berjalan dalam permainan dan bunker |
 | **Brainblox Q404-0.1** | Solana mainnet | Model kami sendiri bersaiz 3.8 MB, 5,218 transaksi memo dan manifest yang ditandatangani dengan kunci ML-DSA-44 kami |
 | **Lite** (SmolLM2-135M) | Solana Edgenet | 105.5 MB dalam 25,746 kepingan |
 | **Core** (Qwen3.5-0.8B) | Solana Edgenet | 533 MB dalam 130,010 kepingan |
@@ -24,7 +25,7 @@ Lebih lanjut dalam [Tiga otak](./brains) dan [Bukti on-chain](../developers/on-c
 ## Apa yang boleh anda buat
 
 <div class="cards">
-  <a class="card" href="./browser"><span class="ico">🌐</span><b>Main dalam pelayar</b><span class="d">Tiada pemasangan. Pilih otak dan main.</span></a>
+  <a class="card" href="./browser"><span class="ico">🌐</span><b>Main dalam pelayar</b><span class="d">Tanpa pemasangan. Spark dimuatkan dan anda main.</span></a>
   <a class="card" href="./terminal"><span class="ico">💻</span><b>Main dari terminal</b><span class="d">Satu arahan, model penuh di komputer anda.</span></a>
   <a class="card" href="../bunker/"><span class="ico">🏚️</span><b>Swap dari bunker</b><span class="d">Order ditandatangani di luar talian dengan kunci ML-DSA anda.</span></a>
   <a class="card" href="../openrelay/"><span class="ico">🔐</span><b>Vault open relay</b><span class="d">Di devnet: vault yang hanya boleh digerakkan oleh kunci anda.</span></a>

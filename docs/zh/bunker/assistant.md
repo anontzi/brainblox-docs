@@ -1,6 +1,6 @@
 # Assistant
 
-<p class="sub">一个用于 swap order 的聊天。用你自己的话说；Brainblox Q404-0.1 在断网状态下在你的设备上读懂它。</p>
+<p class="sub">在你自己设备上、断网运行的聊天。Q404 Spark 负责对话和读取 swap 订单；Q404-0.1 作为后备。</p>
 
 ## 它如何理解你
 

@@ -1,6 +1,6 @@
 # Jugar desde la terminal
 
-<p class="sub">Un comando ejecuta el juego y el modelo completo en tu propio ordenador, en macOS o Linux.</p>
+<p class="sub">Un comando ejecuta el juego con Q404 Spark en tu propio ordenador, en macOS o Linux.</p>
 
 <div class="steps">
 
@@ -10,10 +10,7 @@
 curl -fsSL https://brainblox.world/play.sh | bash
 ```
 
-Necesita Node.js 20 o superior. En Mac instala llama.cpp con Homebrew.
-
-### Espera la descarga
-Pone el juego en `~/brainblox`, descarga el modelo una vez (533 MB, Core) y abre `http://localhost:8000`.
+Necesita Node.js 20 o superior. Pone el juego en `~/brainblox` y abre `http://localhost:8000`.
 
 ### Apaga internet
 Antes de empezar la partida te pide desconectarte, igual que en el navegador.
@@ -23,6 +20,11 @@ La versión de terminal tiene su propio almacenamiento, así que empieza sin cla
 
 </div>
 
-::: info Próximamente
-Elegir Q404, Lite o Core desde el comando y la terminal CHECK aún no están activos. Están en el [roadmap](../about/roadmap).
-:::
+## O ejecuta un modelo abierto
+
+Core y Lite corren con llama.cpp (en Mac el script lo instala con Homebrew). El modelo se descarga una sola vez.
+
+```sh
+curl -fsSL https://brainblox.world/play-llm.sh | bash            # Core: Qwen3.5-0.8B, 533 MB
+curl -fsSL https://brainblox.world/play-llm.sh | bash -s lite    # Lite: SmolLM2-135M, 105 MB
+```

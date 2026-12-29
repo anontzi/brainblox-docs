@@ -1,6 +1,6 @@
 # Assistant
 
-<p class="sub">Un chat pour les orders de swap. Dites-le avec vos mots ; Brainblox Q404-0.1 le lit sur votre appareil, internet coupé.</p>
+<p class="sub">Un chat sur votre appareil, internet coupé. Q404 Spark discute et lit les ordres de swap ; Q404-0.1 prend le relais.</p>
 
 ## Comment il vous lit
 

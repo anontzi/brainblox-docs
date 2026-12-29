@@ -1,6 +1,6 @@
 # Assistant
 
-<p class="sub">A chat for swap orders. Say it in your own words; Brainblox Q404-0.1 reads it on your device, with the internet off.</p>
+<p class="sub">A chat on your own device, with the internet off. Q404 Spark talks and reads swap orders; Q404-0.1 is the backup.</p>
 
 ## How it reads you
 

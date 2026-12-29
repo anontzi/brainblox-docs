@@ -8,12 +8,13 @@
 
 Brainblox découpe un fichier de modèle d'IA (un GGUF) en morceaux et met chaque morceau sur Solana, chacun signé avec **ML-DSA-44**, une signature post-quantique standardisée par le NIST (FIPS 204). Dans le jeu, ce modèle devient un monde où **un bloc = un octet**. Le même modèle construit toujours le même monde.
 
-Le chat tourne sur votre appareil : le jeu reconstruit le modèle depuis la chaîne, le vérifie, le charge, puis vous demande de couper internet.
+Le chat tourne sur votre appareil : le jeu charge Q404 Spark, vérifie son empreinte, puis vous demande de couper internet.
 
 ## Ce qui est on-chain
 
 | | Où | Quoi |
 |---|---|---|
+| **Q404 Spark** | Pas encore on-chain | Notre modèle de chat de 20 Mo, dans le jeu et le bunker |
 | **Brainblox Q404-0.1** | Solana mainnet | Notre propre modèle de 3,8 Mo, 5 218 transactions memo et un manifest signé avec notre clé ML-DSA-44 |
 | **Lite** (SmolLM2-135M) | Solana Edgenet | 105,5 Mo en 25 746 morceaux |
 | **Core** (Qwen3.5-0.8B) | Solana Edgenet | 533 Mo en 130 010 morceaux |
@@ -24,7 +25,7 @@ Plus de détails dans [Les trois cerveaux](./brains) et [Preuves on-chain](../de
 ## Ce que vous pouvez faire
 
 <div class="cards">
-  <a class="card" href="./browser"><span class="ico">🌐</span><b>Jouer dans le navigateur</b><span class="d">Rien à installer. Choisissez un cerveau et jouez.</span></a>
+  <a class="card" href="./browser"><span class="ico">🌐</span><b>Jouer dans le navigateur</b><span class="d">Sans installation. Spark se charge et vous jouez.</span></a>
   <a class="card" href="./terminal"><span class="ico">💻</span><b>Jouer depuis le terminal</b><span class="d">Une commande, le modèle complet sur votre ordinateur.</span></a>
   <a class="card" href="../bunker/"><span class="ico">🏚️</span><b>Swap depuis le bunker</b><span class="d">Des orders signés hors ligne avec votre clé ML-DSA.</span></a>
   <a class="card" href="../openrelay/"><span class="ico">🔐</span><b>Vault open relay</b><span class="d">Sur devnet : un vault que seule votre clé peut déplacer.</span></a>

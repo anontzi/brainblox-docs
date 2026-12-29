@@ -1,6 +1,6 @@
 # Assistant
 
-<p class="sub">Sembang untuk order swap. Sebutnya dengan perkataan anda sendiri; Brainblox Q404-0.1 membacanya di peranti anda, dengan internet dimatikan.</p>
+<p class="sub">Sembang pada peranti anda sendiri, dengan internet dimatikan. Q404 Spark berbual dan membaca order swap; Q404-0.1 ialah sandaran.</p>
 
 ## Bagaimana ia membaca anda
 
