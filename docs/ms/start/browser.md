@@ -8,7 +8,7 @@
 Pergi ke [brainblox.world](https://brainblox.world) dan tekan **Run in this browser**.
 
 ### Biar Spark dimuatkan
-Halaman memuat turun Q404 Spark (20 MB), menyemak sha256-nya dan membina dunia daripada bait-baitnya. Spark belum on-chain, jadi bloknya tiada transaksi.
+Halaman memuat turun Q404 Spark (20 MB), menyemak sha256-nya dan membina dunia daripada bait-baitnya. Spark ada di Solana mainnet, jadi setiap blok memaut ke transaksinya.
 
 <Fig src="/img/spark-setup.webp" caption="Spark sudah sedia." />
 

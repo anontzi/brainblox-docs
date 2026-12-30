@@ -14,11 +14,11 @@ The chat runs on your own device: the game loads Q404 Spark, checks its fingerpr
 
 | | Where | What |
 |---|---|---|
-| **Q404 Spark** | Not on chain yet | Our own 20 MB chat model, runs in the game and the bunker |
+| **Q404 Spark** | Solana mainnet | Our own 20 MB chat model, 28,928 pieces and a [manifest](https://solscan.io/tx/4DBidzepqGgMdAo9KCSnyTz3a32T6oXzKRNikyQCPNecj9nG1n4iwQm83QaqkjH6y9MHF522hJUjj4gS8JQ6Jfoq), runs in the game and the bunker |
 | **Brainblox Q404-0.1** | Solana mainnet | Our own 3.8 MB model, 5,218 memo transactions and a manifest signed with our ML-DSA-44 key |
 | **Lite** (SmolLM2-135M) | Solana Edgenet | 105.5 MB in 25,746 pieces |
 | **Core** (Qwen3.5-0.8B) | Solana Edgenet | 533 MB in 130,010 pieces |
-| **Core on devnet** | Solana devnet | Uploading: 380,370 pieces, each refused on chain unless its ML-DSA-44 signature verifies |
+| **Core on devnet** | Solana devnet | All 380,370 pieces are up, each refused on chain unless its ML-DSA-44 signature verifies |
 
 More on each one in [The three brains](./brains) and [On-chain proofs](../developers/on-chain).
 

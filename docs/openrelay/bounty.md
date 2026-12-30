@@ -13,6 +13,10 @@ Every BloxVault v2 order needs two signatures: the owner wallet's (Ed25519) and 
 | Owner wallet (public key) | `WcRXhMLwqH4tmvGCPmtzHXVVU2YyFmVdqySaiLimehY` |
 | Prize | 10 SOL, and it keeps growing over time while nobody has taken it |
 
+## TAO vault
+
+A second bounty vault, for TAO, runs on the same program: [`3YeJhEvd…5ZDTD`](https://solscan.io/account/3YeJhEvdknfY1fhVaQNQTAjmvs94EfvPGDmgxsT5ZDTD). Its owner wallet key is published too, on the [bounty page](https://brainblox.world/bounty).
+
 ## Final, and checkable
 
 The program's upgrade authority is revoked, so nobody, us included, can change it. Check it yourself with `node sdk/immutable.mjs B1CSGUVFDyKT6guzH5MbcDFk8bVv2PLmW8dHxtsxJJVK`, which reads it from the chain and fails while someone can still replace the program. The build is verified against the public source.

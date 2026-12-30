@@ -4,7 +4,7 @@
 
 ## Q404 Spark
 
-Nuestro propio modelo, entrenado desde cero por Brainblox: 10,4 millones de parámetros, un archivo de 20 MB, JavaScript puro en el navegador. Responde preguntas sobre Brainblox, nombra a personas conocidas del mundo cripto, dice cuando no sabe y lee orders de swap. Solo en inglés. Es muy pequeño: puede equivocarse, y las erratas pueden confundirlo. **Todavía no está on-chain.**
+Nuestro propio modelo, entrenado desde cero por Brainblox: 10,4 millones de parámetros, un archivo de 20 MB, JavaScript puro en el navegador. Responde preguntas sobre Brainblox, nombra a personas conocidas del mundo cripto, dice cuando no sabe y lee orders de swap. Solo en inglés. Es muy pequeño: puede equivocarse, y las erratas pueden confundirlo. **En Solana mainnet** en 28.928 piezas, con un [manifest](https://solscan.io/tx/4DBidzepqGgMdAo9KCSnyTz3a32T6oXzKRNikyQCPNecj9nG1n4iwQm83QaqkjH6y9MHF522hJUjj4gS8JQ6Jfoq).
 
 Lo usan el juego en el navegador y en la terminal, y el Assistant del bunker.
 

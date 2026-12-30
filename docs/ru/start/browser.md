@@ -8,7 +8,7 @@
 Зайдите на [brainblox.world](https://brainblox.world) и нажмите **Run in this browser**.
 
 ### Дождитесь загрузки Spark
-Страница скачивает Q404 Spark (20 МБ), проверяет sha256 и строит мир из его байтов. Spark пока нет on-chain, поэтому у его блоков нет транзакций.
+Страница скачивает Q404 Spark (20 МБ), проверяет sha256 и строит мир из его байтов. Spark уже в Solana mainnet, поэтому каждый блок ведёт к своей транзакции.
 
 <Fig src="/img/spark-setup.webp" caption="Spark готов." />
 

@@ -4,7 +4,7 @@
 
 ## Q404 Spark
 
-我们自己的模型，由 Brainblox 从零训练：1040 万参数，文件 20 MB，在浏览器里用纯 JavaScript 运行。它能回答关于 Brainblox 的问题，认识加密领域的知名人物，不知道时会直说，也能读取 swap 订单。仅支持英语。它非常小：可能出错，拼写错误也可能让它理解偏。**它还没有上链。**
+我们自己的模型，由 Brainblox 从零训练：1040 万参数，文件 20 MB，在浏览器里用纯 JavaScript 运行。它能回答关于 Brainblox 的问题，认识加密领域的知名人物，不知道时会直说，也能读取 swap 订单。仅支持英语。它非常小：可能出错，拼写错误也可能让它理解偏。**已在 Solana 主网**，共 28,928 块，附[清单](https://solscan.io/tx/4DBidzepqGgMdAo9KCSnyTz3a32T6oXzKRNikyQCPNecj9nG1n4iwQm83QaqkjH6y9MHF522hJUjj4gS8JQ6Jfoq)。
 
 浏览器版、终端版游戏以及地堡里的 Assistant 都使用它。
 

@@ -14,11 +14,11 @@ Sembang berjalan pada peranti anda: permainan memuatkan Q404 Spark, menyemak cap
 
 | | Di mana | Apa |
 |---|---|---|
-| **Q404 Spark** | Belum on-chain | Model sembang kami 20 MB, berjalan dalam permainan dan bunker |
+| **Q404 Spark** | Solana mainnet | Model sembang kami 20 MB, 28,928 kepingan dan satu [manifest](https://solscan.io/tx/4DBidzepqGgMdAo9KCSnyTz3a32T6oXzKRNikyQCPNecj9nG1n4iwQm83QaqkjH6y9MHF522hJUjj4gS8JQ6Jfoq), berjalan dalam permainan dan bunker |
 | **Brainblox Q404-0.1** | Solana mainnet | Model kami sendiri bersaiz 3.8 MB, 5,218 transaksi memo dan manifest yang ditandatangani dengan kunci ML-DSA-44 kami |
 | **Lite** (SmolLM2-135M) | Solana Edgenet | 105.5 MB dalam 25,746 kepingan |
 | **Core** (Qwen3.5-0.8B) | Solana Edgenet | 533 MB dalam 130,010 kepingan |
-| **Core di devnet** | Solana devnet | Sedang dimuat naik: 380,370 kepingan, setiap satu ditolak on-chain jika tandatangan ML-DSA-44nya tidak sah |
+| **Core di devnet** | Solana devnet | Kesemua 380,370 kepingan telah dimuat naik; setiap satu ditolak on-chain jika tandatangan ML-DSA-44nya tidak sah |
 
 Lebih lanjut dalam [Tiga otak](./brains) dan [Bukti on-chain](../developers/on-chain).
 

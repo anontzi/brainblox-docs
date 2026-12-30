@@ -40,7 +40,7 @@ sidebar: false
 <Tab>
 
 <div class="cards">
-  <a class="card" href="./openrelay/"><span class="tag">devnet</span><b>Как это работает</b><span class="d">Vault, который может двигать только ваш ключ ML-DSA, и order, которые может отправить кто угодно.</span></a>
+  <a class="card" href="./openrelay/"><span class="tag">mainnet</span><b>Как это работает</b><span class="d">Vault, который может двигать только ваш ключ ML-DSA, и order, которые может отправить кто угодно.</span></a>
   <a class="card" href="./openrelay/vaults"><span class="tag">один раз</span><b>Vaults</b><span class="d">Создайте, пополните один раз, закройте и верните депозит.</span></a>
   <a class="card" href="./openrelay/yard"><span class="tag">заработок</span><b>Yard open relay</b><span class="d">Исполняйте чужие подписанные order своим wallet и получайте их fee.</span></a>
 </div>

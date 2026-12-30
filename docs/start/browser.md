@@ -8,7 +8,7 @@
 Go to [brainblox.world](https://brainblox.world) and press **Run in this browser**.
 
 ### Let Spark load
-The page downloads Q404 Spark (20 MB), checks its sha256 and builds the world from its bytes. Spark is not on chain yet, so its blocks have no transaction.
+The page downloads Q404 Spark (20 MB), checks its sha256 and builds the world from its bytes. Spark is on Solana mainnet, so every block links to its transaction.
 
 <Fig src="/img/spark-setup.webp" caption="Spark is ready." />
 

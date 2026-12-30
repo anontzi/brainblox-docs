@@ -13,6 +13,10 @@ Setiap order BloxVault v2 memerlukan dua tandatangan: wallet pemilik (Ed25519) d
 | Wallet pemilik (kunci awam) | `WcRXhMLwqH4tmvGCPmtzHXVVU2YyFmVdqySaiLimehY` |
 | Hadiah | 10 SOL, dan ia terus bertambah dari semasa ke semasa selagi tiada siapa mengambilnya |
 
+## Vault TAO
+
+Vault bounty kedua, untuk TAO, berjalan pada program yang sama: [`3YeJhEvd…5ZDTD`](https://solscan.io/account/3YeJhEvdknfY1fhVaQNQTAjmvs94EfvPGDmgxsT5ZDTD). Kunci wallet pemiliknya juga diterbitkan, di [halaman bounty](https://brainblox.world/bounty).
+
 ## Muktamad dan boleh disemak
 
 Upgrade authority program telah dibatalkan, jadi tiada sesiapa, termasuk kami, boleh mengubahnya. Semak sendiri dengan `node sdk/immutable.mjs B1CSGUVFDyKT6guzH5MbcDFk8bVv2PLmW8dHxtsxJJVK`, yang membacanya dari rantaian dan gagal selagi ada orang yang masih boleh menggantikan program. Binaan disahkan terhadap kod sumber awam.

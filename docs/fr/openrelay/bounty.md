@@ -13,6 +13,10 @@ Chaque order BloxVault v2 demande deux signatures : celle du wallet propriétair
 | Wallet propriétaire (clé publique) | `WcRXhMLwqH4tmvGCPmtzHXVVU2YyFmVdqySaiLimehY` |
 | Prix | 10 SOL, et la somme continue de grandir tant que personne ne l'a prise |
 
+## Vault TAO
+
+Un second vault de bounty, pour le TAO, tourne sur le même programme : [`3YeJhEvd…5ZDTD`](https://solscan.io/account/3YeJhEvdknfY1fhVaQNQTAjmvs94EfvPGDmgxsT5ZDTD). La clé de son wallet propriétaire est elle aussi publiée, sur la [page du bounty](https://brainblox.world/bounty).
+
 ## Définitif et vérifiable
 
 L'upgrade authority du programme est révoquée : personne, nous compris, ne peut le modifier. Vérifiez-le vous-même avec `node sdk/immutable.mjs B1CSGUVFDyKT6guzH5MbcDFk8bVv2PLmW8dHxtsxJJVK`, qui lit l'état sur la chaîne et échoue tant que quelqu'un peut encore remplacer le programme. Le build est vérifié par rapport au code source public.

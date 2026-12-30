@@ -14,11 +14,11 @@ El chat corre en tu dispositivo: el juego carga Q404 Spark, comprueba su huella 
 
 | | Dónde | Qué |
 |---|---|---|
-| **Q404 Spark** | Todavía no on-chain | Nuestro modelo de chat de 20 MB, corre en el juego y en el bunker |
+| **Q404 Spark** | Solana mainnet | Nuestro modelo de chat de 20 MB, 28.928 piezas y un [manifest](https://solscan.io/tx/4DBidzepqGgMdAo9KCSnyTz3a32T6oXzKRNikyQCPNecj9nG1n4iwQm83QaqkjH6y9MHF522hJUjj4gS8JQ6Jfoq), corre en el juego y en el bunker |
 | **Brainblox Q404-0.1** | Solana mainnet | Nuestro propio modelo de 3,8 MB, 5.218 transacciones memo y un manifest firmado con nuestra clave ML-DSA-44 |
 | **Lite** (SmolLM2-135M) | Solana Edgenet | 105,5 MB en 25.746 piezas |
 | **Core** (Qwen3.5-0.8B) | Solana Edgenet | 533 MB en 130.010 piezas |
-| **Core en devnet** | Solana devnet | Subiendo: 380.370 piezas, cada una rechazada on-chain si su firma ML-DSA-44 no es válida |
+| **Core en devnet** | Solana devnet | Las 380.370 piezas están subidas; cada una se rechaza on-chain si su firma ML-DSA-44 no es válida |
 
 Más sobre cada uno en [Los tres cerebros](./brains) y [Pruebas on-chain](../developers/on-chain).
 

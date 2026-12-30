@@ -8,7 +8,7 @@
 访问 [brainblox.world](https://brainblox.world)，点击 **Run in this browser**。
 
 ### 等待 Spark 加载
-页面下载 Q404 Spark（20 MB），校验 sha256，并用它的字节构建世界。Spark 还没有上链，所以它的方块没有对应交易。
+页面下载 Q404 Spark（20 MB），校验 sha256，并用它的字节构建世界。Spark 已在 Solana 主网，每个方块都链接到它的交易。
 
 <Fig src="/img/spark-setup.webp" caption="Spark 已就绪。" />
 

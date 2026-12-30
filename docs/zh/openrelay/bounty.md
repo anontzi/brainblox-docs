@@ -13,6 +13,10 @@
 | 所有者 wallet（公钥） | `WcRXhMLwqH4tmvGCPmtzHXVVU2YyFmVdqySaiLimehY` |
 | 奖金 | 10 SOL，只要没人取走，它会随时间继续增加 |
 
+## TAO vault
+
+第二个赏金 vault（用于 TAO）运行在同一个程序上：[`3YeJhEvd…5ZDTD`](https://solscan.io/account/3YeJhEvdknfY1fhVaQNQTAjmvs94EfvPGDmgxsT5ZDTD)。它的所有者钱包密钥同样公开在[赏金页面](https://brainblox.world/bounty)上。
+
 ## 不可更改，且可自行验证
 
 程序的 upgrade authority 已撤销，所以包括我们在内，没有人能修改它。你可以自己用 `node sdk/immutable.mjs B1CSGUVFDyKT6guzH5MbcDFk8bVv2PLmW8dHxtsxJJVK` 检查，它会从链上读取状态，只要还有人能替换程序就会报错。构建已对照公开源码验证。

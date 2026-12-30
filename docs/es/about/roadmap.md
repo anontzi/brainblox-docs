@@ -4,12 +4,14 @@
 
 ## Activo
 
+- **Q404 Spark en Solana mainnet**: nuestro modelo de chat de 20 MB, 28.928 piezas; cada bloque del juego enlaza a su transacción.
+- **Card hunt**, un evento limitado, activo hasta el 2 de enero de 2027, 13:26 UTC: 20 cartas coleccionables reales y graduadas, incluidas cartas Pokémon, en forma de NFT en Solana y escondidas en el juego. Reúne las letras B R A I N B L O X de una carta para ganarla. Necesitas tener 1,5 millones de $BBLX. No se conecta ninguna wallet: pegas tu dirección y la carta se envía allí. [Jugar](https://brainblox.world/play.html). Sin afiliación con Pokémon ni respaldo suyo.
 - Jugar en el navegador y desde la terminal, con los tres cerebros on-chain
 - Entrada post-cuántica con una clave ML-DSA-44 y PIN, misiones firmadas, XP y el leaderboard
 - El bunker: swap en el juego, en brainblox.world/bunker y como app propia, con el Assistant
 - Brainblox Q404-0.1 en mainnet, npm y Hugging Face
 - **BloxVault en Solana mainnet**: guarda SOL, USDC y $BBLX, envía, haz swaps con Jupiter y cierra desde brainblox.world/bunker, con un [open relay](../openrelay/) que cualquiera puede ejecutar
-- **BloxVault v2**: cada orden necesita dos firmas, la de tu wallet de Solana y la de tu clave ML-DSA-44. Activo en mainnet y definitivo, con el [bounty](https://brainblox.world/bounty) de 10 SOL abierto. Envía SOL y cierra. [GitHub](https://github.com/anontzi/bloxvault-bounty)
+- **BloxVault v2**: cada orden necesita dos firmas, la de tu wallet de Solana y la de tu clave ML-DSA-44. Activo en mainnet y definitivo, con el [bounty](https://brainblox.world/bounty) de 10 SOL abierto. Envía SOL y cierra. [GitHub](https://github.com/anontzi/bloxvault-bounty) Un segundo vault de bounty para TAO funciona con el mismo programa.
 - Teach Q404, el wallet de recompensas y los snapshots
 - Brainblox Lite en Minecraft Java
 - [Lean checks](../developers/lean) por sí solos
@@ -18,8 +20,7 @@
 ## En construcción
 
 - **Open relay en el juego**: una terminal Vault en el bunker del juego, para el mismo vault que ya está activo en la página del bunker. [Cómo funciona](../openrelay/)
-- **BloxVault v3**: la misma puerta de dos firmas, abierta a DeFi. Empieza ahora con perps en Percolator (primero en devnet) y depósitos y retiros privados. v2 no cambia.
-- **Card hunt**, un evento limitado, próximamente y en pruebas internas: cartas coleccionables reales y graduadas, incluidas cartas Pokémon, en forma de NFT en Solana y escondidas en el juego. Reúne las letras B R A I N B L O X de una carta para ganarla. Necesitas tener 1,5 millones de $BBLX. No se conecta ninguna wallet: pegas tu dirección y la carta se envía allí. Las reglas completas saldrán antes de empezar. Sin afiliación con Pokémon ni respaldo suyo.
+- **BloxVault v3**: la misma puerta de dos firmas, abierta a DeFi. Empieza ahora con perps en Percolator y depósitos y retiros privados. v2 no cambia. Código de perps en desarrollo: [brainblox-perps](https://github.com/anontzi/brainblox-perps), probado en local, sin desplegar.
 - **Depósitos y retiros privados** con Privacy Cash: cada vault tiene una wallet nueva, y el dinero entra y sale por el pool, nunca directo desde o hacia tu wallet principal. El diseño y un primer módulo están listos; sigue una prueba con SOL reales. Sin auditar. Llegará a BloxVault v3.
 - **Terminal CHECK** en el bunker. [Adelanto](../developers/check-terminal)
 

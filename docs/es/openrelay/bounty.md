@@ -13,6 +13,10 @@ Cada order de BloxVault v2 necesita dos firmas: la del wallet propietario (Ed255
 | Wallet propietario (clave pública) | `WcRXhMLwqH4tmvGCPmtzHXVVU2YyFmVdqySaiLimehY` |
 | Premio | 10 SOL, y sigue creciendo con el tiempo mientras nadie se lo lleve |
 
+## Vault de TAO
+
+Un segundo vault de bounty, para TAO, funciona con el mismo programa: [`3YeJhEvd…5ZDTD`](https://solscan.io/account/3YeJhEvdknfY1fhVaQNQTAjmvs94EfvPGDmgxsT5ZDTD). La clave de su wallet propietaria también está publicada, en la [página del bounty](https://brainblox.world/bounty).
+
 ## Definitivo y comprobable
 
 La upgrade authority del programa está revocada, así que nadie, nosotros incluidos, puede cambiarlo. Compruébalo tú mismo con `node sdk/immutable.mjs B1CSGUVFDyKT6guzH5MbcDFk8bVv2PLmW8dHxtsxJJVK`, que lo lee de la cadena y falla mientras alguien aún pueda reemplazar el programa. El build está verificado contra el código fuente público.

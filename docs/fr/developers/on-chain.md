@@ -6,10 +6,11 @@
 
 | Modèle | Réseau | Preuve |
 |---|---|---|
+| Q404 Spark | mainnet | 28 928 morceaux de 723 octets, sha256 `cbf89622…1b3be65c8`, [transaction du manifeste](https://solscan.io/tx/4DBidzepqGgMdAo9KCSnyTz3a32T6oXzKRNikyQCPNecj9nG1n4iwQm83QaqkjH6y9MHF522hJUjj4gS8JQ6Jfoq) ; tous les ids dans `q404-spark-txs.json` |
 | Brainblox Q404-0.1 | mainnet | 5 218 transactions memo commençant par "brainblox Q404-0.1" ; [tx du manifest](https://solscan.io/tx/5fhYw9P9RtoXuUikowMg3hkkqe9G8AkadSYB4UYLjoiJokJoxzBPhj4wkYAsrsa2it9ry7AKUKSpGbFbvbwJCYU2) signée avec notre clé ML-DSA-44 ; chaque id dans `q404-txs.json` |
 | Core, Qwen3.5-0.8B Q4_K_M | Edgenet | 130 010 morceaux de 4 096 octets, sha256 `bd258782…121dc517`, [première transaction](https://explorer.solana.com/tx/599e364f3651f0838c143c204d72926e9f9d2d6288bd4ea2d6fd48e6ef76042f?cluster=custom&customUrl=https%3A%2F%2Fedgenet.solana.com) ; chaque id dans `txs.json` |
 | Lite, SmolLM2-135M | Edgenet | 25 746 morceaux, [premier morceau](https://explorer.solana.com/tx/a1e5a951fdf89263d9b96ff078c6ad9af411fdb20b49107fb408ac3f814185f6?cluster=edgenet) ; chaque id dans `txs-lite.json` |
-| Core sur devnet | devnet | upload en cours : 380 370 morceaux de 1 400 octets, chacun refusé on-chain si sa signature ML-DSA-44 n'est pas valide |
+| Core sur devnet | devnet | Les 380 370 morceaux sont en ligne ; chacun est refusé on-chain si sa signature ML-DSA-44 n’est pas valide |
 
 Sur Edgenet, le réseau vérifie lui-même la signature ML-DSA-44 de chaque morceau (SIMD-0759). Sur devnet, qui n'accepte pas encore de payeurs ML-DSA, c'est notre programme qui la vérifie.
 

@@ -4,7 +4,7 @@
 
 ## Q404 Spark
 
-Model kami sendiri, dilatih dari kosong oleh Brainblox: 10.4 juta parameter, fail 20 MB, JavaScript biasa dalam pelayar. Ia menjawab soalan tentang Brainblox, mengenal tokoh terkenal dalam kripto, mengaku bila tidak tahu dan membaca order swap. Bahasa Inggeris sahaja. Ia sangat kecil: boleh tersilap, dan salah taip boleh mengelirukannya. **Ia belum berada on-chain.**
+Model kami sendiri, dilatih dari kosong oleh Brainblox: 10.4 juta parameter, fail 20 MB, JavaScript biasa dalam pelayar. Ia menjawab soalan tentang Brainblox, mengenal tokoh terkenal dalam kripto, mengaku bila tidak tahu dan membaca order swap. Bahasa Inggeris sahaja. Ia sangat kecil: boleh tersilap, dan salah taip boleh mengelirukannya. **Di Solana mainnet** sebagai 28,928 kepingan, dengan satu [manifest](https://solscan.io/tx/4DBidzepqGgMdAo9KCSnyTz3a32T6oXzKRNikyQCPNecj9nG1n4iwQm83QaqkjH6y9MHF522hJUjj4gS8JQ6Jfoq).
 
 Digunakan oleh permainan dalam pelayar dan terminal, serta Assistant di bunker.
 

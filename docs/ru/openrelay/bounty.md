@@ -13,6 +13,10 @@
 | Wallet владельца (публичный ключ) | `WcRXhMLwqH4tmvGCPmtzHXVVU2YyFmVdqySaiLimehY` |
 | Приз | 10 SOL, и сумма продолжает расти со временем, пока её никто не забрал |
 
+## TAO vault
+
+Второй bounty vault, для TAO, работает на той же программе: [`3YeJhEvd…5ZDTD`](https://solscan.io/account/3YeJhEvdknfY1fhVaQNQTAjmvs94EfvPGDmgxsT5ZDTD). Ключ его wallet-владельца тоже опубликован на [странице bounty](https://brainblox.world/bounty).
+
 ## Окончательно и проверяемо
 
 Upgrade authority программы отозвана, поэтому никто, включая нас, не может её изменить. Проверьте сами командой `node sdk/immutable.mjs B1CSGUVFDyKT6guzH5MbcDFk8bVv2PLmW8dHxtsxJJVK`: она читает данные из сети и завершается ошибкой, пока кто-то ещё может заменить программу. Сборка проверена по публичному исходному коду.

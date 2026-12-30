@@ -40,7 +40,7 @@ sidebar: false
 <Tab>
 
 <div class="cards">
-  <a class="card" href="./openrelay/"><span class="tag">devnet</span><b>Fonctionnement</b><span class="d">Un vault que seule votre clé ML-DSA peut déplacer, et des orders que tout le monde peut envoyer.</span></a>
+  <a class="card" href="./openrelay/"><span class="tag">mainnet</span><b>Fonctionnement</b><span class="d">Un vault que seule votre clé ML-DSA peut déplacer, et des orders que tout le monde peut envoyer.</span></a>
   <a class="card" href="./openrelay/vaults"><span class="tag">une fois</span><b>Vaults</b><span class="d">Créez-en un, alimentez-le une fois, fermez-le et récupérez le dépôt.</span></a>
   <a class="card" href="./openrelay/yard"><span class="tag">gagner</span><b>Yard open relay</b><span class="d">Exécutez les orders signés des autres avec votre wallet et gagnez leur fee.</span></a>
 </div>

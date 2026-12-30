@@ -6,10 +6,11 @@
 
 | 模型 | 网络 | 证明 |
 |---|---|---|
+| Q404 Spark | mainnet | 28,928 块，每块 723 字节，sha256 `cbf89622…1b3be65c8`，[清单交易](https://solscan.io/tx/4DBidzepqGgMdAo9KCSnyTz3a32T6oXzKRNikyQCPNecj9nG1n4iwQm83QaqkjH6y9MHF522hJUjj4gS8JQ6Jfoq)；所有 id 在 `q404-spark-txs.json` |
 | Brainblox Q404-0.1 | mainnet | 5,218 笔以 "brainblox Q404-0.1" 开头的 memo 交易；用我们的 ML-DSA-44 密钥签名的 [manifest 交易](https://solscan.io/tx/5fhYw9P9RtoXuUikowMg3hkkqe9G8AkadSYB4UYLjoiJokJoxzBPhj4wkYAsrsa2it9ry7AKUKSpGbFbvbwJCYU2)；所有 id 见 `q404-txs.json` |
 | Core，Qwen3.5-0.8B Q4_K_M | Edgenet | 130,010 块，每块 4,096 字节，sha256 `bd258782…121dc517`，[第一笔交易](https://explorer.solana.com/tx/599e364f3651f0838c143c204d72926e9f9d2d6288bd4ea2d6fd48e6ef76042f?cluster=custom&customUrl=https%3A%2F%2Fedgenet.solana.com)；所有 id 见 `txs.json` |
 | Lite，SmolLM2-135M | Edgenet | 25,746 块，[第一块](https://explorer.solana.com/tx/a1e5a951fdf89263d9b96ff078c6ad9af411fdb20b49107fb408ac3f814185f6?cluster=edgenet)；所有 id 见 `txs-lite.json` |
-| devnet 上的 Core | devnet | 上传中：380,370 块，每块 1,400 字节，ML-DSA-44 签名不通过就会在链上被拒绝 |
+| devnet 上的 Core | devnet | 全部 380,370 块已上传；ML-DSA-44 签名不通过的块会在链上被拒绝 |
 
 在 Edgenet 上，网络本身会校验每块的 ML-DSA-44 签名（SIMD-0759）。devnet 目前还不接受 ML-DSA 付费方，所以由我们的程序来校验。
 

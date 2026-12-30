@@ -14,11 +14,11 @@ Brainblox 把一个 AI 模型文件（GGUF）切成许多小块，把每一块�
 
 | | 位置 | 内容 |
 |---|---|---|
-| **Q404 Spark** | 尚未上链 | 我们 20 MB 的聊天模型，运行在游戏和地堡中 |
+| **Q404 Spark** | Solana mainnet | 我们 20 MB 的聊天模型，28,928 块加一份[清单](https://solscan.io/tx/4DBidzepqGgMdAo9KCSnyTz3a32T6oXzKRNikyQCPNecj9nG1n4iwQm83QaqkjH6y9MHF522hJUjj4gS8JQ6Jfoq)，运行在游戏和地堡中 |
 | **Brainblox Q404-0.1** | Solana mainnet | 我们自己的 3.8 MB 模型，5,218 笔 memo 交易，以及用我们的 ML-DSA-44 密钥签名的 manifest |
 | **Lite**（SmolLM2-135M） | Solana Edgenet | 105.5 MB，共 25,746 块 |
 | **Core**（Qwen3.5-0.8B） | Solana Edgenet | 533 MB，共 130,010 块 |
-| **devnet 上的 Core** | Solana devnet | 上传中：380,370 块，每块的 ML-DSA-44 签名不通过就会在链上被拒绝 |
+| **devnet 上的 Core** | Solana devnet | 全部 380,370 块已上传；ML-DSA-44 签名不通过的块会在链上被拒绝 |
 
 详见 [三个大脑](./brains) 和 [链上证明](../developers/on-chain)。
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-31
+
+- All languages: Q404 Spark is on Solana mainnet, the Card hunt is live, the devnet upload is finished, the TAO bounty vault and new repos are listed.
+
 ## 2026-12-30
 
 - Brains page, all languages: added where to get Q404 Spark (Ollama, Hugging Face, npm) and the commands to run it.

@@ -14,11 +14,11 @@ Le chat tourne sur votre appareil : le jeu charge Q404 Spark, vérifie son empre
 
 | | Où | Quoi |
 |---|---|---|
-| **Q404 Spark** | Pas encore on-chain | Notre modèle de chat de 20 Mo, dans le jeu et le bunker |
+| **Q404 Spark** | Solana mainnet | Notre modèle de chat de 20 Mo, 28 928 morceaux et un [manifeste](https://solscan.io/tx/4DBidzepqGgMdAo9KCSnyTz3a32T6oXzKRNikyQCPNecj9nG1n4iwQm83QaqkjH6y9MHF522hJUjj4gS8JQ6Jfoq), dans le jeu et le bunker |
 | **Brainblox Q404-0.1** | Solana mainnet | Notre propre modèle de 3,8 Mo, 5 218 transactions memo et un manifest signé avec notre clé ML-DSA-44 |
 | **Lite** (SmolLM2-135M) | Solana Edgenet | 105,5 Mo en 25 746 morceaux |
 | **Core** (Qwen3.5-0.8B) | Solana Edgenet | 533 Mo en 130 010 morceaux |
-| **Core sur devnet** | Solana devnet | Upload en cours : 380 370 morceaux, chacun refusé on-chain si sa signature ML-DSA-44 n'est pas valide |
+| **Core sur devnet** | Solana devnet | Les 380 370 morceaux sont en ligne ; chacun est refusé on-chain si sa signature ML-DSA-44 n’est pas valide |
 
 Plus de détails dans [Les trois cerveaux](./brains) et [Preuves on-chain](../developers/on-chain).
 

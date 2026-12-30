@@ -14,11 +14,11 @@ Brainblox разрезает файл модели ИИ (GGUF) на части �
 
 | | Где | Что |
 |---|---|---|
-| **Q404 Spark** | Пока не on-chain | Наша чат-модель на 20 МБ, работает в игре и бункере |
+| **Q404 Spark** | Solana mainnet | Наша чат-модель на 20 МБ, 28 928 частей и [манифест](https://solscan.io/tx/4DBidzepqGgMdAo9KCSnyTz3a32T6oXzKRNikyQCPNecj9nG1n4iwQm83QaqkjH6y9MHF522hJUjj4gS8JQ6Jfoq), работает в игре и бункере |
 | **Brainblox Q404-0.1** | Solana mainnet | Наша собственная модель на 3,8 МБ, 5 218 memo-транзакций и manifest, подписанный нашим ключом ML-DSA-44 |
 | **Lite** (SmolLM2-135M) | Solana Edgenet | 105,5 МБ в 25 746 частях |
 | **Core** (Qwen3.5-0.8B) | Solana Edgenet | 533 МБ в 130 010 частях |
-| **Core в devnet** | Solana devnet | Загружается: 380 370 частей, каждая отклоняется on-chain, если её подпись ML-DSA-44 неверна |
+| **Core в devnet** | Solana devnet | Все 380 370 частей загружены; каждая отклоняется on-chain, если подпись ML-DSA-44 неверна |
 
 Подробнее в [Три мозга](./brains) и [On-chain доказательства](../developers/on-chain).
 

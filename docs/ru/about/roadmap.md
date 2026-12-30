@@ -4,12 +4,14 @@
 
 ## Работает
 
+- **Q404 Spark в Solana mainnet**: наша чат-модель на 20 МБ, 28 928 частей; каждый блок в игре ведёт к своей транзакции.
+- **Card hunt**, ограниченное событие, идёт до 2 января 2027, 13:26 UTC: 20 настоящих коллекционных карт с оценкой, в том числе карты Pokémon, выпущенные как NFT в Solana и спрятанные в игре. Соберите буквы B R A I N B L O X одной карты, чтобы выиграть её. Нужно держать 1,5 млн $BBLX. Подключать кошелёк не нужно: вы вставляете свой адрес, и карта отправляется на него. [Играть](https://brainblox.world/play.html). Не связано с Pokémon и не одобрено им.
 - Игра в браузере и из терминала, с тремя мозгами on-chain
 - Постквантовый вход с ключом ML-DSA-44 и PIN, подписанные миссии, XP и leaderboard
 - Bunker: swap в игре, на brainblox.world/bunker и в отдельном приложении, с Assistant
 - Brainblox Q404-0.1 в mainnet, на npm и Hugging Face
 - **BloxVault в Solana mainnet**: хранить SOL, USDC и $BBLX, отправлять, делать swap через Jupiter и закрывать vault на brainblox.world/bunker, с [open relay](../openrelay/), который может запустить любой
-- **BloxVault v2**: каждому ордеру нужны две подписи: вашего Solana wallet и вашего ключа ML-DSA-44. Работает в mainnet и окончателен, [bounty](https://brainblox.world/bounty) на 10 SOL открыт. Отправляет SOL и закрывает vault. [GitHub](https://github.com/anontzi/bloxvault-bounty)
+- **BloxVault v2**: каждому ордеру нужны две подписи: вашего Solana wallet и вашего ключа ML-DSA-44. Работает в mainnet и окончателен, [bounty](https://brainblox.world/bounty) на 10 SOL открыт. Отправляет SOL и закрывает vault. [GitHub](https://github.com/anontzi/bloxvault-bounty) Второй bounty vault для TAO работает на той же программе.
 - Teach Q404, wallet для наград и снимки
 - Brainblox Lite в Minecraft Java
 - [Lean checks](../developers/lean) как отдельный инструмент
@@ -18,8 +20,7 @@
 ## В разработке
 
 - **Open relay в игре**: терминал Vault в bunker внутри игры, для того же vault, что уже работает на странице bunker. [Как это работает](../openrelay/)
-- **BloxVault v3**: тот же шлюз с двумя подписями, открытый для DeFi. Начинаем с perps на Percolator (сначала devnet) и приватных депозитов и выводов. v2 не меняется.
-- **Card hunt**, ограниченное событие, скоро, идёт внутреннее тестирование: настоящие коллекционные карты с оценкой, в том числе карты Pokémon, выпущенные как NFT в Solana и спрятанные в игре. Соберите буквы B R A I N B L O X одной карты, чтобы выиграть её. Нужно держать 1,5 млн $BBLX. Подключать кошелёк не нужно: вы вставляете свой адрес, и карта отправляется на него. Полные правила выйдут до начала. Не связано с Pokémon и не одобрено им.
+- **BloxVault v3**: тот же шлюз с двумя подписями, открытый для DeFi. Начинаем с perps на Percolator и приватных депозитов и выводов. v2 не меняется. Код perps в разработке: [brainblox-perps](https://github.com/anontzi/brainblox-perps), проверен локально, не задеплоен.
 - **Приватные депозиты и выводы** через Privacy Cash: у каждого vault новый wallet, а деньги входят и выходят через пул, а не напрямую с вашего основного wallet или на него. Дизайн и первый модуль готовы; дальше тест с настоящими SOL. Не проходило аудит. Это войдёт в BloxVault v3.
 - **Терминал CHECK** в bunker. [Превью](../developers/check-terminal)
 
