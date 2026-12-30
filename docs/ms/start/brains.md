@@ -8,6 +8,13 @@ Model kami sendiri, dilatih dari kosong oleh Brainblox: 10.4 juta parameter, fai
 
 Digunakan oleh permainan dalam pelayar dan terminal, serta Assistant di bunker.
 
+Jalankan sendiri: [Ollama](https://ollama.com/brainblox/q404-spark) · [Hugging Face](https://huggingface.co/brainblox/q404-spark) · [npm](https://www.npmjs.com/package/q404-spark)
+
+```
+ollama run brainblox/q404-spark
+npx q404-spark "What is Brainblox?"
+```
+
 ## Brainblox Q404-0.1 <span class="pill live">mainnet</span>
 
 Model kami yang hanya membaca order swap: 3.8 MB, di Solana mainnet dalam 5,218 transaksi memo, manifest ditandatangani dengan ML-DSA-44. Ia sandaran bagi order yang tidak dibaca Spark, dan juga ada di [npm dan Hugging Face](../developers/q404).

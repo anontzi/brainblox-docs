@@ -2,6 +2,7 @@
 
 ## 2026-12-30
 
+- Brains page, all languages: added where to get Q404 Spark (Ollama, Hugging Face, npm) and the commands to run it.
 - Roadmap, six languages: BloxVault v2 is listed as Live with its bounty open; BloxVault v3 (perps and private deposits and withdrawals first) is being built; LP farming, lending, swaps and USDC are next on v3.
 
 ## 2026-12-29

@@ -8,6 +8,13 @@
 
 浏览器版、终端版游戏以及地堡里的 Assistant 都使用它。
 
+单独运行： [Ollama](https://ollama.com/brainblox/q404-spark) · [Hugging Face](https://huggingface.co/brainblox/q404-spark) · [npm](https://www.npmjs.com/package/q404-spark)
+
+```
+ollama run brainblox/q404-spark
+npx q404-spark "What is Brainblox?"
+```
+
 ## Brainblox Q404-0.1 <span class="pill live">mainnet</span>
 
 我们只用来读取 swap 订单的模型：3.8 MB，以 5,218 笔 memo 交易存在 Solana 主网，清单用 ML-DSA-44 签名。Spark 读不出的订单由它兜底，也发布在 [npm 和 Hugging Face](../developers/q404)。

@@ -8,6 +8,13 @@
 
 Её используют игра в браузере и терминале, а также Assistant в бункере.
 
+Запустить отдельно: [Ollama](https://ollama.com/brainblox/q404-spark) · [Hugging Face](https://huggingface.co/brainblox/q404-spark) · [npm](https://www.npmjs.com/package/q404-spark)
+
+```
+ollama run brainblox/q404-spark
+npx q404-spark "What is Brainblox?"
+```
+
 ## Brainblox Q404-0.1 <span class="pill live">mainnet</span>
 
 Наша модель, которая только читает swap-ордера: 3,8 МБ, в Solana mainnet в 5 218 memo-транзакциях, манифест подписан ML-DSA-44. Это запасной вариант для ордеров, которые Spark не прочитал; есть также на [npm и Hugging Face](../developers/q404).

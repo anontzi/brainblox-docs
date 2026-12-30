@@ -8,6 +8,13 @@ Nuestro propio modelo, entrenado desde cero por Brainblox: 10,4 millones de par�
 
 Lo usan el juego en el navegador y en la terminal, y el Assistant del bunker.
 
+Ejecútalo por separado: [Ollama](https://ollama.com/brainblox/q404-spark) · [Hugging Face](https://huggingface.co/brainblox/q404-spark) · [npm](https://www.npmjs.com/package/q404-spark)
+
+```
+ollama run brainblox/q404-spark
+npx q404-spark "What is Brainblox?"
+```
+
 ## Brainblox Q404-0.1 <span class="pill live">mainnet</span>
 
 Nuestro modelo que solo lee orders de swap: 3,8 MB, en Solana mainnet en 5.218 transacciones memo, con el manifest firmado con ML-DSA-44. Es el respaldo para los orders que Spark no lee, y también está en [npm y Hugging Face](../developers/q404).
