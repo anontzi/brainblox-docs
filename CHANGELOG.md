@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-30
+
+- Roadmap, six languages: BloxVault v2 is listed as Live with its bounty open; BloxVault v3 (perps and private deposits and withdrawals first) is being built; LP farming, lending, swaps and USDC are next on v3.
+
 ## 2026-12-29
 
 - Roadmap, six languages: corrected the card hunt. It is won by collecting letters, needs 1.5M $BBLX, and is coming soon. It does not use an ML-DSA-44 signature and is not free to join.

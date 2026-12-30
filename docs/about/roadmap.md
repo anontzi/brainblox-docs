@@ -9,6 +9,7 @@
 - The bunker: swap in the game, on brainblox.world/bunker and as its own app, with the Assistant
 - Brainblox Q404-0.1 on mainnet, npm and Hugging Face
 - **BloxVault on Solana mainnet**: hold SOL, USDC and $BBLX, send, swap through Jupiter and close from brainblox.world/bunker, with an [open relay](../openrelay/) anyone can run
+- **BloxVault v2**: every order needs two signatures, your Solana wallet's and your ML-DSA-44 key's. Live on mainnet and final, with the 10 SOL [bounty](https://brainblox.world/bounty) open. It sends SOL and closes. [GitHub](https://github.com/anontzi/bloxvault-bounty)
 - Teach Q404, the rewards wallet and snapshots
 - Brainblox Lite on Minecraft Java
 - [Lean checks](../developers/lean) on their own
@@ -17,15 +18,15 @@
 ## Being built
 
 - **Open relay in the game**: a Vault terminal in the game's bunker, for the same vault that is live on the bunker page. [How it works](../openrelay/)
-- **BloxVault v2**: every order needs two signatures, your Solana wallet's and your ML-DSA-44 key's. It is live on mainnet and final (the upgrade authority is revoked), its rules are modelled in Lean, and the 10 SOL [bounty](https://brainblox.world/bounty) is open. Next: USDC and swaps, and we are exploring Helius (Rings) for private deposits and withdrawals. Today's vault stays live and unchanged. [GitHub](https://github.com/anontzi/bloxvault-bounty)
+- **BloxVault v3**: the same two-signature gate, opened up to DeFi. Starting now with perps on Percolator (devnet first) and private deposits and withdrawals. v2 stays unchanged.
 - **Card hunt**, a limited event, coming soon and in internal testing: real graded trading cards, including Pokémon cards, held as NFTs on Solana, hidden in the game. Collect the letters B R A I N B L O X of a card to win it. You need to hold 1.5M $BBLX. No wallet connect: you paste your address and the card is sent there. The full rules come before it starts. Not affiliated with or endorsed by Pokémon.
-- **Private deposits and withdrawals** with Privacy Cash: each vault gets a new wallet, and money goes in and out through the pool, never straight from or to your main wallet. Design and a first module are done; next a test with real SOL. Not audited.
+- **Private deposits and withdrawals** with Privacy Cash: each vault gets a new wallet, and money goes in and out through the pool, never straight from or to your main wallet. Design and a first module are done; next a test with real SOL. Not audited. It will come into BloxVault v3.
 - **CHECK terminal** in the bunker. [Preview](../developers/check-terminal)
 
 ## Planned
 
 - Rewards payouts, once the final rules are announced
-- Add LP from the chat, with a newer version of the vault
+- Next on v3: LP farming, lending, swaps, USDC and more. We are also exploring Helius (Rings) privacy
 - Other chains (still being researched): coins from other chains come into your vault and go out through swaps. Later we want to look at moving things on other chains with orders you sign on Solana. Orders are still checked on Solana with your ML-DSA-44 key, but anything held on another chain also depends on the link between the chains
 
 Planned items are plans, not promises. Every change lands in the [changelog](./changelog).
