@@ -2,6 +2,7 @@
 
 ## 2026-12-31
 
+- New page, six languages: how to take everything out of Vault v1 from the terminal (Open relay section). v1 is being retired as the web app moves to Vault v3.
 - All languages: Q404 Spark is on Solana mainnet, the Card hunt is live, the devnet upload is finished, the TAO bounty vault and new repos are listed.
 
 ## 2026-12-30
