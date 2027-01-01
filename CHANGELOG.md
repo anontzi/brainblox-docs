@@ -1,5 +1,9 @@
 # Changelog
 
+## 2027-01-01
+
+- New page, English: BloxVault from the terminal (Vault v3). Make a vault, deposit, send, swap, perps, bridge and launch a coin, and a separate X Layer vault.
+
 ## 2026-12-31
 
 - New page, six languages: how to take everything out of Vault v1 from the terminal (Open relay section). v1 is being retired as the web app moves to Vault v3.
