@@ -17,7 +17,7 @@ The programs are not audited and can still be upgraded. Start with a small amoun
 ## What you need
 
 - [Node.js](https://nodejs.org) 20 or newer, and git
-- Some SOL. Making a vault costs about 0.09 SOL
+- Some SOL. Making a vault costs about 0.1 SOL
 - Only for part 3: a little OKB
 
 ## Install
@@ -66,16 +66,22 @@ You will see something like this:
 
 ```
 Setup address  FCCH…Vg5L   (0 SOL, pays network fees)
-Vault          not made yet. Send at least 0.09 SOL to the setup address, then run "create".
+Vault          not made yet. Send at least 0.0936585 SOL to the setup address, then run "create".
 ```
 
-This shows your **setup address**. It only pays network fees and the opening cost. Send it about 0.09 SOL, then:
+This shows your **setup address**. It only pays network fees and the opening cost. Send it about 0.1 SOL, then:
 
 ```sh
 npm run vault create
 ```
 
-Type your password, then `yes`. It prints `Preparing 1/21…` and so on, which takes about a minute. When it is done you get your **vault address**. If it stops halfway, run `npm run vault create` again.
+Type your password, then `yes`. It prints `Creating the account…` and `Buying the first BBLX…`, which takes a few seconds. When it is done you get your **vault address**. If it stops halfway, run `npm run vault create` again.
+
+### How orders are approved
+
+A new vault made with this tool has its ML-DSA-44 signatures checked by Blueshift's [Vector](https://github.com/blueshift-gg/vector) program and its [ML-DSA-44 verifier](https://github.com/blueshift-gg/vector-mldsa44). Every order still needs both your vault key and your ML-DSA key.
+
+Blueshift can still upgrade those two programs and their audit is not complete. The Lean proofs do not cover this path. [Details in the source](https://github.com/anontzi/bloxvault-gate#vector-approvals-ml-dsa-44-through-blueshifts-vector).
 
 ### Deposit
 

@@ -1,5 +1,8 @@
 # Changelog
 
+## 2 January 2027
+- Terminal guide: new vaults approve orders through Blueshift's Vector (ML-DSA-44). Making one takes a few seconds and about 0.1 SOL.
+
 ## 2027-01-01
 
 - New page, English: BloxVault from the terminal (Vault v3). Make a vault, deposit, send, swap, perps, bridge and launch a coin, and a separate X Layer vault. Added what each step shows on screen, the two addresses, and that the password does not show while typing.
