@@ -2,7 +2,7 @@
 
 ## 2027-01-01
 
-- New page, English: BloxVault from the terminal (Vault v3). Make a vault, deposit, send, swap, perps, bridge and launch a coin, and a separate X Layer vault.
+- New page, English: BloxVault from the terminal (Vault v3). Make a vault, deposit, send, swap, perps, bridge and launch a coin, and a separate X Layer vault. Added what each step shows on screen, the two addresses, and that the password does not show while typing.
 
 ## 2026-12-31
 

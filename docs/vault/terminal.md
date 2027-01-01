@@ -28,6 +28,14 @@ cd bloxvault-gate
 npm install
 ```
 
+## Before you start
+
+Run one command at a time, inside the `bloxvault-gate` folder.
+
+- When it asks for a **password**, what you type does not show. That is normal: type it and press Enter.
+- When it asks `Type yes to go ahead`, read the summary above it first. Anything else cancels and nothing is sent.
+- `npm install` may warn about vulnerabilities. Do not run `npm audit fix --force`.
+
 ## Your key (needed once)
 
 New here:
@@ -54,28 +62,74 @@ Your seed is saved encrypted in `~/.bloxvault/key.json`. The words and the passw
 npm run vault status
 ```
 
+You will see something like this:
+
+```
+Setup address  FCCH…Vg5L   (0 SOL, pays network fees)
+Vault          not made yet. Send at least 0.09 SOL to the setup address, then run "create".
+```
+
 This shows your **setup address**. It only pays network fees and the opening cost. Send it about 0.09 SOL, then:
 
 ```sh
 npm run vault create
 ```
 
-When it is done you get your **vault address**.
+Type your password, then `yes`. It prints `Preparing 1/21…` and so on, which takes about a minute. When it is done you get your **vault address**. If it stops halfway, run `npm run vault create` again.
 
 ### Deposit
 
-Send SOL or tokens to the **vault address** from any wallet. Check it with `npm run vault status`.
+You now have two addresses. Deposits go to the **vault address**, not the setup address.
+
+| Address | What goes there |
+|---|---|
+| Setup address | only the SOL for opening and network fees |
+| Vault address | everything you want the vault to hold |
+
+A first test: about 0.05 SOL. Add at least 10 USDC (11 is comfortable) if you also want to try perps and the bridge. Send them from any wallet. Check it with `npm run vault status`.
 
 Every order burns 69 BBLX from the vault. The vault gets its first BBLX when it is made, and you can deposit more.
 
-### Send
+### Check it
 
 ```sh
-npm run vault send sol 0.1 <address>
-npm run vault send usdc 5 <address>
+npm run vault status
+```
+
+After the deposit it looks like this:
+
+```
+Setup address  FCCH…Vg5L   (0.0245 SOL, pays network fees)
+Vault address  6FUh…nLS6   (deposit here)
+
+  SOL   0.05
+  BBLX  12878.86   (186 orders left)
+  USDC  12.2
+```
+
+`SOL` and `USDC` are what you deposited. `BBLX` was bought when the vault was made, and `orders left` is how many orders it can still pay for. The SOL on the setup address pays network fees, so leave a little there.
+
+### Send
+
+Replace `YOUR_WALLET` with the address you are sending to.
+
+```sh
+npm run vault send sol 0.005 YOUR_WALLET
+npm run vault send usdc 1 YOUR_WALLET
 ```
 
 The tool shows what will happen and waits for you to type `yes`. That is true for every command that moves money.
+
+```
+  Send           0.005 SOL
+  To             YOUR_WALLET
+  Also           69 BBLX burned
+
+Type yes to go ahead: yes
+Done: https://solscan.io/tx/…
+```
+
+Open the link to see the transaction.
 
 ### Leave
 
@@ -91,6 +145,20 @@ npm run vault swap sol usdc 0.1
 
 `sol`, `usdc`, `bblx` or any mint address. Routed by Jupiter, with 1% slippage.
 
+You see the price before anything is sent:
+
+```
+  Swap           0.01 SOL
+  You get about  0.6036 USDC
+  At least       0.5976 USDC
+  Route          Meteora DLMM Pro
+  Also           69 BBLX burned
+
+Type yes to go ahead:
+```
+
+Answer soon, because prices move. If the swap fails, run the command again for a new price.
+
 ### Perps
 
 ```sh
@@ -98,6 +166,26 @@ npm run vault perps
 npm run vault perps long 10 2
 npm run vault perps close long
 ```
+
+After `Done`, Jupiter fills the request a moment later. Check with `npm run vault perps`:
+
+```
+SOL price  $60.37
+Vault USDC 2.81
+long: size $20, entry $60.34, profit before fees $0.01
+short: none
+```
+
+If it still says `none`, wait half a minute and check again. Close it with `npm run vault perps close long`.
+
+```
+  Close          SOL long on Jupiter Perps
+  Also           69 BBLX burned
+
+Type yes to go ahead:
+```
+
+Type `yes`. Jupiter closes it a moment later and the USDC comes back to the vault. Run `perps` again until it says `long: none`.
 
 SOL on Jupiter Perps. `long 10 2` puts in 10 USDC at 2x. The smallest position is 10 USDC and the highest leverage is 5x. You can lose all you put in.
 
@@ -116,6 +204,8 @@ npm run vault -- launch --name "My Coin" --ticker MYC --image logo.png
 ```
 
 Optional: `--about`, `--x`, `--telegram`, `--website`. The coin launches on Pump.fun from your vault, with an address ending in `BLoX`. Creator fees are split 80% to your vault and 20% to the platform.
+
+Like every Solana order, a launch reads Blueshift's Afterglow `Latest` account, so its transaction shows up in [that account's history](https://solscan.io/account/4CMuo1Av846ucgabiWVtL7Kyub6SGjhfXNz1RoZyfXMk). The coin itself is not stored there.
 
 ```sh
 npm run vault fees
