@@ -1,6 +1,7 @@
 # Changelog
 
 ## 2 January 2027
+- New page, English: Billboards in BrainBlox World. Prices, what you can upload, takeover payouts, claims and certificate NFTs.
 - Terminal guide: new vaults approve orders through Blueshift's Vector (ML-DSA-44). Making one takes a few seconds and about 0.1 SOL.
 
 ## 2027-01-01

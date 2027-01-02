@@ -15,6 +15,7 @@ function sidebar(lang: Lang): DefaultTheme.SidebarItem[] {
     { text: t.groups[3], items: items('bunker/', t.bunker, ['', 'vault', 'assistant', 'rewards-wallet'], { 1: 'new' }) },
     { text: t.groups[4], items: items('openrelay/', t.openrelay, ['', 'vaults', 'orders', 'relayer', 'run-relayer', 'yard', 'limits', 'bounty', 'sdk', 'exit']) },
     { text: 'Vault v3', items: [{ text: b('Terminal tool', 'new'), link: '/vault/terminal' }] },
+    { text: 'Billboards', items: [{ text: b('Rent a spot', 'new'), link: '/billboards' }] },
     { text: t.groups[5], items: items('developers/', t.developers, ['lean', 'check-terminal', 'minecraft', 'q404', 'on-chain', 'upload', 'repos'], { 1: 'soon' }) },
     { text: t.groups[6], items: items('about/', t.about, ['roadmap', 'changelog', 'security', 'contribute']) },
   ].map(g => ({ ...g, collapsed: false }))

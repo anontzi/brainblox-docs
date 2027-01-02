@@ -16,6 +16,8 @@ The documentation for [Brainblox](https://brainblox.world): the game, your post-
 | Developers | Lean checks, CHECK terminal (coming), Minecraft, Q404, on-chain proofs, uploads, repos |
 | About | roadmap, changelog, security, contribute |
 
+The Billboards page (`docs/billboards.md`) is in English only.
+
 ## Languages
 
 English, Français, Русский, 中文, Español and Bahasa Melayu. Pick one with the flag button at the top right; it opens the same page in that language. English pages are in `docs/`, the others in `docs/fr/`, `docs/ru/`, `docs/zh/`, `docs/es/` and `docs/ms/`. Menu and sidebar labels are in `docs/.vitepress/i18n.ts`.
